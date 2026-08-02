@@ -34,10 +34,9 @@ jobs:
 
       - name: Setup Android Project
         run: |
+          npm install @capacitor/core @capacitor/android
+          npm install -D @capacitor/cli
           if [ ! -d "android" ]; then
-            npm install @capacitor/core @capacitor/android
-            npm install -D @capacitor/cli
-            npx cap init "Science App Engine" "com.scienceapp.engine" --web-dir dist
             npx cap add android
           fi
           npx cap sync android
