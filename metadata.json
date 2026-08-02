@@ -1,0 +1,6 @@
+{
+  "name": "Bank Soalan Sains KSSR",
+  "description": "Pangkalan data soalan Sains Sekolah Rendah KSSR Semakan (Bilingual, KBAT, dengan SVG) untuk kegunaan aplikasi offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

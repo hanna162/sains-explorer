@@ -1,0 +1,84 @@
+[
+  {
+    "topic_id": "KE_Y5_T5",
+    "year": 5,
+    "theme_bm": "Sains Fizikal",
+    "theme_en": "Physical Science",
+    "title_bm": "Tenaga",
+    "title_en": "Energy",
+    "subtopics": [
+      {
+        "subtopic_id": "KE_Y5_T5_S2",
+        "title_bm": "Tenaga Boleh Baharu dan Tidak Boleh Baharu",
+        "title_en": "Renewable and Non-Renewable Energy",
+        "content_standard": "5.2 Tenaga boleh baharu dan tidak boleh baharu",
+        "learning_standard": "5.2.1 Menyatakan tenaga boleh baharu ialah tenaga yang boleh dijana secara berterusan.",
+        "learning_objective_bm": "Murid dapat mengelaskan sumber tenaga kepada boleh baharu dan tidak boleh baharu berserta contoh.",
+        "learning_objective_en": "Pupils are able to classify energy sources into renewable and non-renewable with examples.",
+        "introduction_bm": "Sumber tenaga boleh dibahagikan kepada dua: Boleh Baharu dan Tidak Boleh Baharu.",
+        "introduction_en": "Energy sources can be divided into two: Renewable and Non-Renewable.",
+        "step_by_step_bm": [
+          "1. Fahami konsep Boleh Baharu: Boleh dijana berterusan (tidak habis).",
+          "2. Contoh: Matahari, angin, air, biojisim, ombak.",
+          "3. Fahami konsep Tidak Boleh Baharu: Terhad dan tidak boleh dijana semula dalam masa singkat.",
+          "4. Contoh: Petroleum, arang batu, gas asli, bahan nuklear.",
+          "5. Bandingkan kesan penggunaan kedua-dua tenaga terhadap alam sekitar."
+        ],
+        "step_by_step_en": [
+          "1. Understand Renewable concept: Can be generated continuously (will not deplete).",
+          "2. Examples: Sun, wind, water, biomass, waves.",
+          "3. Understand Non-Renewable concept: Limited and cannot be regenerated in a short time.",
+          "4. Examples: Petroleum, coal, natural gas, nuclear materials.",
+          "5. Compare the environmental impact of using both energies."
+        ],
+        "important_facts_bm": [
+          "Bahan api fosil mengambil masa berjuta-juta tahun untuk terbentuk.",
+          "Penggunaan tenaga boleh baharu mengurangkan pencemaran."
+        ],
+        "important_facts_en": [
+          "Fossil fuels take millions of years to form.",
+          "The use of renewable energy reduces pollution."
+        ],
+        "terms_bm": ["Tenaga Boleh Baharu", "Tenaga Tidak Boleh Baharu", "Bahan Api Fosil", "Biojisim"],
+        "terms_en": ["Renewable Energy", "Non-Renewable Energy", "Fossil Fuel", "Biomass"],
+        "keywords_bm": ["habis", "berterusan", "pencemaran"],
+        "keywords_en": ["deplete", "continuous", "pollution"],
+        "summary_bm": "Tenaga boleh baharu seperti matahari tidak akan habis, manakala petroleum adalah tenaga tidak boleh baharu yang akan habis.",
+        "summary_en": "Renewable energy like the sun will not run out, while petroleum is a non-renewable energy that will run out.",
+        "memory_tip_bm": "Boleh Baharu = Alam Semula Jadi (Air, Angin, Matahari). Tidak Boleh = Gali dari tanah (Minyak, Arang batu).",
+        "memory_tip_en": "Renewable = Nature (Water, Wind, Sun). Non-Renewable = Dug from earth (Oil, Coal).",
+        "common_mistakes_bm": [
+          "Menganggap bahan nuklear sebagai tenaga boleh baharu (salah, ia bahan galian yang akan habis)."
+        ],
+        "common_mistakes_en": [
+          "Considering nuclear materials as renewable energy (incorrect, they are mined minerals that will deplete)."
+        ],
+        "faq_bm": [
+          {
+            "q": "Adakah kayu api tenaga boleh baharu?",
+            "a": "Ya, kayu api dikategorikan sebagai biojisim (boleh baharu) kerana pokok boleh ditanam semula."
+          }
+        ],
+        "faq_en": [
+          {
+            "q": "Is firewood renewable energy?",
+            "a": "Yes, firewood is categorized as biomass (renewable) because trees can be replanted."
+          }
+        ],
+        "daily_application_bm": "Menjemur pakaian di bawah cahaya matahari menjimatkan penggunaan tenaga elektrik mesin pengering.",
+        "daily_application_en": "Drying clothes under the sun saves electricity used by a dryer.",
+        "moral_values_bm": "Berjimat cermat dalam menggunakan tenaga untuk mengelakkan pembaziran.",
+        "moral_values_en": "Being thrifty in using energy to avoid wastage.",
+        "stem_connection_bm": "Jurutera membangunkan panel solar yang lebih cekap untuk menukar cahaya matahari kepada elektrik.",
+        "stem_connection_en": "Engineers develop more efficient solar panels to convert sunlight into electricity.",
+        "related_careers_bm": ["Jurutera Tenaga Hijau", "Ahli Geologi"],
+        "related_careers_en": ["Green Energy Engineer", "Geologist"],
+        "experiment_suggestion_bm": "Bina ketuhar solar menggunakan kotak kasut dan aluminium foil untuk mencairkan coklat.",
+        "experiment_suggestion_en": "Build a solar oven using a shoebox and aluminum foil to melt chocolate.",
+        "suggested_svgs": [
+          "svg_solar_panel", "svg_wind_turbine", "svg_fossil_fuel"
+        ]
+      }
+    ]
+  }
+]

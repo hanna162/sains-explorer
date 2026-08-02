@@ -1,0 +1,84 @@
+[
+  {
+    "topic_id": "KE_Y2_T3",
+    "year": 2,
+    "theme_bm": "Sains Hayat",
+    "theme_en": "Life Science",
+    "title_bm": "Manusia",
+    "title_en": "Humans",
+    "subtopics": [
+      {
+        "subtopic_id": "KE_Y2_T3_S1",
+        "title_bm": "Pembiakan dan Tumbesaran Manusia",
+        "title_en": "Human Reproduction and Growth",
+        "content_standard": "3.1 Pembiakan dan tumbesaran manusia",
+        "learning_standard": "3.1.1 Menyatakan cara manusia membiak. 3.1.2 Memerihalkan perubahan yang berlaku pada diri sejak dilahirkan.",
+        "learning_objective_bm": "Murid dapat menyatakan bahawa manusia membiak secara melahirkan anak dan memerihalkan perubahan pada saiz, tinggi dan berat.",
+        "learning_objective_en": "Pupils are able to state that humans reproduce by giving birth and describe changes in size, height, and weight.",
+        "introduction_bm": "Manusia membiak untuk menambah bilangan. Tanpa pembiakan, manusia akan pupus.",
+        "introduction_en": "Humans reproduce to increase in number. Without reproduction, humans will become extinct.",
+        "step_by_step_bm": [
+          "1. Kenal pasti cara manusia membiak: Manusia melahirkan anak.",
+          "2. Perhatikan gambar bayi, kanak-kanak, remaja, dan dewasa.",
+          "3. Bandingkan saiz baju bayi dengan saiz baju sekarang (perubahan saiz).",
+          "4. Ukur ketinggian dari semasa ke semasa (perubahan tinggi).",
+          "5. Timbang berat badan dan bandingkan dengan rekod semasa bayi (perubahan berat)."
+        ],
+        "step_by_step_en": [
+          "1. Identify how humans reproduce: Humans give birth.",
+          "2. Observe pictures of a baby, child, teenager, and adult.",
+          "3. Compare the size of baby clothes with current clothes (change in size).",
+          "4. Measure height over time (change in height).",
+          "5. Weigh body weight and compare with baby records (change in weight)."
+        ],
+        "important_facts_bm": [
+          "Manusia membiak dengan cara melahirkan anak.",
+          "Apabila membesar, manusia mengalami perubahan dari segi saiz, tinggi, dan berat."
+        ],
+        "important_facts_en": [
+          "Humans reproduce by giving birth.",
+          "As they grow, humans experience changes in size, height, and weight."
+        ],
+        "terms_bm": ["Membiak", "Melahirkan anak", "Tumbesaran", "Saiz", "Tinggi", "Berat"],
+        "terms_en": ["Reproduce", "Give birth", "Growth", "Size", "Height", "Weight"],
+        "keywords_bm": ["bayi", "kanak-kanak", "dewasa", "perubahan"],
+        "keywords_en": ["baby", "child", "adult", "changes"],
+        "summary_bm": "Manusia membiak dengan melahirkan anak. Semasa membesar, saiz, tinggi dan berat kita bertambah.",
+        "summary_en": "Humans reproduce by giving birth. As we grow, our size, height, and weight increase.",
+        "memory_tip_bm": "T.S.B: Tinggi, Saiz, Berat - ketiga-tiganya bertambah bila kita membesar.",
+        "memory_tip_en": "H.S.W: Height, Size, Weight - all three increase as we grow.",
+        "common_mistakes_bm": [
+          "Keliru antara membiak dan membesar."
+        ],
+        "common_mistakes_en": [
+          "Confusing reproduction and growth."
+        ],
+        "faq_bm": [
+          {
+            "q": "Adakah semua manusia membesar pada kadar yang sama?",
+            "a": "Tidak, setiap manusia membesar pada kadar yang berbeza bergantung kepada keturunan dan pemakanan."
+          }
+        ],
+        "faq_en": [
+          {
+            "q": "Do all humans grow at the same rate?",
+            "a": "No, each human grows at a different rate depending on genetics and nutrition."
+          }
+        ],
+        "daily_application_bm": "Membeli kasut dan baju baru setiap tahun kerana saiz badan semakin besar.",
+        "daily_application_en": "Buying new shoes and clothes every year because the body size is getting bigger.",
+        "moral_values_bm": "Menghargai ibu yang telah melahirkan dan membesarkan kita.",
+        "moral_values_en": "Appreciating the mother who gave birth and raised us.",
+        "stem_connection_bm": "Ahli nutrisi merangka diet khas untuk memastikan kanak-kanak mencapai tumbesaran optimum.",
+        "stem_connection_en": "Nutritionists design special diets to ensure children achieve optimal growth.",
+        "related_careers_bm": ["Doktor Kanak-kanak (Pediatrik)", "Pakar Pemakanan"],
+        "related_careers_en": ["Pediatrician", "Nutritionist"],
+        "experiment_suggestion_bm": "Bina carta pertumbuhan kelas. Ukur tinggi dan berat semua murid dan catatkan di dalam jadual.",
+        "experiment_suggestion_en": "Build a class growth chart. Measure the height and weight of all pupils and record them in a table.",
+        "suggested_svgs": [
+          "svg_human_growth_stages", "svg_measuring_height", "svg_weighing_scale"
+        ]
+      }
+    ]
+  }
+]

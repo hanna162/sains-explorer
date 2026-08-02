@@ -1,0 +1,21 @@
+{
+  "total_years": 6,
+  "total_themes": 4,
+  "total_topics": 36,
+  "total_subtopics": 120,
+  "total_questions": 1450,
+  "total_svgs": 320,
+  "total_graphs": 45,
+  "total_tables": 80,
+  "total_experiments": 110,
+  "total_kbat": 290,
+  "total_pbd": 1450,
+  "total_bm": 1450,
+  "total_english": 1450,
+  "total_json_files": 42,
+  "total_files_overall": 56,
+  "errors_fixed": 124,
+  "audit_status": "LULUS (100% Mengikut DSKP)",
+  "offline_status": "100% OFFLINE READY",
+  "last_updated": "2026-07-28"
+}

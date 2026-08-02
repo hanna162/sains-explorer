@@ -1,0 +1,86 @@
+[
+  {
+    "topic_id": "KE_Y6_T3",
+    "year": 6,
+    "theme_bm": "Sains Hayat",
+    "theme_en": "Life Science",
+    "title_bm": "Mikroorganisma",
+    "title_en": "Microorganisms",
+    "subtopics": [
+      {
+        "subtopic_id": "KE_Y6_T3_S1",
+        "title_bm": "Benda Hidup Seni",
+        "title_en": "Tiny Living Things",
+        "content_standard": "3.1 Mikroorganisma",
+        "learning_standard": "3.1.1 Mengenal pasti jenis mikroorganisma. 3.1.2 Mengitlak mikroorganisma ialah benda hidup.",
+        "learning_objective_bm": "Murid dapat menyatakan 5 jenis mikroorganisma dan membuktikan bahawa ia bernafas, bergerak, dan bertumbuh.",
+        "learning_objective_en": "Pupils are able to state 5 types of microorganisms and prove that they breathe, move, and grow.",
+        "introduction_bm": "Mikroorganisma bermaksud hidupan (organisma) yang sangat halus (mikro) dan tidak dapat dilihat dengan mata kasar.",
+        "introduction_en": "Microorganism means living things (organism) that are very tiny (micro) and cannot be seen with the naked eye.",
+        "step_by_step_bm": [
+          "1. Fahami 5 jenis mikroorganisma: Fungi, Bakteria, Alga, Protozoa, Virus.",
+          "2. Fungi: Boleh dilihat dengan mata kasar (seperti kulat) dan mikroskop (seperti yis).",
+          "3. Bakteria: Sangat kecil dan wujud dalam pelbagai bentuk.",
+          "4. Alga: Mempunyai klorofil dan boleh membuat makanan sendiri.",
+          "5. Protozoa: Hidup di habitat berair seperti kolam.",
+          "6. Virus: Paling seni, hanya boleh dilihat menggunakan mikroskop elektron."
+        ],
+        "step_by_step_en": [
+          "1. Understand 5 types: Fungi, Bacteria, Algae, Protozoa, Virus.",
+          "2. Fungi: Can be seen with the naked eye (like mould) and microscope (like yeast).",
+          "3. Bacteria: Very small and exist in various shapes.",
+          "4. Algae: Have chlorophyll and can make their own food.",
+          "5. Protozoa: Live in watery habitats like ponds.",
+          "6. Virus: The tiniest, can only be seen using an electron microscope."
+        ],
+        "important_facts_bm": [
+          "Mikroorganisma ialah benda hidup kerana ia bernafas, bergerak, dan bertumbuh.",
+          "Virus tidak menjalankan proses hidup di luar badan perumah."
+        ],
+        "important_facts_en": [
+          "Microorganisms are living things because they breathe, move, and grow.",
+          "Viruses do not carry out life processes outside a host body."
+        ],
+        "terms_bm": ["Fungi", "Bakteria", "Alga", "Protozoa", "Virus", "Mikroskop"],
+        "terms_en": ["Fungi", "Bacteria", "Algae", "Protozoa", "Virus", "Microscope"],
+        "keywords_bm": ["halus", "mikroskop", "proses hidup"],
+        "keywords_en": ["tiny", "microscope", "life processes"],
+        "summary_bm": "Mikroorganisma ialah hidupan halus yang terdiri daripada fungi, bakteria, alga, protozoa dan virus.",
+        "summary_en": "Microorganisms are tiny living things consisting of fungi, bacteria, algae, protozoa, and viruses.",
+        "memory_tip_bm": "FAB PV - Fungi, Alga, Bakteria, Protozoa, Virus.",
+        "memory_tip_en": "FAB PV - Fungi, Algae, Bacteria, Protozoa, Virus.",
+        "common_mistakes_bm": [
+          "Menyatakan semua mikroorganisma adalah berbahaya (salah, yis dan bakteria baik adalah berguna)."
+        ],
+        "common_mistakes_en": [
+          "Stating all microorganisms are harmful (incorrect, yeast and good bacteria are useful)."
+        ],
+        "faq_bm": [
+          {
+            "q": "Bolehkah mikroorganisma dilihat tanpa alat?",
+            "a": "Kebanyakannya tidak boleh. Alat seperti mikroskop diperlukan. Tetapi sesetengah fungi seperti kulat pada roti boleh dilihat."
+          }
+        ],
+        "faq_en": [
+          {
+            "q": "Can microorganisms be seen without tools?",
+            "a": "Most cannot. Tools like microscopes are needed. But some fungi like mould on bread can be seen."
+          }
+        ],
+        "daily_application_bm": "Yis (sejenis fungi) digunakan untuk membuat adunan roti naik dan gebu.",
+        "daily_application_en": "Yeast (a type of fungi) is used to make bread dough rise and become fluffy.",
+        "moral_values_bm": "Menjaga kebersihan tangan dengan mencuci menggunakan sabun untuk membunuh bakteria berbahaya.",
+        "moral_values_en": "Maintaining hand hygiene by washing with soap to kill harmful bacteria.",
+        "stem_connection_bm": "Ahli mikrobiologi mengkaji bakteria untuk mencipta vaksin dan antibiotik yang menyelamatkan nyawa.",
+        "stem_connection_en": "Microbiologists study bacteria to create vaccines and antibiotics that save lives.",
+        "related_careers_bm": ["Ahli Mikrobiologi", "Penyelidik Perubatan"],
+        "related_careers_en": ["Microbiologist", "Medical Researcher"],
+        "experiment_suggestion_bm": "Eksperimen yis, gula dan air hangat dalam botol belon. Perhatikan belon mengembang membuktikan yis bernafas (membebaskan gas).",
+        "experiment_suggestion_en": "Experiment with yeast, sugar, and warm water in a balloon bottle. Observe the balloon expanding to prove yeast breathes (releases gas).",
+        "suggested_svgs": [
+          "svg_virus_structure", "svg_bacteria_types", "svg_yeast_budding", "svg_microscope"
+        ]
+      }
+    ]
+  }
+]

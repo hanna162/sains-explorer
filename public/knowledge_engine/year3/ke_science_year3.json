@@ -1,0 +1,80 @@
+[
+  {
+    "topic_id": "KE_Y3_T3",
+    "year": 3,
+    "theme_bm": "Sains Hayat",
+    "theme_en": "Life Science",
+    "title_bm": "Manusia",
+    "title_en": "Humans",
+    "subtopics": [
+      {
+        "subtopic_id": "KE_Y3_T3_S1",
+        "title_bm": "Gigi Manusia",
+        "title_en": "Human Teeth",
+        "content_standard": "3.1 Gigi",
+        "learning_standard": "3.1.1 Memerihalkan jenis gigi dan fungsinya.",
+        "learning_objective_bm": "Murid dapat menyatakan tiga jenis gigi dan menerangkan fungsinya.",
+        "learning_objective_en": "Pupils are able to state the three types of teeth and explain their functions.",
+        "introduction_bm": "Gigi sangat penting untuk memotong, menyiat dan melumatkan makanan agar mudah ditelan.",
+        "introduction_en": "Teeth are very important for cutting, tearing, and grinding food so it is easy to swallow.",
+        "step_by_step_bm": [
+          "1. Gigi Kacip: Berada di hadapan, berbentuk rata. Berfungsi untuk memotong makanan.",
+          "2. Gigi Taring: Berada di sebelah gigi kacip, berbentuk tajam. Berfungsi untuk menyiat makanan.",
+          "3. Gigi Geraham: Berada di belakang sekali, berbentuk besar dan leper. Berfungsi untuk melumatkan makanan."
+        ],
+        "step_by_step_en": [
+          "1. Incisors: Located at the front, flat in shape. Function to cut food.",
+          "2. Canines: Located next to incisors, sharp in shape. Function to tear food.",
+          "3. Molars: Located at the very back, large and flat. Function to grind food."
+        ],
+        "important_facts_bm": [
+          "Terdapat 3 jenis gigi: Kacip, Taring, Geraham.",
+          "Setiap jenis gigi mempunyai fungsi dan bentuk yang berbeza."
+        ],
+        "important_facts_en": [
+          "There are 3 types of teeth: Incisors, Canines, Molars.",
+          "Each type of tooth has a different function and shape."
+        ],
+        "terms_bm": ["Gigi Kacip", "Gigi Taring", "Gigi Geraham", "Memotong", "Menyiat", "Melumatkan"],
+        "terms_en": ["Incisors", "Canines", "Molars", "Cut", "Tear", "Grind"],
+        "keywords_bm": ["rata", "tajam", "leper", "hadapan", "belakang"],
+        "keywords_en": ["flat", "sharp", "broad", "front", "back"],
+        "summary_bm": "Gigi kacip memotong, gigi taring menyiat dan gigi geraham melumatkan makanan.",
+        "summary_en": "Incisors cut, canines tear, and molars grind food.",
+        "memory_tip_bm": "Ka-Ta-Ge: Kacip (Potong), Taring (Siat), Geraham (Lumat).",
+        "memory_tip_en": "I-C-M: Incisors (Cut), Canines (Tear), Molars (Grind).",
+        "common_mistakes_bm": [
+          "Menyatakan gigi taring untuk memotong (salah, fungsi taring ialah menyiat)."
+        ],
+        "common_mistakes_en": [
+          "Stating canines are for cutting (incorrect, canine's function is tearing)."
+        ],
+        "faq_bm": [
+          {
+            "q": "Kenapa bayi tiada gigi?",
+            "a": "Bayi hanya minum susu, jadi mereka tidak perlukan gigi untuk mengunyah."
+          }
+        ],
+        "faq_en": [
+          {
+            "q": "Why do babies have no teeth?",
+            "a": "Babies only drink milk, so they do not need teeth to chew."
+          }
+        ],
+        "daily_application_bm": "Kita menggunakan gigi taring apabila makan daging yang liat.",
+        "daily_application_en": "We use our canines when eating tough meat.",
+        "moral_values_bm": "Menjaga kebersihan diri dengan menggosok gigi setiap hari.",
+        "moral_values_en": "Maintaining personal hygiene by brushing teeth every day.",
+        "stem_connection_bm": "Doktor gigi menggunakan bahan komposit polimer (sains bahan) untuk menampal gigi yang rosak.",
+        "stem_connection_en": "Dentists use composite polymer materials (materials science) to fill decayed teeth.",
+        "related_careers_bm": ["Doktor Gigi", "Pembantu Pembedahan Pergigian"],
+        "related_careers_en": ["Dentist", "Dental Surgery Assistant"],
+        "experiment_suggestion_bm": "Gunakan gunting (gigi kacip), pencungkil gigi (gigi taring), dan batu kecil (gigi geraham) untuk menguji tindakannya ke atas plastisin.",
+        "experiment_suggestion_en": "Use scissors (incisors), toothpick (canines), and a small stone (molars) to test their actions on plasticine.",
+        "suggested_svgs": [
+          "svg_incisor", "svg_canine", "svg_molar", "svg_jaw_structure"
+        ]
+      }
+    ]
+  }
+]

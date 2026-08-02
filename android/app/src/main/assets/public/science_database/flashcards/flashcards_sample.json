@@ -1,0 +1,35 @@
+[
+  {
+    "id": "FLASH_Y4_001",
+    "year": 4,
+    "topic": "Proses Hidup Manusia",
+    "subtopic": "Pernafasan Manusia",
+    "front_type": "text",
+    "front_content_bm": "Apakah gas yang disedut masuk ke dalam peparu?",
+    "front_content_en": "What gas is inhaled into the lungs?",
+    "back_type": "text",
+    "back_content_bm": "Oksigen",
+    "back_content_en": "Oxygen",
+    "hint_bm": "Gas ini diperlukan oleh benda hidup untuk terus hidup.",
+    "hint_en": "This gas is needed by living things to survive.",
+    "difficulty": "mudah",
+    "tags": ["pernafasan", "gas", "dskp_4.1.1"]
+  },
+  {
+    "id": "FLASH_Y4_002",
+    "year": 4,
+    "topic": "Proses Hidup Manusia",
+    "subtopic": "Pernafasan Manusia",
+    "front_type": "image",
+    "front_image_id": "IMG_Y4_001",
+    "front_content_bm": "Namakan organ yang bertanda X (laluan udara ke peparu).",
+    "front_content_en": "Name the organ marked X (air passage to lungs).",
+    "back_type": "text",
+    "back_content_bm": "Trakea",
+    "back_content_en": "Trachea",
+    "hint_bm": "Terletak antara hidung dan peparu.",
+    "hint_en": "Located between the nose and the lungs.",
+    "difficulty": "sederhana",
+    "tags": ["pernafasan", "organ", "trakea", "dskp_4.1.1"]
+  }
+]

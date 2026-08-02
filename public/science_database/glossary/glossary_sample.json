@@ -1,0 +1,24 @@
+[
+  {
+    "id": "GLOS_Y1_001",
+    "term_bm": "Benda Hidup",
+    "term_en": "Living Things",
+    "definition_bm": "Benda yang memerlukan makanan, air, membiak, bernafas dan membesar.",
+    "definition_en": "Things that need food, water, reproduce, breathe and grow.",
+    "topic": "Benda Hidup dan Benda Bukan Hidup",
+    "year": 1,
+    "audio_tts_bm": "Benda Hidup. Benda yang memerlukan makanan, air, membiak, bernafas dan membesar.",
+    "audio_tts_en": "Living Things. Things that need food, water, reproduce, breathe and grow."
+  },
+  {
+    "id": "GLOS_Y1_002",
+    "term_bm": "Magnet Ladam",
+    "term_en": "Horseshoe Magnet",
+    "definition_bm": "Magnet yang berbentuk seperti huruf U.",
+    "definition_en": "A magnet shaped like the letter U.",
+    "topic": "Magnet",
+    "year": 1,
+    "audio_tts_bm": "Magnet Ladam. Magnet yang berbentuk seperti huruf U.",
+    "audio_tts_en": "Horseshoe Magnet. A magnet shaped like the letter U."
+  }
+]

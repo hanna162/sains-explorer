@@ -1,0 +1,36 @@
+[
+  {
+    "id": "STEM_Y5_001",
+    "year": 5,
+    "topic": "Elektrik",
+    "title_bm": "Membina Kipas Solar Mini",
+    "title_en": "Building a Mini Solar Fan",
+    "objective_bm": "Mengaplikasikan pengetahuan tentang perubahan tenaga suria kepada tenaga kinetik.",
+    "objective_en": "Applying knowledge about the conversion of solar energy to kinetic energy.",
+    "materials": [
+      {"item_bm": "Panel solar kecil 3V", "item_en": "Small 3V solar panel", "quantity": 1},
+      {"item_bm": "Motor DC kecil", "item_en": "Small DC motor", "quantity": 1},
+      {"item_bm": "Bilah kipas plastik", "item_en": "Plastic fan blade", "quantity": 1},
+      {"item_bm": "Wayar penyambung", "item_en": "Connecting wires", "quantity": 2},
+      {"item_bm": "Pita pelekat dua muka", "item_en": "Double-sided tape", "quantity": 1}
+    ],
+    "steps_bm": [
+      "1. Sambungkan wayar merah dari panel solar ke terminal positif motor.",
+      "2. Sambungkan wayar hitam dari panel solar ke terminal negatif motor.",
+      "3. Pasangkan bilah kipas pada gandar motor.",
+      "4. Letakkan panel solar di bawah cahaya matahari yang terik.",
+      "5. Perhatikan apa yang berlaku pada bilah kipas."
+    ],
+    "steps_en": [
+      "1. Connect the red wire from the solar panel to the positive terminal of the motor.",
+      "2. Connect the black wire from the solar panel to the negative terminal of the motor.",
+      "3. Attach the fan blade to the motor axle.",
+      "4. Place the solar panel under bright sunlight.",
+      "5. Observe what happens to the fan blade."
+    ],
+    "explanation_bm": "Tenaga suria dari matahari diserap oleh panel solar dan ditukarkan kepada tenaga elektrik. Tenaga elektrik ini mengalir ke motor dan ditukarkan kepada tenaga kinetik yang memusingkan bilah kipas.",
+    "explanation_en": "Solar energy from the sun is absorbed by the solar panel and converted into electrical energy. This electrical energy flows to the motor and is converted into kinetic energy which turns the fan blade.",
+    "kbat_level": "Mencipta (Creating)",
+    "tags": ["stem", "pbl", "tenaga", "elektrik", "solar"]
+  }
+]

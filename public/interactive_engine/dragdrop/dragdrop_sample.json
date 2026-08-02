@@ -1,0 +1,39 @@
+[
+  {
+    "id": "GAME_DD_Y3_01",
+    "year": 3,
+    "topic": "Manusia",
+    "subtopic": "Gigi Manusia",
+    "contentStandard": "3.1 Gigi",
+    "learningStandard": "3.1.1 Memerihalkan jenis gigi dan fungsinya",
+    "difficulty": "sederhana",
+    "bloom": "Mengingat",
+    "pbd": "TP2",
+    "kbat": false,
+    "type": "drag_and_drop",
+    "question_bm": "Tarik dan lepaskan nama gigi ke tempat yang betul pada gambar rajah.",
+    "question_en": "Drag and drop the name of the tooth to the correct place on the diagram.",
+    "options_bm": [],
+    "options_en": [],
+    "answer": 0,
+    "explanation_bm": "Gigi kacip di hadapan, gigi taring tajam di sebelah, gigi geraham besar di belakang.",
+    "explanation_en": "Incisors at the front, sharp canines next to it, large molars at the back.",
+    "hint_bm": "Gigi taring berbentuk tajam.",
+    "hint_en": "Canines are sharp.",
+    "svgReference": "svg_jaw_structure",
+    "tags": ["game", "dragdrop", "gigi"],
+    "gameData": {
+      "baseImageSvg": "svg_jaw_structure_empty",
+      "dropZones": [
+        { "id": "zone1", "x": 100, "y": 50, "correctItemId": "item1" },
+        { "id": "zone2", "x": 150, "y": 80, "correctItemId": "item2" },
+        { "id": "zone3", "x": 200, "y": 150, "correctItemId": "item3" }
+      ],
+      "draggableItems": [
+        { "id": "item1", "text_bm": "Gigi Kacip", "text_en": "Incisor" },
+        { "id": "item2", "text_bm": "Gigi Taring", "text_en": "Canine" },
+        { "id": "item3", "text_bm": "Gigi Geraham", "text_en": "Molar" }
+      ]
+    }
+  }
+]

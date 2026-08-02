@@ -1,0 +1,86 @@
+[
+  {
+    "topic_id": "KE_Y1_T1",
+    "year": 1,
+    "theme_bm": "Inkuiri Dalam Sains",
+    "theme_en": "Inquiry in Science",
+    "title_bm": "Kemahiran Saintifik",
+    "title_en": "Scientific Skills",
+    "subtopics": [
+      {
+        "subtopic_id": "KE_Y1_T1_S1",
+        "title_bm": "Memerhati",
+        "title_en": "Observing",
+        "content_standard": "1.1 Kemahiran Proses Sains",
+        "learning_standard": "1.1.1 Memerhati",
+        "learning_objective_bm": "Murid dapat menggunakan deria yang terlibat untuk membuat pemerhatian tentang fenomena atau perubahan yang berlaku.",
+        "learning_objective_en": "Pupils are able to use all the senses involved to make observations about phenomena or changes that occur.",
+        "introduction_bm": "Memerhati ialah cara kita mengumpul maklumat tentang benda di sekeliling kita menggunakan deria.",
+        "introduction_en": "Observing is how we gather information about things around us using our senses.",
+        "step_by_step_bm": [
+          "1. Kenal pasti lima deria manusia: penglihatan, pendengaran, bau, rasa, dan sentuhan.",
+          "2. Gunakan mata untuk melihat warna dan saiz.",
+          "3. Gunakan telinga untuk mendengar bunyi.",
+          "4. Gunakan hidung untuk menghidu bau.",
+          "5. Gunakan lidah untuk merasa (manis, masam, pahit, masin).",
+          "6. Gunakan kulit untuk merasa tekstur (kasar, licin, panas, sejuk)."
+        ],
+        "step_by_step_en": [
+          "1. Identify the five human senses: sight, hearing, smell, taste, and touch.",
+          "2. Use eyes to see color and size.",
+          "3. Use ears to hear sounds.",
+          "4. Use nose to smell.",
+          "5. Use tongue to taste (sweet, sour, bitter, salty).",
+          "6. Use skin to feel texture (rough, smooth, hot, cold)."
+        ],
+        "important_facts_bm": [
+          "Kita menggunakan lima organ deria untuk memerhati: mata, telinga, hidung, lidah, dan kulit.",
+          "Pemerhatian yang baik membantu saintis memahami dunia."
+        ],
+        "important_facts_en": [
+          "We use five sensory organs to observe: eyes, ears, nose, tongue, and skin.",
+          "Good observation helps scientists understand the world."
+        ],
+        "terms_bm": ["Memerhati", "Deria", "Penglihatan", "Pendengaran", "Bau", "Rasa", "Sentuhan"],
+        "terms_en": ["Observe", "Sense", "Sight", "Hearing", "Smell", "Taste", "Touch"],
+        "keywords_bm": ["mata", "telinga", "hidung", "lidah", "kulit"],
+        "keywords_en": ["eyes", "ears", "nose", "tongue", "skin"],
+        "summary_bm": "Memerhati bermaksud menggunakan mata, telinga, hidung, lidah, dan kulit untuk mengetahui tentang sesuatu benda.",
+        "summary_en": "Observing means using eyes, ears, nose, tongue, and skin to find out about something.",
+        "memory_tip_bm": "Ingat '5 Kawan': Mata (Lihat), Telinga (Dengar), Hidung (Hidu), Lidah (Rasa), Kulit (Sentuh).",
+        "memory_tip_en": "Remember the '5 Friends': Eyes (See), Ears (Hear), Nose (Smell), Tongue (Taste), Skin (Touch).",
+        "common_mistakes_bm": [
+          "Murid sering berfikir memerhati hanya menggunakan mata, padahal ia melibatkan kelima-lima deria."
+        ],
+        "common_mistakes_en": [
+          "Pupils often think observing is only using eyes, whereas it involves all five senses."
+        ],
+        "faq_bm": [
+          {
+            "q": "Adakah merasa dengan lidah selamat untuk semua benda?",
+            "a": "Tidak! Kita tidak boleh merasa atau menghidu bahan yang tidak diketahui di dalam makmal sains."
+          }
+        ],
+        "faq_en": [
+          {
+            "q": "Is tasting with our tongue safe for everything?",
+            "a": "No! We cannot taste or smell unknown substances in the science lab."
+          }
+        ],
+        "daily_application_bm": "Memilih buah oren yang manis dengan melihat warnanya, menghidu baunya, dan merasa kulitnya.",
+        "daily_application_en": "Choosing a sweet orange by seeing its color, smelling it, and feeling its skin.",
+        "moral_values_bm": "Bersyukur dengan deria yang dikurniakan Tuhan.",
+        "moral_values_en": "Being thankful for the senses bestowed by God.",
+        "stem_connection_bm": "Jurutera menggunakan penderia (sensor) pada robot untuk meniru deria manusia.",
+        "stem_connection_en": "Engineers use sensors on robots to mimic human senses.",
+        "related_careers_bm": ["Saintis", "Doktor", "Tukang Masak"],
+        "related_careers_en": ["Scientist", "Doctor", "Chef"],
+        "experiment_suggestion_bm": "Tutup mata rakan, dan beri mereka objek untuk dihidu, disentuh dan didengar. Minta mereka teka objek tersebut.",
+        "experiment_suggestion_en": "Blindfold a friend, give them objects to smell, touch, and hear. Ask them to guess the object.",
+        "suggested_svgs": [
+          "svg_eye", "svg_ear", "svg_nose", "svg_tongue", "svg_hand"
+        ]
+      }
+    ]
+  }
+]

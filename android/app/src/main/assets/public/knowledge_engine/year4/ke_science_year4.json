@@ -1,0 +1,84 @@
+[
+  {
+    "topic_id": "KE_Y4_T2",
+    "year": 4,
+    "theme_bm": "Sains Hayat",
+    "theme_en": "Life Science",
+    "title_bm": "Manusia",
+    "title_en": "Humans",
+    "subtopics": [
+      {
+        "subtopic_id": "KE_Y4_T2_S1",
+        "title_bm": "Organ Pernafasan Manusia",
+        "title_en": "Human Respiratory Organs",
+        "content_standard": "2.1 Pernafasan Manusia",
+        "learning_standard": "2.1.1 Mengenal pasti organ yang terlibat dalam proses pernafasan. 2.1.2 Memerihalkan proses pernafasan dari aspek laluan udara.",
+        "learning_objective_bm": "Murid dapat menyatakan organ pernafasan dan melakar laluan udara semasa menarik dan menghembus nafas.",
+        "learning_objective_en": "Pupils are able to state the respiratory organs and draw the air pathway during inhalation and exhalation.",
+        "introduction_bm": "Manusia bernafas untuk hidup. Semasa bernafas, udara masuk dan keluar dari badan kita.",
+        "introduction_en": "Humans breathe to live. During breathing, air enters and leaves our body.",
+        "step_by_step_bm": [
+          "1. Kenal pasti organ pernafasan: Hidung, Trakea, Peparu.",
+          "2. Laluan udara tarik nafas: Hidung -> Trakea -> Peparu.",
+          "3. Semasa tarik nafas, dada menaik dan mengembang.",
+          "4. Laluan udara hembus nafas: Peparu -> Trakea -> Hidung.",
+          "5. Semasa hembus nafas, dada menurun dan mengempis."
+        ],
+        "step_by_step_en": [
+          "1. Identify respiratory organs: Nose, Trachea, Lungs.",
+          "2. Air pathway for inhalation: Nose -> Trachea -> Lungs.",
+          "3. During inhalation, the chest moves up and expands.",
+          "4. Air pathway for exhalation: Lungs -> Trachea -> Nose.",
+          "5. During exhalation, the chest moves down and deflates."
+        ],
+        "important_facts_bm": [
+          "Udara sedutan mengandungi lebih banyak oksigen.",
+          "Udara hembusan mengandungi lebih banyak karbon dioksida."
+        ],
+        "important_facts_en": [
+          "Inhaled air contains more oxygen.",
+          "Exhaled air contains more carbon dioxide."
+        ],
+        "terms_bm": ["Tarik Nafas", "Hembus Nafas", "Hidung", "Trakea", "Peparu", "Oksigen", "Karbon Dioksida"],
+        "terms_en": ["Inhale", "Exhale", "Nose", "Trachea", "Lungs", "Oxygen", "Carbon Dioxide"],
+        "keywords_bm": ["laluan", "udara", "dada"],
+        "keywords_en": ["pathway", "air", "chest"],
+        "summary_bm": "Manusia bernafas menggunakan hidung, trakea dan peparu. Tarik nafas mengambil oksigen, hembus nafas mengeluarkan karbon dioksida.",
+        "summary_en": "Humans breathe using the nose, trachea, and lungs. Inhaling takes in oxygen, exhaling gives out carbon dioxide.",
+        "memory_tip_bm": "HTP (Hidung, Trakea, Peparu) untuk Tarik. PTH (Peparu, Trakea, Hidung) untuk Hembus.",
+        "memory_tip_en": "NTL (Nose, Trachea, Lungs) for Inhale. LTN (Lungs, Trachea, Nose) for Exhale.",
+        "common_mistakes_bm": [
+          "Menyatakan organ pernafasan ialah jantung (salah, jantung untuk darah)."
+        ],
+        "common_mistakes_en": [
+          "Stating the respiratory organ is the heart (incorrect, heart is for blood)."
+        ],
+        "faq_bm": [
+          {
+            "q": "Kenapa kita bernafas lebih laju semasa berlari?",
+            "a": "Kerana badan kita perlukan lebih banyak oksigen untuk menghasilkan tenaga."
+          }
+        ],
+        "faq_en": [
+          {
+            "q": "Why do we breathe faster when running?",
+            "a": "Because our body needs more oxygen to produce energy."
+          }
+        ],
+        "daily_application_bm": "Bernafas dalam-dalam (deep breathing) apabila berasa tertekan (stress) dapat menenangkan fikiran.",
+        "daily_application_en": "Deep breathing when stressed can calm the mind.",
+        "moral_values_bm": "Mensyukuri nikmat kesihatan dan udara yang bersih.",
+        "moral_values_en": "Being thankful for good health and clean air.",
+        "stem_connection_bm": "Jurutera bioperubatan mencipta mesin pernafasan (ventilator) untuk membantu pesakit yang sukar bernafas.",
+        "stem_connection_en": "Biomedical engineers create breathing machines (ventilators) to help patients who have difficulty breathing.",
+        "related_careers_bm": ["Pakar Respirologi", "Jururawat"],
+        "related_careers_en": ["Respirologist", "Nurse"],
+        "experiment_suggestion_bm": "Bina model peparu menggunakan botol plastik, straw dan belon.",
+        "experiment_suggestion_en": "Build a lung model using a plastic bottle, straws, and balloons.",
+        "suggested_svgs": [
+          "svg_respiratory_system", "svg_chest_movement"
+        ]
+      }
+    ]
+  }
+]

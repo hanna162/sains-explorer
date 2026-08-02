@@ -1,0 +1,37 @@
+[
+  {
+    "id": "GAME_MEM_Y1_01",
+    "year": 1,
+    "topic": "Benda Hidup dan Benda Bukan Hidup",
+    "subtopic": "Ciri-ciri Benda Hidup",
+    "contentStandard": "3.1 Benda hidup dan benda bukan hidup",
+    "learningStandard": "3.1.1 Membanding dan membezakan benda hidup dan benda bukan hidup",
+    "difficulty": "mudah",
+    "bloom": "Mengingat",
+    "pbd": "TP2",
+    "kbat": false,
+    "type": "memory_game",
+    "question_bm": "Padankan gambar benda hidup dengan pasangan yang betul.",
+    "question_en": "Match the image of the living thing with its correct pair.",
+    "options_bm": [],
+    "options_en": [],
+    "answer": 0,
+    "explanation_bm": "Benda hidup memerlukan air, makanan, membiak, bernafas dan membesar.",
+    "explanation_en": "Living things need water, food, reproduce, breathe, and grow.",
+    "hint_bm": "Cari gambar yang serupa.",
+    "hint_en": "Find the identical pictures.",
+    "svgReference": "svg_living_things",
+    "tags": ["game", "memory", "benda_hidup"],
+    "gameData": {
+      "pairs": [
+        { "id": "pair1", "card1_svg": "svg_cat", "card2_text_bm": "Kucing", "card2_text_en": "Cat" },
+        { "id": "pair2", "card1_svg": "svg_tree", "card2_text_bm": "Pokok", "card2_text_en": "Tree" },
+        { "id": "pair3", "card1_svg": "svg_bird", "card2_text_bm": "Burung", "card2_text_en": "Bird" },
+        { "id": "pair4", "card1_svg": "svg_fish", "card2_text_bm": "Ikan", "card2_text_en": "Fish" },
+        { "id": "pair5", "card1_svg": "svg_human", "card2_text_bm": "Manusia", "card2_text_en": "Human" }
+      ],
+      "timeLimit": 60,
+      "lives": 3
+    }
+  }
+]

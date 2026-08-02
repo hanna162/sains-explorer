@@ -1,0 +1,32 @@
+[
+  {
+    "id": "INFO_Y4_T2",
+    "year": 4,
+    "topic": "Manusia",
+    "subtopic": "Pernafasan Manusia",
+    "title_bm": "Laluan Udara Semasa Bernafas",
+    "title_en": "Air Pathway During Breathing",
+    "panels": [
+      {
+        "step": 1,
+        "action_bm": "Tarik Nafas",
+        "action_en": "Inhale",
+        "path_bm": "Hidung ➔ Trakea ➔ Peparu",
+        "path_en": "Nose ➔ Trachea ➔ Lungs",
+        "svg_id": "svg_inhale_path",
+        "desc_bm": "Dada menaik dan mengembang. Udara masuk kaya oksigen.",
+        "desc_en": "Chest moves up and expands. Entering air is rich in oxygen."
+      },
+      {
+        "step": 2,
+        "action_bm": "Hembus Nafas",
+        "action_en": "Exhale",
+        "path_bm": "Peparu ➔ Trakea ➔ Hidung",
+        "path_en": "Lungs ➔ Trachea ➔ Nose",
+        "svg_id": "svg_exhale_path",
+        "desc_bm": "Dada menurun dan mengempis. Udara keluar kaya karbon dioksida.",
+        "desc_en": "Chest moves down and deflates. Exiting air is rich in carbon dioxide."
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "MM_Y3_T3",
+    "year": 3,
+    "topic": "Manusia",
+    "subtopic": "Gigi Manusia",
+    "type": "mindmap",
+    "nodes": [
+      { "id": "root", "label_bm": "GIGI MANUSIA", "label_en": "HUMAN TEETH", "color": "#f87171" },
+      { "id": "t1", "parentId": "root", "label_bm": "Jenis Gigi", "label_en": "Types of Teeth", "color": "#60a5fa" },
+      { "id": "t1a", "parentId": "t1", "label_bm": "Kacip", "label_en": "Incisor", "color": "#93c5fd" },
+      { "id": "t1b", "parentId": "t1", "label_bm": "Taring", "label_en": "Canine", "color": "#93c5fd" },
+      { "id": "t1c", "parentId": "t1", "label_bm": "Geraham", "label_en": "Molar", "color": "#93c5fd" },
+      { "id": "t2", "parentId": "root", "label_bm": "Set Gigi", "label_en": "Set of Teeth", "color": "#4ade80" },
+      { "id": "t2a", "parentId": "t2", "label_bm": "Gigi Susu (20)", "label_en": "Milk Teeth (20)", "color": "#86efac" },
+      { "id": "t2b", "parentId": "t2", "label_bm": "Gigi Kekal (32)", "label_en": "Permanent Teeth (32)", "color": "#86efac" },
+      { "id": "t3", "parentId": "root", "label_bm": "Penjagaan", "label_en": "Dental Care", "color": "#facc15" },
+      { "id": "t3a", "parentId": "t3", "label_bm": "Gosok Gigi", "label_en": "Brush Teeth", "color": "#fef08a" },
+      { "id": "t3b", "parentId": "t3", "label_bm": "Jumpa Doktor", "label_en": "Visit Dentist", "color": "#fef08a" }
+    ]
+  }
+]
