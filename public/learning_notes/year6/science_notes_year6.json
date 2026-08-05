@@ -1,0 +1,865 @@
+[
+  {
+    "year": 6,
+    "theme": "Inkuiri dalam Sains",
+    "unit": "Unit 1: Kemahiran Saintifik",
+    "topic": "Kemahiran Saintifik",
+    "subtopic": "Kemahiran Proses Sains & Mengeksperimen",
+    "standardKandungan": "1.1 Kemahiran Proses Sains",
+    "standardPembelajaran": "1.1.1 Mengeksperimen",
+    "objective": "Merancang dan menjalankan eksperimen untuk menguji hipotesis dengan mengawal pemboleh ubah.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Eksperimen",
+      "Hipotesis",
+      "Pemboleh ubah dimalarkan",
+      "Pemboleh ubah dimanipulasi",
+      "Pemboleh ubah bergerak balas",
+      "Laporan"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Mengulang kaji 12 Kemahiran Proses Sains (KPS).\n- Minggu 2: Mengenal pasti pemboleh ubah dan membina hipotesis.\n- Minggu 3: Merancang dan menjalankan eksperimen lengkap.\n\n### 🔬 Mengeksperimen\nMengeksperimen adalah kemahiran menguji hipotesis dengan merancang penyiasatan, mengumpulkan data, dan membuat kesimpulan.\n\n#### Langkah-langkah Mengeksperimen\n| Langkah | Penerangan |\n|---|---|\n| **1. Mengenal pasti masalah** | Apa yang ingin disiasat? |\n| **2. Membuat hipotesis** | Tekaan awal berdasarkan pengalaman. (Contoh: Semakin..., semakin...) |\n| **3. Mengawal pemboleh ubah** | Tentukan apa yang diubah, apa yang diukur, apa yang dikekalkan. |\n| **4. Merancang eksperimen** | Sediakan radas, bahan, dan langkah kerja. |\n| **5. Menjalankan eksperimen** | Lakukan eksperimen dengan berhati-hati. |\n| **6. Mengumpul data** | Catat keputusan dalam bentuk jadual atau graf. |\n| **7. Menganalisis data** | Tafsirkan corak perubahan (menaik/menurun). |\n| **8. Membuat kesimpulan** | Adakah hipotesis diterima atau ditolak? |\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyatakan maksud pemboleh ubah (dimanipulasi, bergerak balas, dimalarkan).\n- [ ] Membina hipotesis yang betul bagi satu penyiasatan.\n- [ ] Menulis laporan eksperimen yang lengkap.\n\n### 💡 Tahukah Anda?\nTahukah anda? Sains bukanlah sentiasa mendapat jawapan yang betul pada kali pertama. Thomas Edison gagal ribuan kali sebelum berjaya mencipta mentol! Eksperimen yang 'gagal' juga memberikan maklumat yang sangat berguna.\n\n### 🇲🇾 Contoh di Malaysia\nSemasa menjalankan eksperimen sains di sekolah di Malaysia (seperti menguji ketahanan model jambatan), murid akan membentangkan hasil laporan mereka di hadapan kelas, menerapkan kemahiran komunikasi (berkomunikasi) dan mengeksperimen secara kolaboratif.\n\n### ⚠️ Amaran Keselamatan\n- Patuhi peraturan Bilik Sains: Jangan merasa, menghidu bahan tanpa kebenaran guru. Ikat rambut yang panjang dan pakai cermin mata keselamatan jika perlu.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti mampu **mengawal pemboleh ubah**. Ingat:\n- **Dimanipulasi**: Apa yang KITA ubah (Berbeza).\n- **Bergerak balas**: Apa yang KITA perhati/ukur (Keputusan).\n- **Dimalarkan**: Apa yang SAMA (Ditetapkan).\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik Pemboleh Ubah: **M**akan **B**urger **M**alam.\n- **M**akan (Dimanipulasi)\n- **B**urger (Bergerak balas)\n- **M**alam (Dimalarkan)\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Apa yang perlu dibuat jika keputusan eksperimen tidak menyokong hipotesis?**\nA: Catat pemerhatian sebenar dan nyatakan dalam kesimpulan bahawa hipotesis ditolak (tidak diterima). Jangan ubah data!\n\n### 📝 Semak Kefahaman\n1. Senaraikan 3 jenis pemboleh ubah.\n2. Nyatakan satu corak (trend) jika data menunjukkan perubahan suhu: 30°C, 35°C, 40°C.\n3. Apakah langkah terakhir selepas menjalankan eksperimen?\n\n### 🚀 Cabaran Mini\nCuba buat eksperimen mudah di rumah: Masukkan sebiji telur ke dalam air paip. Kemudian tambah garam sesudu demi sesudu. Apakah pemboleh ubah dimanipulasi? (Jawapan: Jumlah garam).\n\n### 🌟 Kata-Kata Galakan\nKamu kini adalah seorang Saintis Junior! Saintis sentiasa bertanya 'Mengapa?' dan 'Bagaimana?'\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 1)\n- **Ringkasan Konsep Tahun 4–6**: Kamu telah belajar pelbagai KPS dari asas pemerhatian hingga mengeksperimen penuh. Kemahiran ini adalah tulang belakang sains.\n- **Hubungan Topik**: KPS akan digunakan dalam SETIAP eksperimen fizik, kimia, dan biologi di sekolah menengah.\n- **Istilah Asas**: Hipotesis (Hypothesis), Pemboleh ubah tak bersandar (Dimanipulasi / Independent variable), Pemboleh ubah bersandar (Bergerak balas / Dependent variable), Pemboleh ubah dimalarkan (Constant).\n- **Ulang kaji**: Mantapkan kemahiran menulis hipotesis dengan format \"Jika..., maka...\" atau \"Semakin..., semakin...\".",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Review 12 Science Process Skills (SPS).\n- Week 2: Identify variables and build hypotheses.\n- Week 3: Plan and conduct a full experiment.\n\n### 🔬 Experimenting\nExperimenting is the skill of testing a hypothesis by planning an investigation, gathering data, and drawing a conclusion.\n\n#### Steps in Experimenting\n| Step | Description |\n|---|---|\n| **1. Identify the problem** | What do you want to investigate? |\n| **2. Make a hypothesis** | An initial guess based on experience. |\n| **3. Control variables** | Determine what is changed, measured, and kept the same. |\n| **4. Plan experiment** | Prepare apparatus, materials, and steps. |\n| **5. Conduct experiment** | Carry out the experiment carefully. |\n| **6. Collect data** | Record results in tables or graphs. |\n| **7. Analyze data** | Interpret trends (increasing/decreasing). |\n| **8. Make conclusion** | Is the hypothesis accepted or rejected? |\n\n### ✅ Learning Outcomes Checklist\n- [ ] State the meaning of manipulated, responding, and constant variables.\n- [ ] Construct a correct hypothesis.\n- [ ] Write a complete experiment report.\n\n### 💡 Did You Know?\nDid you know? Science isn't always about being right the first time. Thomas Edison failed thousands of times before inventing the light bulb!\n\n### 🇲🇾 Example in Malaysia\nDuring science experiments in Malaysian schools (e.g., testing bridge models), students present their reports, applying both communication skills and collaborative experimenting.\n\n### ⚠️ Safety Warning\n- Follow Science Room rules: Do not taste or smell chemicals without permission.\n\n### 🎯 What Students Need to Master\nMastering **variables** is crucial:\n- **Manipulated**: What WE change.\n- **Responding**: What WE measure (Result).\n- **Constant**: What is kept the SAME.\n\n### 💡 Tips for Remembering (Mnemonic)\nMnemonic for Variables (MRC): **M**onkeys **R**un **C**razy (Manipulated, Responding, Constant).\n\n### ❓ FAQ\n**Q: What if the results don't support the hypothesis?**\nA: Record the actual data and state that the hypothesis is rejected. Never fake data!\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. List the 3 types of variables.\n2. State the trend if temperatures are: 30°C, 35°C, 40°C.\n3. What is the final step of an experiment?\n\n### 🚀 Mini Challenge\nTry at home: Put an egg in tap water. Add salt spoonful by spoonful until it floats. What is the manipulated variable? (Answer: Amount of salt).\n\n### 🌟 Words of Encouragement\nYou are now a Junior Scientist! Always keep asking 'Why?' and 'How?'!\n\n### 🎓 Preparation for Secondary School (Form 1)\n- **Concept Summary**: You have learned all SPS. These are the backbone of all sciences.\n- **Topic Relation**: SPS is used in every Physics, Chemistry, and Biology experiment.\n- **Key Terms**: Independent variable (Manipulated), Dependent variable (Responding), Constant.\n- **Revision**: Practice writing hypotheses in \"If... then...\" format.",
+    "ringkasan": "Kemahiran mengeksperimen memerlukan gabungan semua KPS, bermula daripada mengenal pasti masalah, membina hipotesis, hinggalah membuat kesimpulan.",
+    "faktaPenting": [
+      "Pemboleh ubah dimanipulasi ialah faktor yang sengaja diubah dalam eksperimen.",
+      "Pemboleh ubah dimalarkan mesti kekal sama untuk memastikan ujian adalah adil (fair test)."
+    ],
+    "tipsMengingat": "Semakin (Dimanipulasi), Semakin (Bergerak Balas).",
+    "kesalahanLazim": "Keliru antara corak (trend) dengan kesimpulan. Corak hanyalah jawapan 'Menaik, menurun, mendatar'.",
+    "contohKehidupan": "Mengubah suhu ketuhar (dimanipulasi) untuk melihat tempoh kek masak (bergerak balas) ialah satu proses mengeksperimen.",
+    "aplikasiDunia": "Saintis perubatan menjalankan eksperimen ke atas ubat (vaksin) untuk menguji keberkesanannya sebelum diberikan kepada manusia.",
+    "aktivitiRumah": "Jalankan eksperimen saiz payung terjun mainan dan masa jatuhan. Tulis laporannya.",
+    "stemCorner": "Reka carta alir (flowchart) interaktif langkah-langkah mengeksperimen di atas kertas bersaiz besar.",
+    "kbat": "Bagaimanakah kamu merancang satu eksperimen untuk membuktikan bahawa ais melebur lebih cepat di tempat yang berangin?",
+    "aiTutorSummary": "Sains itu satu pengembaraan! Kita meneka (hipotesis), kita uji (eksperimen), dan kita belajar (kesimpulan) daripadanya!",
+    "petaMinda": {
+      "title": "Mengeksperimen",
+      "nodes": [
+        "Mengenal Pasti Masalah",
+        "Hipotesis",
+        "Kawal Pemboleh Ubah",
+        "Jalankan Eksperimen",
+        "Kesimpulan"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Pemboleh ubah dimalarkan",
+        "definition": "Faktor yang ditetapkan (tidak diubah) sepanjang eksperimen."
+      },
+      {
+        "term": "Hipotesis",
+        "definition": "Satu penyataan umum tentang hubungan antara pemboleh ubah."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Constant variable",
+        "definition": "A factor kept the same throughout the experiment."
+      },
+      {
+        "term": "Hypothesis",
+        "definition": "A general statement about the relationship between variables."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Faktor yang diubah",
+        "back": "Pemboleh ubah dimanipulasi"
+      },
+      {
+        "front": "Jawapan 'Menaik' atau 'Menurun'",
+        "back": "Corak / Trend"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Factor that is changed",
+        "back": "Manipulated variable"
+      },
+      {
+        "front": "Answer 'Increasing' or 'Decreasing'",
+        "back": "Trend"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"30\" width=\"140\" height=\"140\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\" rx=\"10\"/><line x1=\"50\" y1=\"60\" x2=\"150\" y2=\"60\" stroke=\"#94a3b8\" stroke-width=\"4\"/><line x1=\"50\" y1=\"80\" x2=\"150\" y2=\"80\" stroke=\"#94a3b8\" stroke-width=\"4\"/><line x1=\"50\" y1=\"100\" x2=\"120\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"4\"/><circle cx=\"140\" cy=\"140\" r=\"15\" fill=\"#3b82f6\"/><path d=\"M135 140 L140 145 L150 135\" fill=\"none\" stroke=\"white\" stroke-width=\"3\"/></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Sains Hayat",
+    "unit": "Unit 2: Manusia",
+    "topic": "Manusia",
+    "subtopic": "Sistem Saraf Manusia",
+    "standardKandungan": "2.1 Pembiakan Manusia, 2.2 Sistem Saraf",
+    "standardPembelajaran": "2.2.1 Mengenal pasti jenis sistem saraf",
+    "objective": "Mengenal pasti dan memerihalkan fungsi sistem saraf pusat dan sistem saraf periferi.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Sistem saraf",
+      "Sistem saraf pusat",
+      "Sistem saraf periferi",
+      "Otak",
+      "Saraf tunjang",
+      "Tindakan terkawal",
+      "Tindakan luar kawal"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Mengulang kaji organ pembiakan (jika ada) dan pengenalan Sistem Saraf.\n- Minggu 2: Membezakan Sistem Saraf Pusat dan Sistem Saraf Periferi.\n- Minggu 3: Kepentingan menjaga sistem saraf.\n\n### 🧠 Sistem Saraf Manusia\nSistem saraf ialah sistem kawalan badan yang mengkoordinasi dan menghantar maklumat ke seluruh bahagian badan.\n\n#### Jadual Jenis Sistem Saraf\n| Sistem Saraf | Komponen | Fungsi Utama |\n|---|---|---|\n| **Sistem Saraf Pusat** | Otak & Saraf Tunjang | Menerima maklumat dan mengawal tindakan badan. Pusat kawalan utama. |\n| **Sistem Saraf Periferi** | Rangkaian saraf seluruh badan | Menghubungkan sistem saraf pusat dengan organ deria dan seluruh tubuh. |\n\n### ⚡ Tindakan Badan\n- **Tindakan Terkawal**: Tindakan yang kita sedar dan boleh kawal (Contoh: Menulis, berjalan). Dikawal oleh otak.\n- **Tindakan Luar Kawal**: Tindakan automatik (Contoh: Jantung berdegup, bernafas). Dikawal oleh medula oblongata di otak.\n- **Tindakan Refleks**: Tindakan sangat pantas tanpa difikir (Contoh: Menarik tangan dari benda panas). Dikawal oleh saraf tunjang.\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyatakan bahagian sistem saraf pusat.\n- [ ] Menerangkan fungsi sistem saraf periferi.\n- [ ] Membezakan tindakan terkawal dan luar kawal.\n\n### 💡 Tahukah Anda?\nTahukah anda? Impuls saraf boleh bergerak di dalam badan kita sepantas 400 kilometer sejam! Itulah sebabnya anda dapat menarik tangan dengan sangat cepat apabila tersentuh objek panas.\n\n### 🇲🇾 Contoh di Malaysia\nPenunggang motosikal di Malaysia **diwajibkan** memakai topi keledar. Ini bertujuan untuk melindungi tengkorak dan **otak** (sistem saraf pusat) daripada kecederaan maut jika berlaku kemalangan.\n\n### ⚠️ Amaran Keselamatan\n- Elakkan kecederaan pada bahagian belakang badan (tulang belakang) kerana ia melindungi saraf tunjang. Kecederaan saraf tunjang boleh menyebabkan lumpuh.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti dapat membezakan bahawa **saraf pusat** ibarat 'komputer utama', manakala **saraf periferi** ibarat 'kabel-kabel' yang bersambung ke seluruh rumah.\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik: **P**usat = **P**emikir (Otak & Saraf Tunjang). **P**eriferi = **P**enghubung.\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Apa berlaku jika saraf periferi terputus?**\nA: Bahagian badan yang disambungkan ke saraf tersebut akan hilang deria rasa dan tidak boleh digerakkan (lumpuh sementara/kekal).\n\n### 📝 Semak Kefahaman\n1. Otak dan saraf tunjang membentuk sistem saraf apa?\n2. Berikan satu contoh tindakan luar kawal.\n3. Mengapakah topi keledar penting untuk sistem saraf kita?\n\n### 🚀 Cabaran Mini\nMinta rakan lepaskan pembaris dari atas, dan kamu cuba tangkap secepat mungkin. Ini menguji masa tindak balas sistem saraf kamu!\n\n### 🌟 Kata-Kata Galakan\nBadan kita umpama mesin bio-teknologi yang sangat hebat ciptaan Tuhan! Jaga tubuh badanmu dengan baik!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 1)\n- **Ringkasan Konsep Tahun 4–6**: Tahun 4 (Pernafasan, Perkumuhan), Tahun 5 (Rangka, Darah), Tahun 6 (Sistem Saraf & Pembiakan). Semua ini membentuk 'Sistem Tubuh Manusia'.\n- **Hubungan Topik**: Sistem saraf berkait rapat dengan organ deria (mata, telinga) untuk bertindak balas terhadap rangsangan.\n- **Istilah Asas**: Sistem saraf pusat (Central nervous system/CNS), Sistem saraf periferi (Peripheral nervous system/PNS), Impuls (Impulse).\n- **Ulang kaji**: Fahami perkaitan antara sistem-sistem dalam badan (Contoh: Saraf mengawal pernafasan dan jantung).",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Introduction to the Nervous System.\n- Week 2: Differentiate Central and Peripheral Nervous Systems.\n- Week 3: Importance of caring for the nervous system.\n\n### 🧠 Human Nervous System\nThe nervous system is the body's control system that coordinates and transmits information throughout the body.\n\n#### Table of Nervous System Types\n| Nervous System | Components | Main Function |\n|---|---|---|\n| **Central Nervous System** | Brain & Spinal Cord | Receives information and controls actions. The main control center. |\n| **Peripheral Nervous System**| Network of nerves | Connects the central nervous system to sensory organs and the rest of the body. |\n\n### ⚡ Body Actions\n- **Voluntary Action**: Actions we are aware of and control (e.g., Walking). Controlled by the brain.\n- **Involuntary Action**: Automatic actions (e.g., Heartbeat).\n- **Reflex Action**: Very fast automatic action (e.g., Pulling hand from hot object). Controlled by the spinal cord.\n\n### ✅ Learning Outcomes Checklist\n- [ ] State parts of the central nervous system.\n- [ ] Explain the function of the peripheral nervous system.\n- [ ] Differentiate voluntary and involuntary actions.\n\n### 💡 Did You Know?\nDid you know? Nerve impulses can travel up to 400 km/h in your body!\n\n### 🇲🇾 Example in Malaysia\nMotorcyclists in Malaysia must wear helmets. This protects the skull and **brain** (central nervous system) from fatal injuries.\n\n### ⚠️ Safety Warning\n- Avoid back injuries as the spine protects the spinal cord. Damage can lead to paralysis.\n\n### 🎯 What Students Need to Master\nUnderstand that the **central nervous system** is like the 'main computer', and the **peripheral nervous system** is the 'cables' connecting everything.\n\n### 💡 Tips for Remembering (Mnemonic)\nMnemonic: **C**entral = **C**omputer (Brain & Cord). **P**eripheral = **P**athways.\n\n### ❓ FAQ\n**Q: What happens if a peripheral nerve is cut?**\nA: The connected body part loses sensation and movement (paralysis).\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. Brain and spinal cord make up which nervous system?\n2. Give one example of an involuntary action.\n3. Why are helmets important for our nervous system?\n\n### 🚀 Mini Challenge\nRuler drop test: Have a friend drop a ruler and you try to catch it. This tests your nervous system reaction time!\n\n### 🌟 Words of Encouragement\nYour body is an amazing bio-machine. Take good care of it!\n\n### 🎓 Preparation for Secondary School (Form 1)\n- **Concept Summary**: You've learned Respiration, Blood Circulation, and now Nervous System. They all work together.\n- **Key Terms**: Central Nervous System (CNS), Peripheral Nervous System (PNS), Impulses.\n- **Revision**: Understand how nervous system controls breathing and heart rate.",
+    "ringkasan": "Sistem saraf manusia terdiri daripada sistem saraf pusat (otak, saraf tunjang) dan sistem saraf periferi, yang mengawal tindakan tubuh.",
+    "faktaPenting": [
+      "Tindakan refleks dikawal oleh saraf tunjang untuk tindak balas pantas tanpa menunggu arahan otak.",
+      "Kerosakan otak boleh menjejaskan ingatan, pergerakan dan percakapan."
+    ],
+    "tipsMengingat": "Otak + Saraf Tunjang = PUSAT.",
+    "kesalahanLazim": "Murid menyangka sistem saraf periferi juga mengawal badan. Sebenarnya ia hanya PENGHANTAR maklumat (kabel).",
+    "contohKehidupan": "Mengelipkan mata untuk mengelak habuk (tindakan luar kawal / refleks).",
+    "aplikasiDunia": "Pakar neurologi mengkaji sistem saraf pesakit menggunakan imbasan MRI untuk melihat masalah pada otak atau saraf tunjang.",
+    "aktivitiRumah": "Lukis peta badan bersaiz besar di atas kertas mahjung dan lukiskan jaringan saraf menggunakan marker berbeza warna.",
+    "stemCorner": "Bina model otak dan saraf tunjang menggunakan plastisin.",
+    "kbat": "Mengapakah seseorang yang lumpuh kaki akibat kecederaan tulang belakang masih boleh menggerakkan tangannya?",
+    "aiTutorSummary": "Sistem saraf ni macam bos dan kabel-kabel dalam badan. Bos (Otak) hantar arahan melalui kabel (Saraf) kepada tangan untuk bergerak!",
+    "petaMinda": {
+      "title": "Sistem Saraf",
+      "nodes": [
+        "Saraf Pusat",
+        "Otak",
+        "Saraf Tunjang",
+        "Saraf Periferi",
+        "Tindakan Terkawal",
+        "Tindakan Luar Kawal"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Saraf Tunjang",
+        "definition": "Tisu saraf di dalam tulang belakang yang menyambungkan otak ke saraf periferi."
+      },
+      {
+        "term": "Tindakan Terkawal",
+        "definition": "Tindakan yang kita sedari dan dilakukan mengikut kehendak kita."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Spinal cord",
+        "definition": "Nerve tissue inside the spine connecting the brain to peripheral nerves."
+      },
+      {
+        "term": "Voluntary action",
+        "definition": "Action that we are aware of and do by choice."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Terdiri daripada otak dan saraf tunjang",
+        "back": "Sistem saraf pusat"
+      },
+      {
+        "front": "Tindakan automatik seperti pernafasan",
+        "back": "Tindakan luar kawal"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Consists of brain and spinal cord",
+        "back": "Central nervous system"
+      },
+      {
+        "front": "Automatic action like breathing",
+        "back": "Involuntary action"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M100 30 Q120 30 120 50 Q120 70 100 70 Q80 70 80 50 Q80 30 100 30 Z\" fill=\"#f87171\"/><path d=\"M96 70 L96 170 L104 170 L104 70 Z\" fill=\"#60a5fa\"/><path d=\"M100 90 L60 120\" stroke=\"#fbbf24\" stroke-width=\"2\"/><path d=\"M100 110 L140 140\" stroke=\"#fbbf24\" stroke-width=\"2\"/><text x=\"40\" y=\"45\" font-family=\"Arial\" font-size=\"10\">Otak</text><text x=\"110\" y=\"120\" font-family=\"Arial\" font-size=\"10\">Saraf Tunjang</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Sains Hayat",
+    "unit": "Unit 3: Mikroorganisma",
+    "topic": "Mikroorganisma",
+    "subtopic": "Mikroorganisma & Kesannya",
+    "standardKandungan": "3.1 Mikroorganisma",
+    "standardPembelajaran": "3.1.1 Jenis Mikroorganisma, 3.1.2 Proses Hidup",
+    "objective": "Mengenal pasti jenis mikroorganisma dan menyatakan bahawa mikroorganisma bernafas, bertumbuh dan bergerak.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Fungi",
+      "Bakteria",
+      "Virus",
+      "Protozoa",
+      "Alga",
+      "Mikroskop",
+      "Yis",
+      "Vaksin"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Mengenali 5 jenis mikroorganisma.\n- Minggu 2: Membuktikan proses hidup mikroorganisma (bernafas, bergerak, bertumbuh).\n- Minggu 3: Kesan buruk (penyakit) dan kegunaan mikroorganisma.\n\n### 🦠 Jenis Mikroorganisma\nMikroorganisma ialah hidupan seni yang tidak dapat dilihat dengan mata kasar, kecuali di bawah mikroskop (hanya sesetengah fungi boleh dilihat).\n\n#### Jadual 5 Jenis Mikroorganisma\n| Jenis | Penerangan | Contoh |\n|---|---|---|\n| **Fungi** | Ada yang boleh dilihat (Kulat), ada yang seni (Yis). Boleh buat roti kembang. | Kulat, Yis, Mukor (kulat roti) |\n| **Bakteria** | Wujud dalam pelbagai bentuk. Boleh ditemui di mana-mana. | E.coli, Salmonella |\n| **Alga** | Mempunyai klorofil, boleh membuat makanan sendiri (fotosintesis). | Spirogyra, Fitoplankton |\n| **Protozoa**| Hidup di habitat berair seperti kolam, tasik dan sungai. | Paramecium, Amoeba |\n| **Virus** | Paling seni! Hanya boleh dilihat guna mikroskop elektron. | HIV, Virus Influenza, Coronavirus |\n\n### 🧫 Proses Hidup Mikroorganisma\nMikroorganisma adalah hidupan, jadi ia melakukan proses hidup:\n1. **Bernafas**: Yis membebaskan gas karbon dioksida apabila bernafas (menyebabkan doh roti naik/kembang).\n2. **Bertumbuh**: Tompok hitam (kulat) pada roti semakin membesar dari hari ke hari.\n3. **Bergerak**: Paramecium bergerak di dalam air kolam.\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyatakan 5 jenis mikroorganisma.\n- [ ] Menerangkan 3 proses hidup mikroorganisma melalui eksperimen.\n- [ ] Menyenaraikan kegunaan (berfaedah) dan keburukan mikroorganisma.\n\n### 💡 Tahukah Anda?\nTahukah anda? Virus adalah satu-satunya mikroorganisma yang hanya membiak apabila ia berada di dalam sel hidupan lain (perumah). Di luar perumah, ia seperti benda bukan hidup!\n\n### 🇲🇾 Contoh di Malaysia\nPenghasilan makanan tradisional Malaysia seperti **Tapai**, **Tempeh** dan **Belacan** bergantung kepada proses penapaian oleh mikroorganisma (fungi/bakteria) yang berfaedah!\n\n### ⚠️ Amaran Keselamatan\n- Cuci tangan dengan sabun dan air bersih selepas menyentuh makanan basi atau selepas keluar dari tandas untuk membunuh bakteria berbahaya.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti dapat mengelaskan bahawa tidak semua mikroorganisma itu jahat. Bakteria baik (dalam yogurt) dan Yis (dalam roti/tapai) adalah contoh mikroorganisma berfaedah.\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik 5 Jenis Mikroorganisma: **F**arid **B**eli **A**iskrim **P**erisa **V**anila.\n(**F**ungi, **B**akteria, **A**lga, **P**rotozoa, **V**irus).\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Adakah antibiotik boleh membunuh virus seperti virus selsema?**\nA: Tidak. Antibiotik HANYA membunuh jangkitan **Bakteria**, bukan virus.\n\n### 📝 Semak Kefahaman\n1. Namakan mikroorganisma paling seni (kecil).\n2. Apakah gas yang dibebaskan oleh yis semasa bernafas?\n3. Namakan mikroorganisma yang boleh membuat makanannya sendiri seperti tumbuhan.\n\n### 🚀 Cabaran Mini\nEksperimen Roti: Letak sekeping roti yang dipercik air ke dalam beg plastik tertutup. Biarkan di tempat gelap selama 3 hari. Perhatikan 'tumbuhan' kelabu/hitam padanya. Itu adalah Fungi (Mukor/Kulat)! (Basuh tangan selepas mencuci eksperimen ini).\n\n### 🌟 Kata-Kata Galakan\nWalaupun mikroorganisma tidak dapat dilihat, kesannya sangat besar dalam kehidupan kita! \n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 1)\n- **Ringkasan Konsep Tahun 4–6**: Anda belajar bahawa hidupan bernafas, bergerak, bertumbuh, dan membiak. Mikroorganisma juga hidupan, jadi ia patuh pada peraturan biologi ini.\n- **Hubungan Topik**: Dalam Kesihatan (Sains Tingkatan 2), anda akan belajar mendalam tentang Penyakit Berjangkit dan Imuniti berpunca dari patogen (mikroorganisma).\n- **Istilah Asas**: Patogen (Mikroorganisma pembawa penyakit), Vaksin, Antibiotik.\n- **Ulang kaji**: Fahami keperluan asas pertumbuhan mikroorganisma (Air, Udara, Suhu sesuai, Nutrien, Keasidan).",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Learn 5 types of microorganisms.\n- Week 2: Prove life processes of microorganisms (breathe, move, grow).\n- Week 3: Harmful effects (diseases) and uses of microorganisms.\n\n### 🦠 Types of Microorganisms\nMicroorganisms are tiny living things that cannot be seen with the naked eye, except under a microscope.\n\n#### Table of 5 Types of Microorganisms\n| Type | Description | Example |\n|---|---|---|\n| **Fungi** | Some visible (mushrooms), some tiny (yeast). Makes bread rise. | Yeast, Mucor (bread mould) |\n| **Bacteria** | Exist in various shapes. Found everywhere. | E.coli, Salmonella |\n| **Algae** | Has chlorophyll, can make its own food (photosynthesis). | Spirogyra, Phytoplankton |\n| **Protozoa**| Live in aquatic habitats like ponds and lakes. | Paramecium, Amoeba |\n| **Virus** | The tiniest! Only visible under an electron microscope. | HIV, Influenza, Coronavirus |\n\n### 🧫 Life Processes of Microorganisms\nMicroorganisms are living things, so they carry out life processes:\n1. **Breathe**: Yeast releases carbon dioxide gas when it breathes (causing bread dough to rise).\n2. **Grow**: Black spots (mould) on bread grow larger day by day.\n3. **Move**: Paramecium swims in pond water.\n\n### ✅ Learning Outcomes Checklist\n- [ ] State 5 types of microorganisms.\n- [ ] Explain 3 life processes via experiments.\n- [ ] List the uses and harmful effects of microorganisms.\n\n### 💡 Did You Know?\nDid you know? Viruses are the only microorganisms that reproduce ONLY inside a living host cell. Outside, they act like non-living things!\n\n### 🇲🇾 Example in Malaysia\nTraditional Malaysian foods like **Tapai** and **Tempeh** rely on the fermentation process by beneficial microorganisms!\n\n### ⚠️ Safety Warning\n- Wash your hands with soap after handling spoiled food or using the toilet to kill harmful bacteria.\n\n### 🎯 What Students Need to Master\nStudents must understand that not all microorganisms are bad. Good bacteria (in yogurt) and Yeast (in bread) are useful.\n\n### 💡 Tips for Remembering (Mnemonic)\nMnemonic for 5 Types: **F**rogs **B**ought **A**pples, **P**ears, **V**eggies.\n(**F**ungi, **B**acteria, **A**lgae, **P**rotozoa, **V**irus).\n\n### ❓ FAQ\n**Q: Can antibiotics kill viruses like a cold virus?**\nA: No. Antibiotics ONLY kill **Bacteria**, not viruses.\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. Name the tiniest microorganism.\n2. What gas does yeast release when breathing?\n3. Name the microorganism that can make its own food.\n\n### 🚀 Mini Challenge\nBread Mould Experiment: Sprinkle water on bread, seal in a bag, put in a dark place for 3 days. Observe the Fungi (Mucor) growing!\n\n### 🌟 Words of Encouragement\nEven though we can't see them, microorganisms play a massive role in our world!\n\n### 🎓 Preparation for Secondary School (Form 1)\n- **Concept Summary**: You learn that microorganisms show all signs of living things.\n- **Key Terms**: Pathogens (Disease-causing microbes), Vaccines, Antibiotics.\n- **Revision**: Remember the conditions needed for microbe growth: Water, Air, suitable Temperature, Nutrients, Acidity.",
+    "ringkasan": "Mikroorganisma terbahagi kepada 5 kumpulan (Fungi, Bakteria, Alga, Protozoa, Virus) dan melakukan proses hidup, serta mendatangkan kesan baik dan buruk.",
+    "faktaPenting": [
+      "Virus adalah mikroorganisma paling kecil yang hanya boleh dilihat dengan mikroskop elektron.",
+      "Yis membebaskan gas karbon dioksida semasa bernafas menyebabkan adunan roti kembang."
+    ],
+    "tipsMengingat": "Virus = Paling Seni. Alga = Warna Hijau (Klorofil).",
+    "kesalahanLazim": "Murid keliru antara kulat (fungi) dan tumbuhan. Kulat BUKAN tumbuhan kerana ia tidak membuat makanannya sendiri (tiada klorofil).",
+    "contohKehidupan": "Pembuatan yogurt, keju, kicap, dan roti semuanya menggunakan bantuan mikroorganisma berfaedah.",
+    "aplikasiDunia": "Bakteria dan fungi digunakan dalam tangki rawatan kumbahan (loji kumbahan) untuk menguraikan sisa najis supaya air menjadi bersih sebelum dilepaskan ke sungai.",
+    "aktivitiRumah": "Bancuh sedikit yis bersama gula dan air suam dalam botol kosong, kemudian pasangkan belon di mulut botol. Lihat belon mengembang!",
+    "stemCorner": "Buat piring petri buatan sendiri menggunakan gelatin jernih dan swab tombol pintu untuk lihat bakteria bertumbuh.",
+    "kbat": "Bagaimanakah menyimpan ikan di dalam peti sejuk beku menghalang ikan daripada membusuk dengan cepat?",
+    "aiTutorSummary": "Kawan mikroskopik kita ni ada 5 geng. Ada yang tolong buat roti sedap, ada yang buat kita sakit perut. Kena rajin basuh tangan!",
+    "petaMinda": {
+      "title": "Mikroorganisma",
+      "nodes": [
+        "Fungi",
+        "Bakteria",
+        "Alga",
+        "Protozoa",
+        "Virus",
+        "Proses Hidup: Bernafas, Bertumbuh, Bergerak"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Mikroskop",
+        "definition": "Alat untuk melihat objek yang sangat halus dan seni yang tidak dapat dilihat dengan mata kasar."
+      },
+      {
+        "term": "Antibiotik",
+        "definition": "Ubat untuk membunuh atau merencatkan pertumbuhan bakteria."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Microscope",
+        "definition": "Instrument used to see very tiny objects invisible to naked eye."
+      },
+      {
+        "term": "Antibiotic",
+        "definition": "Medicine to kill or inhibit the growth of bacteria."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Mikroorganisma paling kecil",
+        "back": "Virus"
+      },
+      {
+        "front": "Mikroorganisma dalam yogurt",
+        "back": "Bakteria"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Tiniest microorganism",
+        "back": "Virus"
+      },
+      {
+        "front": "Microorganism in yogurt",
+        "back": "Bacteria"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"100\" r=\"50\" fill=\"#a7f3d0\"/><path d=\"M80 90 C85 85, 95 85, 100 90\" stroke=\"#059669\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"70\" cy=\"110\" r=\"5\" fill=\"#047857\"/><circle cx=\"120\" cy=\"120\" r=\"8\" fill=\"#047857\"/><circle cx=\"100\" cy=\"70\" r=\"4\" fill=\"#047857\"/><text x=\"75\" y=\"170\" font-family=\"Arial\" font-size=\"12\" fill=\"#064e3b\">Bakteria (Iustrasi)</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Sains Hayat",
+    "unit": "Unit 4: Interaksi Antara Hidupan",
+    "topic": "Interaksi Antara Hidupan",
+    "subtopic": "Persaingan & Simbiosis",
+    "standardKandungan": "4.1 Interaksi antara Haiwan, 4.2 Interaksi antara Tumbuhan",
+    "standardPembelajaran": "4.1.1 Persaingan Haiwan, 4.1.2 Simbiosis, 4.2.1 Persaingan Tumbuhan",
+    "objective": "Menjelaskan jenis interaksi antara haiwan dan tumbuhan sama ada intraspesies, interspesies, persaingan atau simbiosis.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Interaksi",
+      "Intraspesies",
+      "Interspesies",
+      "Persaingan",
+      "Simbiosis",
+      "Mutualisme",
+      "Komensalisme",
+      "Parasitisme"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Persaingan haiwan intraspesies dan interspesies.\n- Minggu 2: Simbiosis antara haiwan.\n- Minggu 3: Persaingan antara tumbuhan.\n\n### 🦁 Interaksi Haiwan\nHaiwan berinteraksi untuk mendapatkan keperluan hidup.\n1. **Intraspesies**: Interaksi antara haiwan **SAMA spesies** (Contoh: Semut dengan semut).\n2. **Interspesies**: Interaksi antara haiwan **BERLAINAN spesies** (Contoh: Singa dan dubuk).\n\n#### Faktor Persaingan Haiwan\n- Makanan\n- Air\n- Tempat tinggal (Kawasan / Ruang)\n- Pasangan (Hanya intraspesies sahaja!)\n\n### 🤝 Simbiosis Haiwan & Tumbuhan\nSimbiosis ialah hubungan rapat antara dua spesies berlainan yang hidup bersama.\n\n#### Jadual Jenis Simbiosis\n| Jenis | Penerangan | Contoh |\n|---|---|---|\n| **Mutualisme** | Kedua-duanya untung (+ / +) | Burung tiung (dapat kutu) & Kerbau (hilang kutu) |\n| **Komensalisme**| Satu untung, satu tak rugi (+ / 0) | Ikan remora & Ikan jerung |\n| **Parasitisme**| Satu untung, satu rugi (+ / -) | Kutu (untung) & Manusia (rugi) |\n\n### 🌱 Persaingan Tumbuhan\nTumbuhan tidak bersaing untuk pasangan. Mereka bersaing untuk:\n1. Air\n2. Cahaya matahari\n3. Ruang\n4. Nutrien\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyatakan 4 faktor persaingan haiwan.\n- [ ] Membezakan mutualisme, komensalisme dan parasitisme.\n- [ ] Menyatakan faktor persaingan tumbuhan.\n\n### 💡 Tahukah Anda?\nTahukah anda? Orkid liar yang tumbuh pada batang pokok besar ialah contoh komensalisme. Ia mendapat tempat tinggi untuk cahaya matahari, tetapi pokok besar itu langsung tidak terjejas!\n\n### 🇲🇾 Contoh di Malaysia\nBunga **Pakma (Rafflesia)** yang terdapat di hutan hujan Sabah/Sarawak ialah sejenis parasit yang menyerap nutrien daripada akar akar perumahnya tanpa membalas jasa.\n\n### ⚠️ Amaran Keselamatan\n- Berhati-hati dengan serangga parasit (seperti nyamuk dan pacat) semasa merentas hutan. Ia boleh menyebarkan penyakit.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti dapat membezakan bahawa **Intraspesies** (Intra = Dalam kumpulan sendiri), manakala **Interspesies** (Inter = Antara dua kumpulan berbeza, macam \"International\").\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik Simbiosis: \n- **Mu**tualisme = **Mu**afakat (Dua-dua gembira).\n- **Ko**mensalisme = **Ko**syong (Satu untung, satu lagi kosong/tiada efek).\n- **Para**sitisme = **Para**h (Satu untung, satu merana).\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Adakah pokok pakis langsuir (bird's nest fern) sejenis parasit?**\nA: Tidak. Ia adalah pokok tumpang (komensalisme). Ia buat makanan sendiri, cuma menumpang ruang di atas pokok.\n\n### 📝 Semak Kefahaman\n1. Nyatakan satu faktor persaingan yang hanya ada pada intraspesies haiwan.\n2. Ikan badut dan buran (anemone) ialah contoh simbiosis jenis apa?\n3. Namakan 4 sumber persaingan tumbuhan.\n\n### 🚀 Cabaran Mini\nTanam 10 biji benih kacang hijau dalam satu pasu sangat kecil, dan 2 biji dalam pasu besar. Selepas seminggu, perhatikan pasu mana pokoknya tumbuh lebih subur dan gemuk. (Mengkaji persaingan ruang & nutrien).\n\n### 🌟 Kata-Kata Galakan\nHidupan di Bumi saling bergantung. Kita juga saling memerlukan kawan-kawan!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 1 & 2)\n- **Ringkasan Konsep Tahun 4–6**: Tahun 4 kamu belajar rantai makanan (makan dan dimakan). Di Tahun 6, kamu nampak hubungan selain pemakanan, iaitu simbiosis.\n- **Hubungan Topik**: Interaksi inilah yang mengekalkan Keseimbangan Ekosistem yang akan kamu belajar dalam Bab Ekosistem (Tingkatan 2).\n- **Istilah Asas**: Mutualisme, Komensalisme, Parasitisme, Ekologi, Ekosistem, Patogen (sejenis parasit).\n- **Ulang kaji**: Ingat kembali bagaimana ketiadaan satu spesies boleh menjejaskan siratan makanan.",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Intraspecies and interspecies animal competition.\n- Week 2: Animal symbiosis.\n- Week 3: Plant competition.\n\n### 🦁 Animal Interactions\nAnimals interact to survive.\n1. **Intraspecies**: Same species (e.g., Ant and ant).\n2. **Interspecies**: Different species (e.g., Lion and hyena).\n\n#### Factors for Animal Competition\n- Food\n- Water\n- Space / Shelter\n- Mate (Intraspecies only!)\n\n### 🤝 Symbiosis\nSymbiosis is a close relationship between two different species living together.\n\n#### Table of Symbiosis Types\n| Type | Description | Example |\n|---|---|---|\n| **Mutualism** | Both benefit (+ / +) | Myna bird & Buffalo |\n| **Commensalism**| One benefits, one unaffected (+ / 0) | Remora fish & Shark |\n| **Parasitism**| One benefits, one harmed (+ / -) | Tick & Dog |\n\n### 🌱 Plant Competition\nPlants compete for:\n1. Water\n2. Sunlight\n3. Space\n4. Nutrients\n\n### ✅ Learning Outcomes Checklist\n- [ ] State 4 factors for animal competition.\n- [ ] Differentiate mutualism, commensalism, and parasitism.\n- [ ] State factors for plant competition.\n\n### 💡 Did You Know?\nDid you know? Wild orchids on big trees are commensalism. They get sunlight, and the big tree is unharmed!\n\n### 🇲🇾 Example in Malaysia\nThe **Rafflesia** flower in Malaysia's rainforests is a parasite that absorbs nutrients from host roots.\n\n### ⚠️ Safety Warning\n- Beware of parasitic insects like mosquitoes and leeches in the jungle.\n\n### 🎯 What Students Need to Master\n**Intraspecies** = Same species. **Interspecies** = Different species (like International).\n\n### 💡 Tips for Remembering (Mnemonic)\nMnemonic for Plant Competition: **W**e **S**ee **S**ome **N**uts (**W**ater, **S**unlight, **S**pace, **N**utrients).\n\n### ❓ FAQ\n**Q: Is bird's nest fern a parasite?**\nA: No. It is commensalism. It makes its own food, just taking up space on the tree.\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. What competition factor is only for intraspecies animals?\n2. Clownfish and anemone are what type of symbiosis?\n3. Name 4 resources plants compete for.\n\n### 🚀 Mini Challenge\nPlant 10 green bean seeds in a tiny pot, and 2 in a big pot. See which ones grow healthier after a week.\n\n### 🌟 Words of Encouragement\nLiving things depend on each other. We need our friends too!\n\n### 🎓 Preparation for Secondary School (Form 2)\n- **Concept Summary**: You learned food webs in Year 4, now you learn Symbiosis. These keep nature balanced.\n- **Key Terms**: Mutualism, Commensalism, Parasitism, Ecosystem.\n- **Revision**: Remember how removing one species breaks a food web.",
+    "ringkasan": "Haiwan dan tumbuhan saling berinteraksi melalui persaingan untuk mendapatkan sumber yang terhad, serta membina hubungan simbiosis.",
+    "faktaPenting": [
+      "Persaingan akan menjadi lebih sengit jika sumber alam semakin berkurang.",
+      "Tumbuhan yang menumpang seperti dedalu ialah parasit (mencuri nutrien pokok inang)."
+    ],
+    "tipsMengingat": "Mutualisme (+/+), Komensalisme (+/0), Parasitisme (+/-).",
+    "kesalahanLazim": "Menganggap lumut atau paku pakis yang menumpang pokok besar sebagai parasit. Ia bukan parasit, ia tidak hisap makanan pokok tersebut.",
+    "contohKehidupan": "Kucing jantan bergaduh di kawasan perumahan (persaingan kawasan & pasangan - intraspesies).",
+    "aplikasiDunia": "Petani menanam pokok buah jarak berjauhan untuk mengurangkan persaingan air dan nutrien (menghasilkan buah yang besar).",
+    "aktivitiRumah": "Cari contoh simbiosis di halaman rumah (contohnya semut dan afid pada daun).",
+    "stemCorner": "Bina diorama hutan hujan tropika yang menunjukkan contoh rantaian makanan dan hubungan simbiosis.",
+    "kbat": "Sekiranya sepasang harimau dan sepasang singa diletakkan di dalam sebuah sangkar tertutup yang besar, nyatakan jenis persaingan yang akan berlaku.",
+    "aiTutorSummary": "Alam semesta ini ibarat gelanggang! Ada haiwan yang bersaing untuk makanan, ada yang bekerjasama rapat macam ikan badut dan buran laut!",
+    "petaMinda": {
+      "title": "Interaksi Hidupan",
+      "nodes": [
+        "Intraspesies",
+        "Interspesies",
+        "Persaingan",
+        "Mutualisme",
+        "Komensalisme",
+        "Parasitisme"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Intraspesies",
+        "definition": "Interaksi antara spesies yang sama jenis."
+      },
+      {
+        "term": "Simbiosis",
+        "definition": "Hubungan rapat antara dua spesies berlainan yang hidup bersama."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Intraspecies",
+        "definition": "Interaction between the same species."
+      },
+      {
+        "term": "Symbiosis",
+        "definition": "Close relationship between two different species."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Kedua-dua haiwan dapat keuntungan",
+        "back": "Mutualisme"
+      },
+      {
+        "front": "Persaingan antara singa dan harimau",
+        "back": "Persaingan Interspesies"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Both animals benefit",
+        "back": "Mutualism"
+      },
+      {
+        "front": "Competition between lion and tiger",
+        "back": "Interspecies Competition"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"20\" width=\"80\" height=\"40\" fill=\"#34d399\" rx=\"5\"/><text x=\"15\" y=\"45\" font-family=\"Arial\" font-size=\"12\" fill=\"#064e3b\">Mutualisme (+/+)</text><rect x=\"10\" y=\"80\" width=\"100\" height=\"40\" fill=\"#60a5fa\" rx=\"5\"/><text x=\"15\" y=\"105\" font-family=\"Arial\" font-size=\"12\" fill=\"#1e3a8a\">Komensalisme (+/0)</text><rect x=\"10\" y=\"140\" width=\"90\" height=\"40\" fill=\"#f87171\" rx=\"5\"/><text x=\"15\" y=\"165\" font-family=\"Arial\" font-size=\"12\" fill=\"#7f1d1d\">Parasitisme (+/-)</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Sains Hayat",
+    "unit": "Unit 5: Pemeliharaan dan Pemuliharaan",
+    "topic": "Pemeliharaan dan Pemuliharaan",
+    "subtopic": "Kepupusan Haiwan & Tumbuhan",
+    "standardKandungan": "5.1 Pemeliharaan dan Pemuliharaan untuk Keseimbangan Alam",
+    "standardPembelajaran": "5.1.1 Haiwan Pupus, 5.1.2 Haiwan & Tumbuhan Diancam Kepupusan, 5.1.4 Pemeliharaan dan Pemuliharaan",
+    "objective": "Menyatakan haiwan yang telah pupus, mengenalpasti hidupan terancam, dan menerangkan cara memelihara dan memulihara alam.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Pupus",
+      "Terancam",
+      "Pemeliharaan",
+      "Pemuliharaan",
+      "Penebangan Hutan",
+      "Pusat Rehabilitasi"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Mengenali haiwan yang telah pupus.\n- Minggu 2: Mengenal pasti haiwan dan tumbuhan diancam kepupusan.\n- Minggu 3: Langkah pemeliharaan dan pemuliharaan.\n\n### 🦖 Haiwan yang Telah Pupus\nHaiwan yang tidak lagi wujud di muka Bumi.\nContoh: Dinosaur, Burung Dodo, Harimau Bertaring Lengkung, Mamot.\n\n### 🦧 Diancam Kepupusan\nBilangan spesies yang semakin berkurangan dan berisiko untuk lenyap sama sekali.\n- **Haiwan**: Orang utan, Harimau Malaya, Badak Sumatera, Penyu, Tapir.\n- **Tumbuhan**: Bunga Pakma (Rafflesia), Periuk Kera, Kacip Fatimah, Tongkat Ali.\n\n#### Faktor Ancaman\n| Faktor | Kesan |\n|---|---|\n| **Pembalakan haram** | Kemusnahan habitat (tempat tinggal) |\n| **Pemburuan haram** | Haiwan dibunuh untuk gading, kulit, tanduk |\n| **Pencemaran** | Air toksik dan tumpahan minyak membunuh hidupan air |\n\n### 🛡️ Pemeliharaan vs Pemuliharaan\n- **Pemeliharaan**: Mengekalkan keadaan asal alam semula jadi daripada musnah. (Contoh: Mewartakan hutan simpan, kempen kesedaran).\n- **Pemuliharaan**: Mengembalikan haiwan dan tumbuhan ke keadaan asal. (Contoh: Pusat rehabilitasi orang utan, menanam semula anak pokok).\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Memberi 2 contoh haiwan yang telah pupus.\n- [ ] Menyatakan faktor kepupusan haiwan.\n- [ ] Membezakan antara pemeliharaan dan pemuliharaan.\n\n### 💡 Tahukah Anda?\nTahukah anda? Burung Dodo pupus kerana mereka tidak tahu terbang dan tidak takut pada manusia, menjadikannya mangsa buruan yang paling mudah apabila pelayar tiba di pulaunya pada abad ke-17.\n\n### 🇲🇾 Contoh di Malaysia\nMalaysia mempunyai **Pusat Konservasi Gajah Kebangsaan di Kuala Gandah** dan **Pusat Pemuliharaan Orang Utan Sepilok** di Sabah, yang berfungsi untuk 'memulihara' (memulihkan) haiwan yang cedera sebelum dilepaskan semula.\n\n### ⚠️ Amaran Keselamatan\n- Jangan buang sampah plastik ke dalam laut. Penyu sering mati tercekik akibat menyangka plastik adalah obor-obor.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti dapat membezakan dua konsep ini.\n- **Pelihara** = JAGA apa yang ada supaya tak rosak.\n- **Pulihara** = RAWAT / TANAM SEMULA benda yang dah rosak.\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik: **Pelihara** = **P**agar (Lindungi sebelum musnah). **Pulihara** = **P**ulih (Baik pulih selepas rosak).\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Adakah dinosaur pupus disebabkan manusia?**\nA: Tidak. Dinosaur pupus berjuta-juta tahun dahulu akibat bencana alam (hentaman asteroid / gunung berapi), jauh sebelum wujudnya manusia!\n\n### 📝 Semak Kefahaman\n1. Berikan dua contoh haiwan diancam kepupusan di Malaysia.\n2. Namakan pusat yang merawat dan membesarkan haiwan yatim piatu.\n3. Apakah kesan pembalakan haram terhadap haiwan hutan?\n\n### 🚀 Cabaran Mini\nSemak barang-barang di rumah (perabot, dompet, perhiasan). Cari satu benda yang diperbuat daripada hasil haiwan atau pokok. Fikirkan bagaimana untuk kurangkan penggunaannya (Contoh: Kitar semula kertas untuk selamatkan pokok).\n\n### 🌟 Kata-Kata Galakan\nBumi ini kita pinjam daripada generasi akan datang. Jadilah wira alam sekitar!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 2)\n- **Ringkasan Konsep Tahun 4–6**: Anda tahu hidupan perlukan habitat. Jika habitat musnah, hidupan pupus.\n- **Hubungan Topik**: Pemuliharaan ialah sebahagian dari \"Dinamik Ekosistem\" dan penjagaan kitar karbon/oksigen di sekolah menengah.\n- **Istilah Asas**: Ekosistem, Konservasi (Pemuliharaan), Spesies endemik (hidup di kawasan tertentu saja seperti Orang Utan Borneo).\n- **Ulang kaji**: Kaitkan Pemuliharaan Hutan dengan Topik Fotosintesis (Hutan adalah paru-paru bumi).",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Learn about extinct animals.\n- Week 2: Identify endangered animals and plants.\n- Week 3: Steps for preservation and conservation.\n\n### 🦖 Extinct Animals\nAnimals that no longer exist on Earth.\nExample: Dinosaurs, Dodo bird, Saber-toothed tiger, Mammoth.\n\n### 🦧 Endangered Species\nSpecies whose numbers are decreasing and at risk of disappearing completely.\n- **Animals**: Orangutan, Malayan Tiger, Sumatran Rhino, Turtles, Tapir.\n- **Plants**: Rafflesia, Pitcher plant, Tongkat Ali.\n\n#### Threat Factors\n| Factor | Effect |\n|---|---|\n| **Illegal logging** | Habitat destruction |\n| **Illegal hunting** | Animals killed for tusks, skin, horns |\n| **Pollution** | Toxic water and oil spills kill marine life |\n\n### 🛡️ Preservation vs Conservation\n- **Preservation**: Maintaining the natural state of the environment. (Example: Forest reserves, awareness campaigns).\n- **Conservation**: Restoring animals and plants to their original state. (Example: Orangutan rehab centers, replanting trees).\n\n### ✅ Learning Outcomes Checklist\n- [ ] Give 2 examples of extinct animals.\n- [ ] State factors of extinction.\n- [ ] Differentiate preservation and conservation.\n\n### 💡 Did You Know?\nDid you know? The Dodo bird went extinct because it couldn't fly and wasn't afraid of humans, making it an easy target!\n\n### 🇲🇾 Example in Malaysia\nMalaysia has the **Kuala Gandah Elephant Conservation Centre** and **Sepilok Orangutan Rehab Centre** to 'conserve' and heal injured animals.\n\n### ⚠️ Safety Warning\n- Do not throw plastic in the sea. Turtles often choke thinking plastic bags are jellyfish.\n\n### 🎯 What Students Need to Master\n**Preservation** = Protect what is there. **Conservation** = Restore what is damaged.\n\n### 💡 Tips for Remembering (Mnemonic)\nPreservation = **P**rotect. Conservation = **C**ure/Fix.\n\n### ❓ FAQ\n**Q: Did humans cause dinosaurs to go extinct?**\nA: No. Dinosaurs went extinct millions of years ago due to natural disasters (asteroids), long before humans!\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. Give two examples of endangered animals in Malaysia.\n2. What do you call a place that heals orphaned animals?\n3. What is the effect of illegal logging on forest animals?\n\n### 🚀 Mini Challenge\nCheck items at home. Find one thing made from animal or tree products. Think how to reduce its use (e.g., Recycle paper to save trees).\n\n### 🌟 Words of Encouragement\nWe borrow this Earth from future generations. Be an environmental hero!\n\n### 🎓 Preparation for Secondary School (Form 2)\n- **Concept Summary**: Habitat destruction leads to extinction.\n- **Key Terms**: Ecosystem, Conservation, Endemic species.\n- **Revision**: Link forest conservation to Photosynthesis (Forests are Earth's lungs).",
+    "ringkasan": "Haiwan dan tumbuhan boleh diancam kepupusan akibat aktiviti manusia. Ia boleh dielakkan melalui langkah pemeliharaan dan pemuliharaan alam sekitar.",
+    "faktaPenting": [
+      "Tapir dan Orang Utan ialah spesies haiwan terlindung sepenuhnya di bawah undang-undang Malaysia.",
+      "Tumpahan minyak dari kapal memusnahkan terumbu karang dan habitat marin."
+    ],
+    "tipsMengingat": "Pembalakan = Hilang Tempat Tinggal. Pemburuan = Hilang Nyawa.",
+    "kesalahanLazim": "Menggunakan perkataan 'Pemuliharaan' untuk merujuk kepada mewartakan Taman Negara. Mewartakan ialah 'Pemeliharaan' (Mengekalkan yang sedia ada).",
+    "contohKehidupan": "Membawa beg kain sendiri ke pasar raya mengurangkan penggunaan plastik (satu langkah memelihara alam).",
+    "aplikasiDunia": "Kerajaan menggubal undang-undang yang ketat dan denda berjuta ringgit kepada pemburu haram untuk memelihara harimau liar.",
+    "aktivitiRumah": "Kumpulkan kertas terpakai di rumah selama seminggu dan hantar ke pusat kitar semula.",
+    "stemCorner": "Hasilkan kertas kitar semula baharu daripada kertas surat khabar lama yang dikisar bersama air.",
+    "kbat": "Pusat penetasan penyu menetas dan melepaskan anak penyu ke laut setiap tahun. Mengapakah bilangan penyu dewasa masih sangat sedikit di lautan?",
+    "aiTutorSummary": "Binatang-binatang hebat macam Harimau dan Penyu perlukan bantuan kita! Jom kita kitar semula dan jangan buang sampah merata-rata untuk jaga 'rumah' mereka!",
+    "petaMinda": {
+      "title": "Kepupusan",
+      "nodes": [
+        "Haiwan Telah Pupus (Dinosaur)",
+        "Diancam Kepupusan (Harimau)",
+        "Faktor (Pembalakan/Pemburuan)",
+        "Pemeliharaan (Taman Negara)",
+        "Pemuliharaan (Pusat Rehabilitasi)"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Pupus",
+        "definition": "Lenyap sama sekali dari muka bumi."
+      },
+      {
+        "term": "Pemuliharaan",
+        "definition": "Mengembalikan haiwan, tumbuhan dan alam sekitar ke keadaan asal yang baik."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Extinct",
+        "definition": "Completely wiped out from the face of the earth."
+      },
+      {
+        "term": "Conservation",
+        "definition": "Restoring animals, plants, and environment to their original good state."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Tumbuhan yang diancam kepupusan di Sabah",
+        "back": "Bunga Pakma (Rafflesia)"
+      },
+      {
+        "front": "Mewartakan hutan simpan",
+        "back": "Pemeliharaan"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Endangered plant in Sabah",
+        "back": "Rafflesia"
+      },
+      {
+        "front": "Gazetting forest reserves",
+        "back": "Preservation"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"80\" width=\"140\" height=\"40\" fill=\"#10b981\" rx=\"5\"/><text x=\"45\" y=\"105\" font-family=\"Arial\" font-size=\"12\" fill=\"#fff\">PEMELIHARAAN (Lindung)</text><rect x=\"30\" y=\"130\" width=\"140\" height=\"40\" fill=\"#3b82f6\" rx=\"5\"/><text x=\"45\" y=\"155\" font-family=\"Arial\" font-size=\"12\" fill=\"#fff\">PEMULIHARAAN (Rawat)</text><circle cx=\"100\" cy=\"40\" r=\"20\" fill=\"#ef4444\"/><text x=\"88\" y=\"45\" font-family=\"Arial\" font-size=\"12\" fill=\"#fff\">SOS!</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Sains Fizikal",
+    "unit": "Unit 6: Daya dan Kelajuan",
+    "topic": "Daya dan Kelajuan",
+    "subtopic": "Daya, Geseran dan Pengiraan Kelajuan",
+    "standardKandungan": "6.1 Daya, 6.2 Daya Geseran, 6.3 Kelajuan",
+    "standardPembelajaran": "6.1.1 Maksud Daya, 6.2.1 Daya Geseran, 6.3.1 Rumus Kelajuan",
+    "objective": "Menyatakan maksud daya, mengenal pasti kesan daya dan geseran, serta mengira kelajuan menggunakan formula.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Tarikan",
+      "Tolakan",
+      "Daya Geseran",
+      "Kelajuan",
+      "Jarak",
+      "Masa",
+      "Pelincir"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Tarikan, Tolakan dan Kesan Daya.\n- Minggu 2: Daya Geseran (Kebaikan & Keburukan).\n- Minggu 3: Formula dan pengiraan Kelajuan.\n\n### 🏋️‍♂️ Daya\nDaya ialah **Tarikan** atau **Tolakan** yang bertindak ke atas sesuatu objek.\n- **Kesan Daya**: \n  1. Menggerakkan objek pegun.\n  2. Memberhentikan objek bergerak.\n  3. Mengubah kelajuan objek.\n  4. Mengubah arah objek.\n  5. Mengubah bentuk objek.\n\n### 🛞 Daya Geseran\nDaya yang terhasil apabila dua permukaan **bersentuhan**. Arah daya geseran sentiasa **berlawanan** dengan arah pergerakan objek.\n\n#### Jadual Daya Geseran\n| Kebaikan Geseran | Keburukan Geseran |\n|---|---|\n| Membolehkan kita berjalan (tidak licin) | Menghauskan tapak kasut dan tayar |\n| Membolehkan kenderaan membrek | Menghasilkan haba yang merosakkan enjin |\n| Membolehkan kita memegang objek | Memperlahankan pergerakan |\n\n**Cara Mengurangkan Geseran**: Guna pelincir (minyak/gris), penggolek, atau alas bebola (ball bearing).\n**Cara Menambah Geseran**: Corak kasar pada tapak kasut, serbuk kapur pada tangan (atlet angkat berat).\n\n### 🏎️ Kelajuan\nUkuran betapa cepat atau lambat sesuatu objek bergerak dari satu tempat ke tempat yang lain.\n**Formula Kelajuan:**\n$$\\text{Kelajuan} = \\frac{\\text{Jarak}}{\\text{Masa}}$$\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyatakan maksud daya.\n- [ ] Menyenaraikan 3 kesan daya dan cara menambah/mengurangkan geseran.\n- [ ] Mengira kelajuan, jarak atau masa jika diberi maklumat.\n\n### 💡 Tahukah Anda?\nTahukah anda? Kereta api Maglev (Magnetic Levitation) di Jepun terapung di atas landasan menggunakan magnet. Tanpa sentuhan, tiada geseran. Sebab itulah ia boleh memecut sehingga 600km/j!\n\n### 🇲🇾 Contoh di Malaysia\nPelumba basikal trek negara, Datuk Azizulhasni Awang, memakai sut sukan yang sangat ketat dan topi keledar aerodinamik untuk **mengurangkan rintangan udara (sejenis daya geseran)** semasa memecut di velodrom.\n\n### ⚠️ Amaran Keselamatan\n- Berhati-hati semasa berlari di atas lantai yang basah! Air bertindak sebagai pelincir yang mengurangkan geseran, menyebabkan anda mudah tergelincir.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti mahir menggunakan **Segitiga Formula Kelajuan**:\n- Tutup J (Jarak) = K × M\n- Tutup K (Kelajuan) = J / M\n- Tutup M (Masa) = J / K\n\n### 💡 Tips Mengingat (Mnemonik)\nSegitiga Formula: **J**angan **K**acau **M**onyet!\n(J di atas, K dan M di bawah).\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Adakah daya boleh dilihat?**\nA: Daya tidak boleh dilihat, tetapi **kesan daya** (benda bergerak/berubah bentuk) boleh dilihat.\n\n### 📝 Semak Kefahaman\n1. Memicit span (sponge) ialah contoh kesan daya mengubah ________ objek.\n2. Minyak pelincir digunakan untuk _________ geseran.\n3. Sebuah kereta bergerak sejauh 100km dalam masa 2 jam. Berapakah kelajuannya?\n\n### 🚀 Cabaran Mini\nLuncurkan sebuah buku tebal di atas lantai simen. Kemudian, letakkan 4 batang pensel bulat di bawah buku itu dan luncurkan lagi. Rasakan perbezaannya! (Pensel bertindak sebagai penggolek mengurangkan geseran).\n\n### 🌟 Kata-Kata Galakan\nSemua perkara di dunia ini perlukan daya untuk bergerak. Jadilah individu yang membawa daya perubahan positif!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 2 & 4)\n- **Ringkasan Konsep Tahun 4–6**: Kamu belajar Daya & Kelajuan asas.\n- **Hubungan Topik**: Di sekolah menengah, topik Daya sangat besar dalam Fizik. Kamu akan belajar unit Newton (N) bagi daya dan unit m/s bagi kelajuan.\n- **Istilah Asas**: Force (Daya), Friction (Geseran), Velocity (Halaju), Acceleration (Pecutan).\n- **Ulang kaji**: Mantapkan asas matematik Pecahan (untuk formula $\\frac{J}{M}$), ini sangat kritikal untuk subjek Fizik nanti.",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Push, Pull and Effects of Force.\n- Week 2: Frictional Force (Pros & Cons).\n- Week 3: Speed formulas and calculations.\n\n### 🏋️‍♂️ Force\nForce is a **Push** or a **Pull** acting on an object.\n- **Effects of Force**: \n  1. Move a stationary object.\n  2. Stop a moving object.\n  3. Change the speed.\n  4. Change the direction.\n  5. Change the shape of an object.\n\n### 🛞 Frictional Force\nA force created when two surfaces **touch** each other. It always acts in the **opposite direction** of movement.\n\n#### Table of Frictional Force\n| Advantages | Disadvantages |\n|---|---|\n| Allows us to walk without slipping | Wears out shoe soles and tires |\n| Allows vehicles to brake | Produces heat that damages engines |\n| Allows us to hold objects | Slows down movement |\n\n**To Reduce Friction**: Use lubricants (oil), rollers, or ball bearings.\n**To Increase Friction**: Rough patterns on shoes, chalk powder on hands.\n\n### 🏎️ Speed\nMeasurement of how fast an object moves.\n**Speed Formula:**\n$$\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}$$\n\n### ✅ Learning Outcomes Checklist\n- [ ] State the meaning of force.\n- [ ] List 3 effects of force and ways to modify friction.\n- [ ] Calculate speed, distance or time.\n\n### 💡 Did You Know?\nDid you know? Maglev trains float above tracks using magnets. No touching means no friction, allowing speeds up to 600km/h!\n\n### 🇲🇾 Example in Malaysia\nMalaysian track cyclist Datuk Azizulhasni Awang wears aerodynamic helmets to **reduce air resistance (a type of friction)** in the velodrome.\n\n### ⚠️ Safety Warning\n- Be careful on wet floors! Water acts as a lubricant, reducing friction and making you slip.\n\n### 🎯 What Students Need to Master\nMaster the **Speed Formula Triangle**:\n- Cover D = S × T\n- Cover S = D / T\n- Cover T = D / S\n\n### 💡 Tips for Remembering (Mnemonic)\nTriangle Mnemonic: **D**on't **S**top **T**alking! (D on top, S and T on bottom).\n\n### ❓ FAQ\n**Q: Can force be seen?**\nA: Force itself is invisible, but we can see the **effects of force**.\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. Squeezing a sponge is a force changing the ________ of an object.\n2. Oil is used to _________ friction.\n3. A car travels 100km in 2 hours. What is its speed?\n\n### 🚀 Mini Challenge\nSlide a book on the floor. Then, put 4 round pencils under it and slide again. Pencils act as rollers to reduce friction!\n\n### 🌟 Words of Encouragement\nEverything needs a force to move. Be the force of positive change!\n\n### 🎓 Preparation for Secondary School (Form 2)\n- **Concept Summary**: Basic Force and Speed.\n- **Key Terms**: Force (measured in Newtons), Friction, Velocity.\n- **Revision**: Practice math fractions for Physics formulas!",
+    "ringkasan": "Daya (tarikan/tolakan) boleh mengubah keadaan objek. Geseran menentang pergerakan, manakala kelajuan boleh dikira dengan membahagikan Jarak dengan Masa.",
+    "faktaPenting": [
+      "Daya geseran sentiasa bertindak pada arah bertentangan dengan pergerakan objek.",
+      "Semakin licin permukaan, semakin kurang daya geseran."
+    ],
+    "tipsMengingat": "Segitiga Kelajuan: Jarak kat atas. J/K = M. J/M = K.",
+    "kesalahanLazim": "Murid sering tertukar antara unit kelajuan (km/j) dengan unit jarak (km) atau unit masa (j).",
+    "contohKehidupan": "Engsel pintu yang berbunyi bising ('skruuuk') disebabkan oleh geseran. Letak minyak pelincir untuk kurangkan geseran.",
+    "aplikasiDunia": "Jurutera mereka bentuk kapal terbang berbentuk aerodinamik (tirus di hadapan) untuk membelah udara dan mengurangkan daya geseran udara.",
+    "aktivitiRumah": "Golekkan guli di atas lantai jubin licin, dan kemudian di atas karpet berbulu tebal. Bandingkan jarak guli itu berhenti (Kesan geseran).",
+    "stemCorner": "Bina kereta mainan belon bertenaga udara dan ukur kelajuannya ($Jarak \\div Masa$).",
+    "kbat": "Bagaimanakah corak bunga tayar membantu kereta pada hari hujan lebat?",
+    "aiTutorSummary": "Sains ni magik! Benda boleh gerak sebab Tarik dan Tolak. Geseran buat benda jadi lambat. Kelajuan pula ukur siapa paling laju!",
+    "petaMinda": {
+      "title": "Daya & Kelajuan",
+      "nodes": [
+        "Tarikan & Tolakan",
+        "Kesan Daya (Gerak, Berhenti, Bentuk)",
+        "Geseran (Menentang Pergerakan)",
+        "Kebaikan & Keburukan Geseran",
+        "Kelajuan = Jarak/Masa"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Daya",
+        "definition": "Tolakan atau tarikan yang bertindak ke atas objek."
+      },
+      {
+        "term": "Pelincir",
+        "definition": "Bahan seperti minyak atau gris yang digunakan untuk mengurangkan geseran."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Force",
+        "definition": "A push or pull acting on an object."
+      },
+      {
+        "term": "Lubricant",
+        "definition": "A substance like oil or grease used to reduce friction."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Tujuan meletakkan pelapik bebola (ball bearing)",
+        "back": "Untuk mengurangkan geseran"
+      },
+      {
+        "front": "Formula Kelajuan",
+        "back": "Jarak bahagi Masa"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Purpose of using ball bearings",
+        "back": "To reduce friction"
+      },
+      {
+        "front": "Formula for Speed",
+        "back": "Distance divided by Time"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M100 20 L180 140 L20 140 Z\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"4\"/><line x1=\"25\" y1=\"100\" x2=\"175\" y2=\"100\" stroke=\"#3b82f6\" stroke-width=\"4\"/><line x1=\"100\" y1=\"100\" x2=\"100\" y2=\"140\" stroke=\"#3b82f6\" stroke-width=\"4\"/><text x=\"90\" y=\"80\" font-family=\"Arial\" font-size=\"24\" fill=\"#1e40af\" font-weight=\"bold\">J</text><text x=\"50\" y=\"130\" font-family=\"Arial\" font-size=\"24\" fill=\"#1e40af\" font-weight=\"bold\">K</text><text x=\"130\" y=\"130\" font-family=\"Arial\" font-size=\"24\" fill=\"#1e40af\" font-weight=\"bold\">M</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Sains Bahan",
+    "unit": "Unit 7: Pengawetan Makanan",
+    "topic": "Pengawetan Makanan",
+    "subtopic": "Kaedah & Kepentingan Pengawetan",
+    "standardKandungan": "7.1 Pengawetan Makanan",
+    "standardPembelajaran": "7.1.1 Kerosakan Makanan, 7.1.2 Kaedah Pengawetan",
+    "objective": "Menerangkan punca kerosakan makanan dan pelbagai kaedah pengawetan makanan untuk menghalang pertumbuhan mikroorganisma.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Pengawetan",
+      "Kerosakan",
+      "Mikroorganisma",
+      "Penyejukbekuan",
+      "Pengetinan",
+      "Pempasteuran",
+      "Pengeringan",
+      "Pengasinan"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Punca makanan rosak dan ciri-cirinya.\n- Minggu 2: Pelbagai kaedah pengawetan makanan (Bahagian 1).\n- Minggu 3: Kaedah pengawetan (Bahagian 2) & kepentingannya.\n\n### 🤢 Kerosakan Makanan\nMakanan menjadi rosak, berbau busuk, berkulat dan berubah tekstur disebabkan oleh **tindakan mikroorganisma** (bakteria dan fungi). \nMikroorganisma memerlukan **Udara, Air, Nutrien, Suhu yang sesuai, dan Keasidan yang sesuai** untuk membiak.\n\n### 🥫 Kaedah Pengawetan Makanan\nPengawetan adalah cara melambatkan makanan rosak dengan **menghalang atau merencatkan** pertumbuhan mikroorganisma.\n\n#### Jadual Kaedah Pengawetan\n| Kaedah | Prinsip (Bagaimana ia berfungsi?) | Contoh Makanan |\n|---|---|---|\n| **Pendidihan** | Membunuh mikroorganisma menggunakan suhu tinggi. | Sup, Air masak |\n| **Pendinginan** | Suhu rendah merencatkan (melambatkan) pembiakan. | Sayur, Buah (di peti sejuk) |\n| **Penyejukbekuan** | Suhu tahap beku (bawah 0°C) menghentikan terus pembiakan. | Ayam mentah, Ais krim |\n| **Pengeringan** | Mengeluarkan air di bawah panas matahari/ketuhar (Tiada air, mikroorganisma mati). | Ikan kering, Udang kering |\n| **Pempasteuran**| Pemanasan segera dan penyejukan segera untuk membunuh bakteria. | Susu kotak, Jus kotak |\n| **Pengetinan & Pembotolan** | Makanan dimasak, dimasukkan dalam tin kedap udara (Tiada udara). | Sardin, Buah dalam tin |\n| **Penyalaian** | Mengeringkan makanan menggunakan asap haba dari kayu pembakaran. | Daging salai, Ikan salai |\n| **Pengasinan** | Menggunakan garam yang banyak untuk menarik keluar air. | Telur masin, Ikan masin |\n| **Jeruk** | Menggunakan cuka (berasid) dan gula pekat. | Jeruk mangga, Jeruk betik |\n| **Pelilinan** | Menyalut buah dengan lilin untuk elak udara masuk dan elak air keluar. | Epal, Oren |\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyatakan ciri-ciri makanan rosak.\n- [ ] Menyenaraikan sekurang-kurangnya 6 kaedah pengawetan makanan.\n- [ ] Menghubungkaitkan kaedah dengan faktor pertumbuhan mikroorganisma.\n\n### 💡 Tahukah Anda?\nTahukah anda? Madu asli tidak pernah rosak! Ahli arkeologi pernah menemui madu yang berusia 3,000 tahun dalam makam firaun purba Mesir dan ia masih boleh dimakan! (Kerana madu mempunyai kepekatan gula yang sangat tinggi tanpa air).\n\n### 🇲🇾 Contoh di Malaysia\nNelayan di Pantai Timur Malaysia mempraktikkan kaedah **pengasinan dan pengeringan** ikan lebihan tangkapan di bawah cahaya matahari yang terik untuk menghasilkan 'Ikan Kering' atau 'Ikan Masin' yang boleh tahan berbulan-bulan!\n\n### ⚠️ Amaran Keselamatan\n- Jangan makan makanan dalam tin yang telah **kemek atau menggelembung**. Ia menandakan makanan di dalamnya telah rosak dan penuh dengan gas bakteria toksik.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti dapat mengaitkan setiap kaedah dengan **salah satu syarat pertumbuhan mikroorganisma yang dihapuskan**. (Contoh: Pengeringan = Hapuskan AIR).\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik Kaedah (4P, 2 JAP): **P**endidikan, **P**enyejukan, **P**engeringan, **P**engetinan, **J**eruk, **A**sin, **P**asteur.\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Apakah perbezaan Pendinginan dan Penyejukbekuan?**\nA: Pendinginan (Chiller) suhu sejuk biasa, hanya melambatkan bakteria. Penyejukbekuan (Freezer) suhu ais, menghentikan bakteria tidur sepenuhnya.\n\n### 📝 Semak Kefahaman\n1. Susu segar dipanaskan dan disejukkan segera. Apakah nama kaedah ini?\n2. Mengapakah buah epal disapu dengan lapisan lilin?\n3. Kaedah pengeringan menyingkirkan ________ daripada makanan.\n\n### 🚀 Cabaran Mini\nJom buat Jeruk Ringkas! Potong buah mempelam, rendam di dalam air gula pekat dan campur sedikit cuka. Simpan di dalam balang tertutup selama 2 hari. \n\n### 🌟 Kata-Kata Galakan\nManusia purba bijak mengawet makanan untuk persiapan musim sejuk. Sains membantu kita menghargai makanan dan elak pembaziran!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 1)\n- **Ringkasan Konsep Tahun 4–6**: Topik Mikroorganisma dan Pengawetan sangat berkait.\n- **Hubungan Topik**: Di sekolah menengah (Topik Sifat Jirim / Asid Alkali), anda akan mendalami peranan Keasidan dan Suhu secara kimia.\n- **Istilah Asas**: Pempasteuran (Pasteurization), Mikroorganisma (Microorganisms), Vakum (Vacuum/Kedap Udara).\n- **Ulang kaji**: Kaitkan tajuk ini dengan \"Syarat Pertumbuhan Mikroorganisma\" dari Unit 3.",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Causes of food spoilage.\n- Week 2: Food preservation methods (Part 1).\n- Week 3: Food preservation methods (Part 2) & its importance.\n\n### 🤢 Food Spoilage\nFood spoils (bad smell, mold, texture changes) due to the action of **microorganisms** (bacteria and fungi).\nMicroorganisms need **Air, Water, Nutrients, suitable Temperature, and suitable Acidity** to breed.\n\n### 🥫 Food Preservation Methods\nPreservation slows down food spoilage by **preventing or retarding** microorganism growth.\n\n#### Table of Preservation Methods\n| Method | Principle (How it works?) | Examples |\n|---|---|---|\n| **Boiling** | Kills microorganisms at high temperature. | Soup, Boiled water |\n| **Cooling** | Low temperature retards growth. | Veggies, Fruits in chiller |\n| **Freezing** | Below 0°C temperature stops growth completely. | Raw chicken, Ice cream |\n| **Drying** | Removes water (No water, microbes die). | Dried fish, Dried shrimp |\n| **Pasteurization**| Rapid heating and immediate cooling to kill bacteria. | Boxed milk, juice |\n| **Canning & Bottling** | Food cooked and sealed (No air). | Sardines, Canned fruits |\n| **Smoking** | Drying food using heat and smoke from burning wood. | Smoked meat/fish |\n| **Salting** | Using lots of salt to draw out water. | Salted egg, Salted fish |\n| **Pickling** | Using vinegar (acid) and thick sugar. | Pickled mango/papaya |\n| **Waxing** | Coating fruits with wax to block air and retain moisture. | Apples, Oranges |\n\n### ✅ Learning Outcomes Checklist\n- [ ] State characteristics of spoiled food.\n- [ ] List at least 6 methods of food preservation.\n- [ ] Link methods to microorganism growth factors.\n\n### 💡 Did You Know?\nDid you know? Real honey never spoils! Archaeologists found 3,000-year-old honey in ancient Egyptian tombs that is still edible!\n\n### 🇲🇾 Example in Malaysia\nFishermen in Malaysia practice **salting and drying** leftover catches under the hot sun to produce 'Ikan Masin' (Salted Fish) that lasts for months!\n\n### ⚠️ Safety Warning\n- Do not eat food from **dented or bulging** cans. Bulging means toxic bacteria gas is inside.\n\n### 🎯 What Students Need to Master\nLink each method to the **microorganism growth factor removed**. (e.g., Drying = Removes WATER).\n\n### 💡 Tips for Remembering (Mnemonic)\nMnemonic for Factors: **WANTS** (**W**ater, **A**ir, **N**utrients, **T**emperature, **S**uitable Acidity).\n\n### ❓ FAQ\n**Q: What's the difference between Cooling and Freezing?**\nA: Cooling (Chiller) just slows bacteria down. Freezing turns liquids to ice, stopping bacteria completely.\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. Fresh milk is heated and cooled rapidly. What method is this?\n2. Why are apples coated with wax?\n3. Drying removes ________ from food.\n\n### 🚀 Mini Challenge\nLet's make simple pickles! Cut a mango, soak it in thick sugar syrup with a bit of vinegar. Seal it in a jar for 2 days.\n\n### 🌟 Words of Encouragement\nAncient humans were smart enough to preserve food for winter. Science helps us prevent food waste!\n\n### 🎓 Preparation for Secondary School (Form 1)\n- **Concept Summary**: This connects directly with the Microorganisms topic.\n- **Key Terms**: Pasteurization, Vacuum, Acidity.\n- **Revision**: Remember the \"Conditions for Microorganism Growth\" from Unit 3.",
+    "ringkasan": "Pengawetan makanan membolehkan makanan tahan lebih lama, mudah dieksport, dan mengelakkan pembaziran dengan menghalang pembiakan mikroorganisma.",
+    "faktaPenting": [
+      "Pengetinan mengeluarkan kesemua udara dari dalam tin (kedap udara).",
+      "Penyalaian menggabungkan haba (pengeringan) dan bahan kimia dari asap untuk mengawet makanan."
+    ],
+    "tipsMengingat": "Drying = Buang Air. Vacuum/Canning = Buang Udara.",
+    "kesalahanLazim": "Murid menyangka makanan di dalam peti sejuk beku tidak akan rosak selamanya. Sebenarnya ia tetap ada tarikh luput kerana tekstur makanan akan mula rosak akibat proses ais.",
+    "contohKehidupan": "Roti tahan lebih lama jika diletak di dalam peti sejuk (pendinginan) berbanding di atas meja (suhu bilik).",
+    "aplikasiDunia": "Teknologi pempasteuran dicipta oleh Louis Pasteur, menyelamatkan jutaan nyawa di seluruh dunia daripada keracunan susu tercemar.",
+    "aktivitiRumah": "Jemur hirisan pisang mentah di bawah panas terik matahari selama 2-3 hari untuk menghasilkan kerepek pisang salai/jemur.",
+    "stemCorner": "Uji keberkesanan garam: Letakkan seketul daging segar di atas piring dan seketul lagi disalut penuh dengan garam tebal. Lihat perbezaannya selepas sehari.",
+    "kbat": "Mengapakah mangsa banjir di pusat pemindahan lebih memerlukan makanan dalam tin dan biskut kering berbanding bekalan daging mentah segar?",
+    "aiTutorSummary": "Makanan cepat rosak sebab kuman (mikroorganisma) suka makan. Jadi kita jemur, asinkan, tin, atau bekukan makanan supaya kuman tak boleh hidup!",
+    "petaMinda": {
+      "title": "Pengawetan",
+      "nodes": [
+        "Punca Kerosakan",
+        "Tindakan Mikroorganisma",
+        "Kaedah",
+        "Pengeringan (Buang Air)",
+        "Pengetinan (Buang Udara)",
+        "Peti Sejuk (Suhu Rendah)"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Pempasteuran",
+        "definition": "Pemanasan cecair pada suhu tertentu untuk tempoh singkat dan diikuti penyejukan segera."
+      },
+      {
+        "term": "Kedap Udara",
+        "definition": "Bekas yang tertutup rapat sehingga tiada udara boleh masuk atau keluar."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Pasteurization",
+        "definition": "Heating liquid at a specific temperature for a short time followed by rapid cooling."
+      },
+      {
+        "term": "Airtight",
+        "definition": "A container sealed so tightly that no air can enter or escape."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Tujuan menyalut buah dengan lilin",
+        "back": "Menghalang udara dan kekalkan kelembapan"
+      },
+      {
+        "front": "Pengawetan jeruk menggunakan",
+        "back": "Cuka dan Gula"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Purpose of coating fruit with wax",
+        "back": "Block air and retain moisture"
+      },
+      {
+        "front": "Pickling uses",
+        "back": "Vinegar and Sugar"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"40\" width=\"60\" height=\"120\" fill=\"#94a3b8\" rx=\"10\"/><rect x=\"70\" y=\"40\" width=\"60\" height=\"15\" fill=\"#475569\" rx=\"5\"/><line x1=\"70\" y1=\"65\" x2=\"130\" y2=\"65\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"70\" y1=\"90\" x2=\"130\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"130\" y2=\"115\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"70\" y1=\"140\" x2=\"130\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"80\" y=\"100\" font-family=\"Arial\" font-size=\"10\" fill=\"#fff\" transform=\"rotate(-90 80,100)\">SARDIN</text><text x=\"60\" y=\"180\" font-family=\"Arial\" font-size=\"12\">Kedap Udara</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Teknologi dan Kehidupan Lestari",
+    "unit": "Unit 8: Bahan Buangan",
+    "topic": "Bahan Buangan",
+    "subtopic": "Pengurusan Bahan Buangan & Terbiodegradasi",
+    "standardKandungan": "8.1 Bahan Buangan",
+    "standardPembelajaran": "8.1.1 Jenis Bahan Buangan, 8.1.2 Terbiodegradasi, 8.1.4 Pengurusan Berhemah",
+    "objective": "Mengenal pasti jenis bahan buangan, membezakan bahan terbiodegradasi dengan tidak terbiodegradasi, dan mewajarkan pengurusan bahan buangan secara berhemah.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Bahan buangan",
+      "Terbiodegradasi",
+      "Tidak terbiodegradasi",
+      "Kitar semula",
+      "Guna semula",
+      "Sisa toksik"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Kenali jenis-jenis bahan buangan.\n- Minggu 2: Terbiodegradasi vs Tidak Terbiodegradasi.\n- Minggu 3: Amalan 3R dan pengurusan sisa buangan berhemah.\n\n### 🗑️ Jenis Bahan Buangan\nSisa makanan, kertas, plastik, kaca, logam, sisa toksik, dan kumuhan/tinja.\n\n#### Terbiodegradasi VS Tidak Terbiodegradasi\n| Ciri-ciri | Terbiodegradasi | Tidak Terbiodegradasi |\n|---|---|---|\n| **Maksud** | Bahan yang **boleh mereput** diurai oleh mikroorganisma. | Bahan yang **TIDAK boleh mereput** diurai oleh mikroorganisma. |\n| **Contoh** | Sisa makanan, kertas, daun, bangkai haiwan, kotak | Plastik, kaca, logam, polisterin, bateri |\n| **Kesan jika ditanam**| Menyuburkan tanah (menjadi baja kompos) | Kekal dalam tanah selama beratus-ratus tahun (pencemaran) |\n\n### ♻️ Pengurusan Bahan Buangan Berhemah (3R)\n1. **Reduce (Kurangkan)**: Kurangkan penggunaan plastik. Bawa beg kain dari rumah.\n2. **Reuse (Guna Semula)**: Guna semula botol kaca sebagai pasu bunga.\n3. **Recycle (Kitar Semula)**: Asingkan sampah mengikut tong kitar semula.\n   - 🔵 **Biru**: Kertas\n   - 🟤 **Coklat**: Kaca\n   - 🟠 **Jingga**: Plastik dan Logam (Aluminium)\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyenaraikan 3 contoh bahan terbiodegradasi.\n- [ ] Membezakan 3R (Reduce, Reuse, Recycle).\n- [ ] Menerangkan kesan pengurusan sampah yang tidak terancang.\n\n### 💡 Tahukah Anda?\nTahukah anda? Sehelai beg plastik mengambil masa sehingga **500 tahun** untuk reput sepenuhnya. Sebiji botol kaca pula mungkin mengambil masa 1 juta tahun!\n\n### 🇲🇾 Contoh di Malaysia\nBanyak pasar raya di Malaysia telah melaksanakan kempen **\"Hari Tanpa Beg Plastik\"** pada setiap hujung minggu untuk menggalakkan pembeli menggunakan beg kitar semula (Kurangkan / Reduce).\n\n### ⚠️ Amaran Keselamatan\n- Bahan buangan toksik (seperti bateri lama, racun serangga, dan cat) MESTI dilupuskan di tempat khas. Jangan bakar bahan toksik kerana ia membebaskan gas beracun yang bahaya disedut!\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti dapat memisahkan senarai objek yang diberi kepada dua kumpulan: Boleh reput (biodegradasi) atau tidak boleh reput (tidak biodegradasi).\n**Ingat:** Segala benda yang berasal dari tumbuhan/haiwan = Boleh Reput.\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik Tong Kitar Semula: **B**uku (Biru=Kertas), **C**awan (Coklat=Kaca), **J**ajan (Jingga=Plastik/Tin).\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Adakah tayar getah boleh terbiodegradasi?**\nA: Walaupun asalnya dari getah pokok, tayar telah melalui proses kimia vulkanisasi yang menjadikannya **Sangat Sukar (Tidak) Terbiodegradasi** dalam masa singkat.\n\n### 📝 Semak Kefahaman\n1. Sisa makanan adalah contoh bahan buangan yang __________.\n2. Kotak minuman patut dibuang ke dalam tong kitar semula warna apa?\n3. Nyatakan satu kesan buruk pembuangan sampah ke dalam sungai.\n\n### 🚀 Cabaran Mini\nJom buat baja kompos! Kumpulkan sisa sayuran, kulit telur (hancurkan) dan sisa buah. Tanam ke dalam sebuah pasu berisi tanah. Selepas sebulan, ia akan reput dan menjadi baja hitam yang sangat subur!\n\n### 🌟 Kata-Kata Galakan\nBumi yang bersih bermula dari tong sampah di rumah kita. Mari jadi hero kitar semula!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 1 & 2)\n- **Ringkasan Konsep Tahun 4–6**: Topik ini mengembangkan ilmu 'Bahan' dan perlindungan alam.\n- **Hubungan Topik**: Di sekolah menengah (Sains Tingkatan 2), anda akan mendalami Teknologi Hijau dan Jejak Karbon.\n- **Istilah Asas**: Biodegradasi (Biodegradable), Kitar Semula (Recycling), Pengurusan Sisa Pepejal, Bahan Pencemar.\n- **Ulang kaji**: Asah kefahaman tentang penguraian oleh mikroorganisma (kembali ke Topik 3).",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Know types of waste.\n- Week 2: Biodegradable vs Non-biodegradable.\n- Week 3: 3R Practices and wise waste management.\n\n### 🗑️ Types of Waste\nFood waste, paper, plastic, glass, metal, toxic waste, and excretory/feces.\n\n#### Biodegradable VS Non-biodegradable\n| Characteristics | Biodegradable | Non-biodegradable |\n|---|---|---|\n| **Meaning** | Materials that **can decay** (decomposed by microorganisms). | Materials that **CANNOT decay**. |\n| **Examples** | Food waste, paper, leaves, animal carcasses | Plastics, glass, metals, polystyrene, batteries |\n| **Effect if buried**| Fertilizes soil (compost) | Remains in soil for hundreds of years (pollution) |\n\n### ♻️ Wise Waste Management (3R)\n1. **Reduce**: Use less plastic. Bring cloth bags.\n2. **Reuse**: Use glass bottles as flower vases.\n3. **Recycle**: Separate trash into recycle bins.\n   - 🔵 **Blue**: Paper\n   - 🟤 **Brown**: Glass\n   - 🟠 **Orange**: Plastics and Metals\n\n### ✅ Learning Outcomes Checklist\n- [ ] List 3 examples of biodegradable waste.\n- [ ] Differentiate 3R (Reduce, Reuse, Recycle).\n- [ ] Explain effects of poor waste management.\n\n### 💡 Did You Know?\nDid you know? A single plastic bag takes up to **500 years** to completely decay. A glass bottle might take 1 million years!\n\n### 🇲🇾 Example in Malaysia\nMany supermarkets in Malaysia enforce \"No Plastic Bag\" days on weekends to encourage shoppers to use reusable bags (Reduce).\n\n### ⚠️ Safety Warning\n- Toxic waste (old batteries, pesticides, paint) MUST be disposed of specially. Never burn toxic waste as it releases poisonous gas!\n\n### 🎯 What Students Need to Master\nCategorize objects into two groups: Biodegradable vs Non-biodegradable.\n**Rule of thumb:** If it comes directly from plants/animals = Biodegradable.\n\n### 💡 Tips for Remembering (Mnemonic)\nRecycling Bins: **B**lue = **B**ooks (Paper).\n\n### ❓ FAQ\n**Q: Are rubber tires biodegradable?**\nA: Although from rubber trees, tires are chemically treated (vulcanized), making them **Non-biodegradable** in the short term.\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. Food waste is an example of __________ waste.\n2. Drink cartons go into which color recycle bin?\n3. State one bad effect of throwing rubbish into rivers.\n\n### 🚀 Mini Challenge\nMake compost! Bury vegetable scraps and crushed eggshells in a pot of soil. After a month, it becomes rich black fertilizer!\n\n### 🌟 Words of Encouragement\nA clean Earth starts at home. Let's be recycling heroes!\n\n### 🎓 Preparation for Secondary School (Form 2)\n- **Concept Summary**: Extends your knowledge of environmental protection.\n- **Key Terms**: Biodegradable, Carbon Footprint, Solid Waste Management.\n- **Revision**: Remember decomposition is done by microorganisms (Topic 3).",
+    "ringkasan": "Bahan buangan perlu diasingkan kepada kategori terbiodegradasi (boleh reput) dan tidak terbiodegradasi untuk memudahkan proses kitar semula (3R).",
+    "faktaPenting": [
+      "Bahan terbiodegradasi sangat berguna untuk dijadikan baja organik (kompos).",
+      "Kaca dan Aluminium adalah bahan yang boleh dikitar semula berkali-kali tanpa hilang kualiti."
+    ],
+    "tipsMengingat": "Biodegradasi = Boleh Reput. 3R = Reduce, Reuse, Recycle.",
+    "kesalahanLazim": "Murid menyangka membakar plastik ialah cara melupuskannya. Sebenarnya ia membebaskan gas toksik yang sangat berbahaya. Jangan dibakar!",
+    "contohKehidupan": "Menggunakan tuala kecil yang boleh dibasuh berbanding menggunakan beratus-ratus helai tisu basah (Reduce & Reuse).",
+    "aplikasiDunia": "Negara Jepun mempunyai sistem pengasingan sampah antara yang terbaik di dunia, dengan penduduknya wajib mengasingkan hingga 10 jenis kotak, botol, plastik, dan sisa makanan secara berbeza.",
+    "aktivitiRumah": "Jadikan satu sudut di dapur rumah sebagai 'Pusat Kitar Semula Mini' dengan 3 kotak berasingan untuk plastik, tin, dan kertas.",
+    "stemCorner": "Reka sebuah kraf tangan yang cantik menggunakan barang terbuang (Contoh: Tabung dari botol air).",
+    "kbat": "Pusat pelupusan sampah sentiasa penuh. Cadangkan satu undang-undang baru kepada kerajaan untuk menyelesaikan masalah ini secara paksaan yang baik.",
+    "aiTutorSummary": "Bumi kita bukan tong sampah gergasi! Kalau kita guna bahan yang tak boleh reput macam plastik, ia akan tersumbat dalam tanah beratus tahun. Jom Kitar Semula!",
+    "petaMinda": {
+      "title": "Bahan Buangan",
+      "nodes": [
+        "Jenis Bahan",
+        "Terbiodegradasi (Reput)",
+        "Tidak Terbiodegradasi (Kekal)",
+        "Pengurusan",
+        "3R (Kurang, Guna Semula, Kitar Semula)"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Terbiodegradasi",
+        "definition": "Bahan buangan yang boleh direputkan oleh mikroorganisma dan kembali ke bumi."
+      },
+      {
+        "term": "Baja Kompos",
+        "definition": "Baja organik yang terhasil daripada pereputan sisa makanan dan daun."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Biodegradable",
+        "definition": "Waste materials that can be decomposed by microorganisms and return to earth."
+      },
+      {
+        "term": "Compost",
+        "definition": "Organic fertilizer produced from the decay of food waste and leaves."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Tong kitar semula warna biru",
+        "back": "Untuk kertas"
+      },
+      {
+        "front": "Botol plastik dan tin minuman",
+        "back": "Bahan tidak terbiodegradasi"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Blue recycle bin",
+        "back": "For paper"
+      },
+      {
+        "front": "Plastic bottles and cans",
+        "back": "Non-biodegradable waste"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M100 40 L130 90 L70 90 Z\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M140 100 L110 150 L170 150 Z\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"8\" stroke-linejoin=\"round\" transform=\"rotate(120 140 100)\"/><path d=\"M60 100 L90 150 L30 150 Z\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"8\" stroke-linejoin=\"round\" transform=\"rotate(-120 60 100)\"/><text x=\"90\" y=\"105\" font-family=\"Arial\" font-size=\"20\" fill=\"#047857\" font-weight=\"bold\">3R</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Bumi dan Angkasa",
+    "unit": "Unit 9: Gerhana dan Galaksi",
+    "topic": "Gerhana dan Galaksi",
+    "subtopic": "Gerhana Bulan, Gerhana Matahari & Sistem Galaksi",
+    "standardKandungan": "9.1 Gerhana Bulan dan Matahari, 9.2 Galaksi",
+    "standardPembelajaran": "9.1.1 Kejadian Gerhana, 9.2.1 Galaksi Bima Sakti",
+    "objective": "Menerangkan fenomena gerhana berdasarkan sifat cahaya, dan memerihalkan Sistem Suria berada di dalam Galaksi Bima Sakti.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Gerhana Bulan",
+      "Gerhana Matahari",
+      "Umbra",
+      "Penumbra",
+      "Galaksi Bima Sakti",
+      "Gugusan bintang"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Gerhana Bulan dan kedudukan Bumi, Bulan, Matahari.\n- Minggu 2: Gerhana Matahari (separa & penuh).\n- Minggu 3: Mengenali Galaksi dan Bima Sakti (Milky Way).\n\n### 🌑 Kejadian Gerhana\nGerhana berlaku apabila objek langit berada dalam **satu garis lurus** yang sempurna. Ini membuktikan sifat cahaya iaitu: **Cahaya bergerak lurus** dan **Cahaya tidak dapat menembusi objek legap**.\n\n#### Jadual Gerhana Bulan & Matahari\n| Ciri-ciri | Gerhana Bulan | Gerhana Matahari |\n|---|---|---|\n| **Susunan (Lurus)** | Matahari $\\rightarrow$ Bumi $\\rightarrow$ Bulan | Matahari $\\rightarrow$ Bulan $\\rightarrow$ Bumi |\n| **Waktu Kejadian** | Waktu Malam | Waktu Siang |\n| **Objek di tengah** | BUMI di tengah menghalang cahaya | BULAN di tengah menghalang cahaya |\n| **Tempoh Kejadian** | Lama (Boleh cecah 2 jam) | Sekejap (Bulan kecil, bayangnya kecil) |\n\n**Umbra**: Bayang-bayang gelap penuh.\n**Penumbra**: Bayang-bayang separa gelap.\n\n### 🌌 Galaksi\nGalaksi ialah satu sistem yang terdiri daripada berjuta-juta bintang, gas, debu dan habuk.\n- Jenis bentuk galaksi: Pilin (Spiral), Elips (Bujur), dan Tidak Seragam.\n- Sistem Suria (Bumi kita) berada di dalam galaksi berpilin bernama **Galaksi Bima Sakti** (Milky Way).\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Melukis susunan Matahari, Bumi dan Bulan semasa kejadian Gerhana Bulan.\n- [ ] Melukis susunan Matahari, Bumi dan Bulan semasa kejadian Gerhana Matahari.\n- [ ] Menyatakan nama galaksi bagi Sistem Suria.\n\n### 💡 Tahukah Anda?\nTahukah anda? Semasa Gerhana Bulan Penuh, Bulan tidak menjadi hitam gelap. Ia kelihatan berwarna **Merah Kemerahan (Blood Moon)**. Ini kerana cahaya dari tepi atmosfera Bumi terbias ke permukaan Bulan.\n\n### 🇲🇾 Contoh di Malaysia\nRakyat Malaysia berpeluang melihat Gerhana Matahari Cincin (Anulus) pada 26 Disember 2019 di Tanjung Piai, Johor dan di Serian, Sarawak. Peristiwa gerhana seterusnya di rantau ini amat dinanti-nantikan oleh pakar falak Malaysia.\n\n### ⚠️ Amaran Keselamatan\n- **AMARAN KERAS**: JANGAN SEKALI-KALI melihat kejadian Gerhana Matahari dengan mata kasar, cermin mata hitam biasa atau filem X-ray. Cahaya UV yang terik boleh menyebabkan retina mata terbakar (buta kekal). Gunakan cermin mata khas penapis suria!\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid wajib hafal susunan objek.\nTips: Siapa di tengah? \n- Bumi di tengah = Gerhana Bulan (Bayang bumi jatuh ke bulan).\n- Bulan di tengah = Gerhana Matahari (Bayang bulan jatuh ke bumi).\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik Susunan Gerhana:\n- Gerhana **Bulan** = Ma**BUM**i (Matahari, **BU**mi, **M**ulan) -> Ma-Bu-Bul\n- Gerhana **Matahari** = Ma**BUL**mi (Matahari, **BUL**an, Bu**MI**) -> Ma-Bul-Bu\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Mengapakah gerhana tidak berlaku setiap bulan?**\nA: Kerana orbit (laluan) Bulan mengelilingi Bumi adalah **condong** sedikit (5 darjah). Jadi, jarang-jarang sekali mereka tersusun betul-betul lurus.\n\n### 📝 Semak Kefahaman\n1. Susun kedudukan Matahari, Bumi dan Bulan ketika gerhana Matahari.\n2. Nyatakan sifat cahaya yang menyebabkan bayang-bayang gerhana terbentuk.\n3. Apakah nama galaksi tempat terletaknya Bumi kita?\n\n### 🚀 Cabaran Mini\nBuat simulasi gerhana: Gunakan lampu suluh telefon (Matahari), sebiji bola tenis (Bumi) dan guli (Bulan). Susun lurus dan lihat bayang-bayang (Umbra & Penumbra) yang terhasil di atas bola!\n\n### 🌟 Kata-Kata Galakan\nAngkasa lepas terlalu luas dan penuh misteri yang belum terungkai. Mungkin kamu saintis angkasa yang akan menerokanya kelak!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 2 & 3)\n- **Ringkasan Konsep Tahun 4–6**: Kamu telah belajar fasa bulan, siang malam (Tahun 5), dan kini gerhana serta Galaksi.\n- **Hubungan Topik**: Di sekolah menengah (Sains Tingkatan 2 & 3 - Penerokaan Angkasa Lepas), anda akan belajar mendalam mengenai Bintang, Lohong Hitam (Blackhole), dan Teleskop.\n- **Istilah Asas**: Umbra, Penumbra, Galaksi (Galaxy), Bima Sakti (Milky Way).\n- **Ulang kaji**: Kaitkan bayang-bayang gerhana dengan \"Sifat Cahaya\" dari Tahun 4.",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Lunar Eclipse and positions of Earth, Moon, Sun.\n- Week 2: Solar Eclipse (partial & total).\n- Week 3: Getting to know Galaxies and the Milky Way.\n\n### 🌑 Eclipse Phenomena\nAn eclipse occurs when celestial objects are in a **perfect straight line**. This proves light properties: **Light travels in a straight line** and **Light cannot pass through opaque objects**.\n\n#### Table of Lunar & Solar Eclipse\n| Features | Lunar Eclipse (Gerhana Bulan) | Solar Eclipse (Gerhana Matahari) |\n|---|---|---|\n| **Alignment (Straight)** | Sun $\\rightarrow$ Earth $\\rightarrow$ Moon | Sun $\\rightarrow$ Moon $\\rightarrow$ Earth |\n| **Time of Occurrence** | Night | Day |\n| **Object in the Middle** | EARTH blocks the light | MOON blocks the light |\n| **Duration** | Long (Up to 2 hours) | Short (Moon is small, shadow is small) |\n\n**Umbra**: Total dark shadow.\n**Penumbra**: Partial shadow.\n\n### 🌌 Galaxy\nA galaxy is a system of millions of stars, gas, dust, and particles.\n- Types of galaxies: Spiral, Elliptical, Irregular.\n- Our Solar System (Earth) is located in a spiral galaxy named the **Milky Way** (Bima Sakti).\n\n### ✅ Learning Outcomes Checklist\n- [ ] Draw the arrangement for a Lunar Eclipse.\n- [ ] Draw the arrangement for a Solar Eclipse.\n- [ ] State the name of our Solar System's galaxy.\n\n### 💡 Did You Know?\nDid you know? During a Total Lunar Eclipse, the moon doesn't turn totally black. It looks **Red (Blood Moon)** because Earth's atmosphere bends red light onto the moon.\n\n### 🇲🇾 Example in Malaysia\nMalaysians got to see the Annular Solar Eclipse (Ring of Fire) in December 2019 in Johor and Sarawak!\n\n### ⚠️ Safety Warning\n- **STRICT WARNING**: NEVER look directly at a Solar Eclipse with naked eyes, sunglasses, or X-ray film. UV rays will burn your retina (permanent blindness). Use certified solar filters!\n\n### 🎯 What Students Need to Master\nMemorize the alignment. \n- Earth in middle = Lunar Eclipse.\n- Moon in middle = Solar Eclipse.\n\n### 💡 Tips for Remembering (Mnemonic)\nMnemonic for alignment:\n- S-**E**-M (Sun, **E**arth, Moon) = Lunar **E**clipse.\n\n### ❓ FAQ\n**Q: Why don't eclipses happen every month?**\nA: Because the Moon's orbit is slightly **tilted**. They rarely align perfectly straight.\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. Arrange Sun, Earth, Moon during a solar eclipse.\n2. What property of light causes shadows (eclipses) to form?\n3. What is the name of our galaxy?\n\n### 🚀 Mini Challenge\nSimulate it! Use a phone flashlight (Sun), tennis ball (Earth), and marble (Moon). Align them straight and observe the shadows!\n\n### 🌟 Words of Encouragement\nSpace is vast and full of mysteries. You could be the next space explorer!\n\n### 🎓 Preparation for Secondary School (Form 2 & 3)\n- **Concept Summary**: Extends your knowledge of Earth, Moon phases, to Galaxies.\n- **Key Terms**: Umbra, Penumbra, Milky Way Galaxy, Blackhole.\n- **Revision**: Link eclipses to the \"Properties of Light\" from Year 4.",
+    "ringkasan": "Gerhana Bulan dan Matahari berlaku apabila Matahari, Bumi dan Bulan berada dalam satu garis lurus. Bumi dan seluruh sistem suria terletak di dalam Galaksi Bima Sakti.",
+    "faktaPenting": [
+      "Gerhana Matahari hanya bertahan untuk beberapa minit sahaja kerana bayang umbra bulan sangat kecil berbanding bumi.",
+      "Cahaya bergerak lurus menyebabkan pembentukan bayang-bayang umbra (gelap) dan penumbra (separa gelap)."
+    ],
+    "tipsMengingat": "S-E-M = Gerhana Bulan. S-M-E = Gerhana Matahari.",
+    "kesalahanLazim": "Murid tertukar melukis saiz Matahari, Bumi dan Bulan. Ingat: Matahari (Paling Besar) > Bumi (Sederhana) > Bulan (Paling Kecil).",
+    "contohKehidupan": "Fenomena air pasang besar di laut sering berlaku serentak dengan kejadian gerhana disebabkan tarikan graviti bulan, bumi dan matahari dalam satu garisan.",
+    "aplikasiDunia": "Pakar astronomi menggunakan teleskop angkasa lepas yang canggih (seperti Teleskop James Webb) untuk melihat galaksi-galaksi lain yang berbilion tahun cahaya jauhnya dari Bima Sakti.",
+    "aktivitiRumah": "Lukis sistem suria dan lakarkan lingkaran berpilin Galaksi Bima Sakti di sekelilingnya pada kertas hitam menggunakan pensel warna putih.",
+    "stemCorner": "Bina kotak pemerhati gerhana pinhole (kamera lubang jarum) menggunakan kotak kasut untuk melihat imej matahari dengan selamat.",
+    "kbat": "Mengapakah gerhana Matahari penuh hanya dapat dilihat di sebahagian kawasan kecil di bumi, sedangkan gerhana Bulan penuh dapat dilihat oleh separuh bumi?",
+    "aiTutorSummary": "Main bayang-bayang versi angkasa lepas! Kalau bumi halang matahari ke bulan, jadi Gerhana Bulan. Galaksi Bima Sakti pula ibarat 'bandar' tempat terletaknya Bumi kita!",
+    "petaMinda": {
+      "title": "Gerhana & Galaksi",
+      "nodes": [
+        "Sifat Cahaya Lurus",
+        "Susunan Lurus (Matahari-Bumi-Bulan)",
+        "Gerhana Bulan (Malam)",
+        "Gerhana Matahari (Siang)",
+        "Galaksi Bima Sakti"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Umbra",
+        "definition": "Kawasan bayang-bayang yang gelap sepenuhnya."
+      },
+      {
+        "term": "Bima Sakti",
+        "definition": "Galaksi berpilin tempat terletaknya Sistem Suria kita."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Umbra",
+        "definition": "The fully dark part of a shadow."
+      },
+      {
+        "term": "Milky Way",
+        "definition": "The spiral galaxy where our Solar System is located."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Susunan objek ketika gerhana Bulan",
+        "back": "Matahari - Bumi - Bulan"
+      },
+      {
+        "front": "Jenis bayang-bayang separa gelap",
+        "back": "Penumbra"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Alignment during Lunar Eclipse",
+        "back": "Sun - Earth - Moon"
+      },
+      {
+        "front": "Partial shadow area",
+        "back": "Penumbra"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"20\" cy=\"100\" r=\"40\" fill=\"#fbbf24\"/><circle cx=\"120\" cy=\"100\" r=\"15\" fill=\"#3b82f6\"/><circle cx=\"160\" cy=\"100\" r=\"5\" fill=\"#cbd5e1\"/><line x1=\"20\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"2,2\"/><path d=\"M40 70 L200 70 L200 130 L40 130 Z\" fill=\"#1e40af\" opacity=\"0.3\"/><text x=\"105\" y=\"140\" font-family=\"Arial\" font-size=\"10\" fill=\"#1e3a8a\">Bumi menghalang</text></svg>"
+  },
+  {
+    "year": 6,
+    "theme": "Teknologi dan Kehidupan Lestari",
+    "unit": "Unit 10: Kestabilan dan Kekuatan",
+    "topic": "Kestabilan dan Kekuatan",
+    "subtopic": "Kestabilan Objek & Kekuatan Bahan",
+    "standardKandungan": "10.1 Kestabilan dan Kekuatan",
+    "standardPembelajaran": "10.1.1 Kestabilan, 10.1.2 Kekuatan, 10.1.3 Reka Bentuk Model",
+    "objective": "Mengenal pasti faktor yang mempengaruhi kestabilan dan kekuatan sesuatu binaan serta mengaplikasikannya dalam model ciptaan.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Kestabilan",
+      "Kekuatan",
+      "Luas tapak",
+      "Ketinggian",
+      "Jenis bahan",
+      "Bentuk struktur",
+      "Konkrit"
+    ],
+    "notaBM": "### 📅 Learning Timeline (Garis Masa Pembelajaran)\n- Minggu 1: Kestabilan dan faktor-faktornya (Ketinggian & Luas Tapak).\n- Minggu 2: Kekuatan dan faktor-faktornya (Jenis Bahan & Bentuk Struktur).\n- Minggu 3: Mereka cipta model binaan kuat dan stabil.\n\n### 🏗️ Kestabilan Objek\nKestabilan bermaksud keupayaan sesuatu objek untuk kekal teguh dan **tidak mudah tumbang**.\n\n#### Faktor Kestabilan\n1. **Luas Tapak**: Objek yang tapaknya **lebih luas** adalah **lebih stabil**.\n2. **Ketinggian (Pusat Graviti)**: Objek yang **lebih rendah** adalah **lebih stabil**.\n\n### 🧱 Kekuatan Binaan\nKekuatan bermaksud keupayaan sesuatu objek menahan daya luar **supaya tidak mudah patah, bengkok, atau runtuh**.\n\n#### Faktor Kekuatan\n| Faktor | Penerangan / Contoh |\n|---|---|\n| **Jenis Bahan** | Besi, keluli, dan konkrit jauh lebih kuat daripada kayu atau plastik. |\n| **Bentuk Struktur** | Bentuk **Gerbang (Lengkung)**, Kubah, dan **Segi Tiga (Kuda-kuda)** adalah reka bentuk paling kuat untuk jambatan dan bumbung. |\n\n### ✅ Learning Outcomes Checklist (Senarai Semak)\n- [ ] Menyatakan dua faktor yang mempengaruhi kestabilan.\n- [ ] Menyatakan dua faktor yang mempengaruhi kekuatan binaan.\n- [ ] Membina model menggunakan prinsip kestabilan dan kekuatan.\n\n### 💡 Tahukah Anda?\nTahukah anda? Menara Eiffel di Paris reka bentuk tapaknya sangat luas dan meruncing (kecil) di bahagian atas, menjadikannya sangat stabil menghadapi tiupan angin kencang!\n\n### 🇲🇾 Contoh di Malaysia\nJambatan **Pulau Pinang** menggunakan struktur jambatan gantung (kabel keluli) dan tiang konkrit yang kukuh serta berbentuk melengkung sedikit (gerbang) untuk menampung berat ribuan kenderaan setiap hari.\n\n### ⚠️ Amaran Keselamatan\n- Semasa melakukan aktiviti mereka cipta model, berhati-hati menggunakan alat pemotong seperti pisau lipat atau gunting untuk mengelak kecederaan.\n\n### 🎯 Apa yang Murid Perlu Kuasai\nMurid mesti dapat membezakan:\n- **Stabil**: Berkaitan dengan TUMBANG (Tidak jatuh).\n- **Kuat**: Berkaitan dengan PATAH (Tidak rosak menahan berat).\n\n### 💡 Tips Mengingat (Mnemonik)\nMnemonik:\n- **Stabil**: Tapak Besar, Rendah.\n- **Kuat**: Besi, Segitiga, Gerbang (Lengkung).\n\n### ❓ FAQ (Soalan Lazim)\n**Q: Mengapakah piramid purba Mesir masih kekal teguh selepas ribuan tahun?**\nA: Kerana ia mengaplikasikan prinsip Kestabilan yang maksimum: Tapak piramid yang sangat luas dan bahagian puncaknya yang rendah/meruncing menjadikannya sukar untuk runtuh.\n\n### 📝 Semak Kefahaman\n1. Sebutkan dua faktor yang mempengaruhi kestabilan objek.\n2. Bentuk _________ sering digunakan pada struktur jambatan supaya lebih kuat.\n3. Kereta lumba Formula 1 dibuat sangat rendah. Mengapa?\n\n### 🚀 Cabaran Mini\nBina dua menara menggunakan blok mainan lego. Satu menara tinggi dan kurus, satu lagi rendah dan tapaknya besar (piramid). Tiup kedua-dua menara dari sisi. Yang manakah lebih cepat tumbang?\n\n### 🌟 Kata-Kata Galakan\nJurutera di luar sana mula membina bangunan pencakar langit pertama mereka dari blok kayu mainan di rumah! Sentiasa kreatif dan membina dengan kukuh!\n\n### 🎓 Persediaan ke Sekolah Menengah (Tingkatan 1 & 2)\n- **Ringkasan Konsep Tahun 4–6**: Topik ini menggabungkan Daya, Ketumpatan, dan Sifat Bahan.\n- **Hubungan Topik**: Di sekolah menengah (Sains Tingkatan 2 & Reka Bentuk Teknologi / RBT), kamu akan belajar Keseimbangan Daya dan Pusat Graviti.\n- **Istilah Asas**: Pusat graviti (Center of gravity), Daya mampatan (Compressive force), Integriti Struktur (Structural integrity).\n- **Ulang kaji**: Kaitkan tajuk Daya (Unit 6) — jambatan yang kuat perlu menahan daya tarikan graviti dan berat beban.",
+    "noteEN": "### 📅 Learning Timeline\n- Week 1: Stability and its factors (Height & Base Area).\n- Week 2: Strength and its factors (Material & Structure Shape).\n- Week 3: Inventing strong and stable models.\n\n### 🏗️ Object Stability\nStability means the ability of an object to remain upright and **not easily fall over**.\n\n#### Factors of Stability\n1. **Base Area**: Objects with **wider bases** are **more stable**.\n2. **Height (Center of Gravity)**: Objects that are **lower/shorter** are **more stable**.\n\n### 🧱 Structural Strength\nStrength means the ability to withstand external forces **without breaking, bending, or collapsing**.\n\n#### Factors of Strength\n| Factor | Description / Example |\n|---|---|\n| **Type of Material** | Iron, steel, and concrete are much stronger than wood or plastic. |\n| **Shape of Structure**| **Arch (Curved)**, Dome, and **Triangle (Truss)** are the strongest designs for bridges and roofs. |\n\n### ✅ Learning Outcomes Checklist\n- [ ] State two factors affecting stability.\n- [ ] State two factors affecting structural strength.\n- [ ] Build a model applying stability and strength principles.\n\n### 💡 Did You Know?\nDid you know? The Eiffel Tower in Paris has a very wide base and tapers (gets smaller) at the top, making it super stable against strong winds!\n\n### 🇲🇾 Example in Malaysia\nThe **Penang Bridge** uses a suspension structure (steel cables) and strong concrete pillars with a slight arch to support thousands of vehicles daily.\n\n### ⚠️ Safety Warning\n- When making models, use cutting tools like pen knives or scissors carefully to avoid injury.\n\n### 🎯 What Students Need to Master\nDifferentiate:\n- **Stable**: Related to TOPPLING (Not falling).\n- **Strong**: Related to BREAKING (Not snapping under weight).\n\n### 💡 Tips for Remembering (Mnemonic)\nMnemonic:\n- **Stable**: Big Base, Short.\n- **Strong**: Steel, Triangles, Arches.\n\n### ❓ FAQ\n**Q: Why do ancient Egyptian pyramids still stand after thousands of years?**\nA: They apply maximum stability: a huge base and a tapering/low peak, making them nearly impossible to topple.\n\n### 📝 Semak Kefahaman (Check Your Understanding)\n1. State two factors affecting object stability.\n2. The _________ shape is often used in bridges to make them stronger.\n3. Formula 1 race cars are built very low to the ground. Why?\n\n### 🚀 Mini Challenge\nBuild two toy block towers. One tall and skinny, the other short with a wide base. Blow on them. Which one falls first?\n\n### 🌟 Words of Encouragement\nReal engineers started by playing with toy blocks at home. Keep building creatively!\n\n### 🎓 Preparation for Secondary School (Form 1 & 2)\n- **Concept Summary**: This topic combines Force and Material Properties.\n- **Key Terms**: Center of gravity, Compressive force, Structural integrity, RBT (Reka Bentuk Teknologi).\n- **Revision**: Link to Force (Unit 6) — strong bridges must withstand gravity and load weights.",
+    "ringkasan": "Bangunan dan struktur jambatan dibina menggunakan konkrit dan besi dengan reka bentuk luas di bawah, rendah, dan mempunyai sokongan bentuk segitiga atau gerbang untuk memaksimumkan kekuatan dan kestabilan.",
+    "faktaPenting": [
+      "Kereta lumba dibina dengan tapak yang luas dan sangat rendah (pusat graviti rendah) supaya sangat stabil bila membelok laju.",
+      "Struktur tiang silang berbentuk segitiga (kuda-kuda) lebih kuat berbanding bentuk petak untuk bumbung rumah."
+    ],
+    "tipsMengingat": "Stabil = Tak Jatuh. Kuat = Tak Patah.",
+    "kesalahanLazim": "Keliru antara kekuatan dan kestabilan. Menambahkan besi menjadikan jambatan 'kuat' (tak patah). Melebarkan tapak tiang menjadikan jambatan 'stabil' (tak tumbang).",
+    "contohKehidupan": "Kaki kerusi pejabat direka mengembang keluar seperti bintang (tapak yang luas) untuk memastikan pengguna tidak mudah terbalik ke belakang.",
+    "aplikasiDunia": "Bangkut (kerusi kecil) lipat sering menggunakan struktur kaki bersilang (X) untuk membentuk segitiga yang kuat menahan berat badan.",
+    "aktivitiRumah": "Bina penyokong sebiji telur menggunakan kertas surat khabar gulung (bentuk segitiga) supaya telur tidak pecah bila diletakkan buku tebal di atasnya.",
+    "stemCorner": "Reka model jambatan menggunakan batang aiskrim dan gam tembak. Cabar ketahanan jambatan dengan menggantung tin minuman berat di tengahnya.",
+    "kbat": "Pusah air di sekolah selalu tumbang ditiup angin ribut. Cadangkan dua pengubahsuaian supaya ia tidak lagi tumbang.",
+    "aiTutorSummary": "Nak buat bangunan tinggi awan? Kena pastikan tapaknya luas (Stabil) dan guna bahan keras macam besi atau bentuk melengkung dan segitiga (Kuat)!",
+    "petaMinda": {
+      "title": "Kestabilan & Kekuatan",
+      "nodes": [
+        "Kestabilan (Tak Tumbang)",
+        "Luas Tapak & Ketinggian",
+        "Kekuatan (Tak Patah)",
+        "Jenis Bahan (Besi/Konkrit)",
+        "Bentuk Struktur (Segitiga/Gerbang)"
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Kestabilan",
+        "definition": "Keupayaan objek mengekalkan kedudukan tegak tanpa tumbang."
+      },
+      {
+        "term": "Bentuk Gerbang",
+        "definition": "Struktur melengkung di bahagian atas yang sangat baik menahan berat dari atas."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Stability",
+        "definition": "Ability of an object to stay upright without falling over."
+      },
+      {
+        "term": "Arch Shape",
+        "definition": "A curved structure at the top that is very good at supporting weight from above."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Faktor mempengaruhi kestabilan",
+        "back": "Luas tapak dan Ketinggian"
+      },
+      {
+        "front": "Bentuk yang paling kuat untuk struktur atap",
+        "back": "Bentuk Segi Tiga (Kuda-kuda)"
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Factors affecting stability",
+        "back": "Base area and Height"
+      },
+      {
+        "front": "Strongest shape for roof structure",
+        "back": "Triangle (Truss) Shape"
+      }
+    ],
+    "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 150 L160 150 L100 50 Z\" fill=\"#94a3b8\"/><path d=\"M50 140 L150 140 L100 60 Z\" fill=\"#cbd5e1\"/><line x1=\"50\" y1=\"140\" x2=\"100\" y2=\"60\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"150\" y1=\"140\" x2=\"100\" y2=\"60\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"50\" y1=\"140\" x2=\"150\" y2=\"140\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"100\" y1=\"60\" x2=\"100\" y2=\"140\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"75\" y1=\"100\" x2=\"125\" y2=\"100\" stroke=\"#334155\" stroke-width=\"3\"/><text x=\"80\" y=\"170\" font-family=\"Arial\" font-size=\"12\" fill=\"#0f172a\">Struktur Segi Tiga</text></svg>"
+  }
+]

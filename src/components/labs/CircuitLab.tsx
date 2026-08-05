@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Zap, Battery, CircleDashed, CheckCircle2, RotateCcw, HelpCircle } from 'lucide-react';
+import { Zap, Battery, CircleDashed, CheckCircle2, RotateCcw, HelpCircle, Lightbulb } from 'lucide-react';
 import { useStore } from '../../store/useStore';
 
 export default function CircuitLab({ labData }: { labData: any }) {
@@ -25,7 +25,7 @@ export default function CircuitLab({ labData }: { labData: any }) {
       <path d="M10 22h4" />
     </svg>
   );
-  inventory[3].icon = LightbulbIcon;
+  inventory[3].icon = Lightbulb as any;
 
   const isCircuitComplete = components.includes('battery') && 
                             components.includes('wire') && 

@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { useStore } from '../store/useStore';
 import { fetchAllData, fetchYearData } from '../data/db';
 import { LearningObject } from '../types';
+import SvgRenderer from '../components/SvgRenderer';
 import { 
   FileText, Clock, Target, ArrowRight, ArrowLeft, Flag, CheckCircle2, 
   XCircle, Play, Download, BarChart3
@@ -304,6 +305,7 @@ export default function ExamEngine() {
           
           {/* Question Content */}
           <div className="flex-1 overflow-y-auto p-8">
+            {q.svgReference && <SvgRenderer svgId={q.svgReference} />}
             <h2 className="text-2xl font-bold text-slate-800 dark:text-white leading-relaxed mb-8">
               {language === 'bm' ? q.question_bm : q.question_en}
             </h2>
@@ -471,6 +473,7 @@ export default function ExamEngine() {
                     </div>
                     <div className="flex-1">
                       <div className="text-sm font-bold text-slate-500 dark:text-slate-400 mb-2">Soalan {idx + 1} &bull; {q.topic}</div>
+                      {q.svgReference && <SvgRenderer svgId={q.svgReference} />}
                       <h3 className="text-lg font-bold text-slate-800 dark:text-white mb-4">{language === 'bm' ? q.question_bm : q.question_en}</h3>
                       
                       <div className="space-y-2">

@@ -90,7 +90,7 @@ export default function LearningPath() {
               {topics.map((topic, idx) => (
                 <motion.div key={idx} variants={reducedMotion ? {} : item}>
                   <Link
-                    to={`/quiz/${selectedYear}/${encodeURIComponent(topic)}`}
+                    to={`/notes/${selectedYear}/${encodeURIComponent(topic)}`}
                     onClick={() => playSound('click', soundEnabled)}
                     className="group block p-6 rounded-3xl border-2 border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 hover:shadow-xl hover:shadow-indigo-100 dark:hover:shadow-none transition-all relative overflow-hidden bg-slate-50 dark:bg-slate-900/50 hover:bg-white dark:hover:bg-slate-800"
                   >

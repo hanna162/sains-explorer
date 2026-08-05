@@ -8,7 +8,15 @@ import {
 } from 'lucide-react';
 import CircuitLab from '../components/labs/CircuitLab';
 import MagnetLab from '../components/labs/MagnetLab';
-import GenericLab from '../components/labs/GenericLab';
+import SolarSystemLab from '../components/labs/SolarSystemLab';
+import WaterCycleLab from '../components/labs/WaterCycleLab';
+import MixturesLab from '../components/labs/MixturesLab';
+import ForcesLab from '../components/labs/ForcesLab';
+import HeatLab from '../components/labs/HeatLab';
+import StemChallengeLab from '../components/labs/StemChallengeLab';
+import PlantLab from '../components/labs/PlantLab';
+import AnimalLab from '../components/labs/AnimalLab';
+import HumanBodyLab from '../components/labs/HumanBodyLab';
 
 const iconMap: Record<string, React.ElementType> = {
   Zap, Magnet, Leaf, PawPrint, Globe, CloudRain, 
@@ -26,7 +34,7 @@ export default function VirtualLab() {
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 300, damping: 24 } }
+    show: { opacity: 1, y: 0, transition: { type: 'spring' as const, stiffness: 300, damping: 24 } }
   };
 
   const currentLab = mockLabs.find(l => l.id === activeLab);
@@ -43,12 +51,30 @@ export default function VirtualLab() {
           </button>
         </div>
         
-        {activeLab === 'lab-1' ? (
+                {activeLab === 'lab-1' ? (
           <CircuitLab labData={currentLab} />
         ) : activeLab === 'lab-2' ? (
           <MagnetLab labData={currentLab} />
+        ) : activeLab === 'lab-3' ? (
+          <PlantLab labData={currentLab} />
+        ) : activeLab === 'lab-4' ? (
+          <AnimalLab labData={currentLab} />
+        ) : activeLab === 'lab-5' ? (
+          <SolarSystemLab labData={currentLab} />
+        ) : activeLab === 'lab-6' ? (
+          <WaterCycleLab labData={currentLab} />
+        ) : activeLab === 'lab-7' ? (
+          <MixturesLab labData={currentLab} />
+        ) : activeLab === 'lab-8' ? (
+          <ForcesLab labData={currentLab} />
+        ) : activeLab === 'lab-9' ? (
+          <HeatLab labData={currentLab} />
+        ) : activeLab === 'lab-10' ? (
+          <StemChallengeLab labData={currentLab} />
+        ) : activeLab === 'lab-11' ? (
+          <HumanBodyLab labData={currentLab} />
         ) : (
-          <GenericLab labData={currentLab} />
+          <div className="flex items-center justify-center h-full text-white">Lab Not Found</div>
         )}
       </div>
     );
@@ -80,7 +106,7 @@ export default function VirtualLab() {
           const IconComponent = iconMap[lab.icon] || Beaker;
           return (
             <motion.div 
-              key={lab.id} 
+              key={`vlab-${lab.id}`} 
               variants={reducedMotion ? {} : itemVariants} 
               className="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow group flex flex-col"
             >

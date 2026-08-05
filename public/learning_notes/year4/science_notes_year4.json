@@ -1,0 +1,920 @@
+[
+  {
+    "year": 4,
+    "theme": "Inkuiri dalam Sains",
+    "unit": "Unit 1",
+    "topic": "Kemahiran Saintifik",
+    "subtopic": "Kemahiran Proses Sains & Manipulatif",
+    "standardKandungan": "1.1 Kemahiran Proses Sains",
+    "standardPembelajaran": "1.1.1 - 1.1.12 Memerhati hingga Mengeksperimen",
+    "objective": "Murid dapat menguasai 12 Kemahiran Proses Sains dan menerapkannya dalam penyiasatan.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "memerhati",
+      "mengelas",
+      "hipotesis",
+      "pemboleh ubah",
+      "eksperimen"
+    ],
+    "notaBM": "### 1. Kemahiran Proses Sains (KPS)\n\nTerdapat **12 Kemahiran Proses Sains** yang perlu dikuasai:\n1. **Memerhati**: Menggunakan deria (mata, telinga, hidung, kulit, lidah) untuk mengumpul maklumat.\n2. **Mengelas**: Mengasingkan objek mengikut ciri sepunya.\n3. **Mengukur dan menggunakan nombor**: Menggunakan alat piawai.\n4. **Membuat inferens**: Menyatakan kesimpulan awal (sebab) bagi pemerhatian.\n5. **Meramal**: Menjangkakan apa yang akan berlaku berdasarkan pola/pengalaman.\n6. **Berkomunikasi**: Menyampaikan maklumat (lisan, lakaran, graf, jadual).\n7. **Menggunakan perhubungan ruang dan masa**: Mengaitkan perubahan dengan masa.\n8. **Mentafsir data**: Memberi penerangan rasional tentang data.\n9. **Mendefinisi secara operasi**: Menyatakan konsep dengan jelas berdasarkan apa yang dilakukan/diperhatikan.\n10. **Mengawal pemboleh ubah**: Menentukan pemboleh ubah dimanipulasi, bergerak balas, dan dimalarkan.\n11. **Membuat hipotesis**: Membuat penyataan umum tentang hubungan antara pemboleh ubah yang boleh diuji.\n12. **Mengeksperimen**: Merancang dan menjalankan penyiasatan untuk menguji hipotesis.\n\n### Jadual Perbandingan Pemboleh Ubah\n\n| Jenis Pemboleh Ubah | Maksud | Contoh dalam Eksperimen Keterlarutan Gula |\n|---|---|---|\n| **Dimanipulasi (PM)** | Perkara yang *diubah* / berbeza. | Suhu air (Panas / Sejuk) |\n| **Bergerak Balas (PB)** | Perkara yang *diperhatikan* (hasil). | Masa gula melarut |\n| **Dimalarkan (PDM)** | Perkara yang *ditetapkan* (sama). | Kuantiti air, jenis gula |\n\n### 💡 Tips Mengingat (Mnemonik KPS)\n*\"Mamak Minta Mee Kari, Mak Beli Udang Dan Sotong, Mari Makan Habiskan Esok.\"*\n(Memerhati, Mengelas, Mengukur, inferens, Meramal, Berkomunikasi, rUang & masa, Data, defiNisi Secara operasi, Mengawal pemboleh ubah, Hipotesis, Eksperimen)\n\n### 🇲🇾 Contoh di Malaysia\nApabila membuat kajian tentang jenis daun pokok kelapa sawit di ladang FELDA, kita boleh **mengelas** bentuk daun dan **membuat hipotesis** tentang faktor pertumbuhannya.\n\n### ⚠️ Amaran Keselamatan\n* Semasa mengeksperimen menggunakan alat kaca atau haba (penunu Bunsen), sentiasa berhati-hati dan pakai alat pelindung mata jika perlu.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Boleh kenal pasti pemboleh ubah PM, PB dan PDM.\n2. Boleh bina hipotesis yang betul: \"Semakin (pola) (PM), semakin (pola) (PB).\"\n\n### 📝 Semak Kefahaman\n1. Apakah pemboleh ubah yang diubah dalam eksperimen?\n2. Nyatakan satu alat ukuran piawai untuk menyukat panjang.\n3. Apakah perbezaan antara pemerhatian dan inferens?",
+    "noteEN": "### 1. Science Process Skills (SPS)\n\nThere are **12 Science Process Skills** to master:\n1. **Observing**: Using senses (eyes, ears, nose, skin, tongue) to gather info.\n2. **Classifying**: Sorting objects by common characteristics.\n3. **Measuring & using numbers**: Using standard tools.\n4. **Inferring**: Stating initial conclusions (reasons) for an observation.\n5. **Predicting**: Guessing what will happen based on patterns/experience.\n6. **Communicating**: Sharing info (oral, sketch, graph, table).\n7. **Using space-time relationship**: Relating changes with time.\n8. **Interpreting data**: Giving rational explanation about data.\n9. **Defining operationally**: Stating a concept clearly based on what is done/observed.\n10. **Controlling variables**: Determining manipulated, responding, and constant variables.\n11. **Hypothesizing**: Making a general statement about the relationship between variables that can be tested.\n12. **Experimenting**: Planning and conducting an investigation to test a hypothesis.\n\n### Variable Comparison Table\n\n| Type of Variable | Meaning | Example in Sugar Solubility Exp |\n|---|---|---|\n| **Manipulated (MV)** | The thing *changed* / different. | Water temperature (Hot / Cold) |\n| **Responding (RV)** | The thing *observed* (result). | Time for sugar to dissolve |\n| **Constant (CV)** | The thing *kept the same*. | Volume of water, type of sugar |\n\n### 💡 Memory Tips (SPS Mnemonic)\nRemember the variables as **M** (Manipulated - Make changes), **R** (Responding - Record result), **C** (Constant - Keep same).\n\n### 🇲🇾 Example in Malaysia\nWhen studying oil palm leaves in a FELDA plantation, we can **classify** the leaf shapes and **hypothesize** about their growth factors.\n\n### ⚠️ Safety Warning\n* When experimenting with glass or heat (Bunsen burner), always be careful and wear protective goggles if necessary.\n\n### 🎯 What Students Need to Master\n1. Identify MV, RV, and CV.\n2. Construct correct hypotheses: \"As (trend) (MV) increases, (trend) (RV) increases/decreases.\"\n\n### 📝 Check Your Understanding\n1. What is the variable changed in an experiment called?\n2. State one standard measuring tool for length.\n3. What is the difference between observation and inference?",
+    "ringkasan": "KPS adalah asas untuk membuat sebarang kajian saintifik dengan teratur dan tepat.",
+    "faktaPenting": [
+      "Pemerhatian menggunakan 5 deria.",
+      "Inferens ialah sebab awal berdasarkan pemerhatian.",
+      "Terdapat 3 jenis pemboleh ubah: Dimanipulasi, Bergerak Balas, Dimalarkan.",
+      "Hipotesis perlu diuji dengan mengeksperimen."
+    ],
+    "tipsMengingat": "Gunakan Mnemonik untuk 12 KPS dan fahami pola PM dan PB untuk Hipotesis.",
+    "kesalahanLazim": "Murid sering tertukar antara pemerhatian (apa yang dilihat) dan inferens (kenapa ia berlaku).",
+    "contohKehidupan": "Melihat jalan raya basah (Pemerhatian). Menganggap hujan baru turun (Inferens).",
+    "aplikasiDunia": "Saintis menggunakan KPS untuk menghasilkan vaksin atau mengkaji cuaca.",
+    "aktivitiRumah": "Uji kelajuan ais mencair di tempat berbeza (Dapur, ruang tamu, peti sejuk).",
+    "stemCorner": "Membina kereta belon: Ubah saiz belon (PM) dan ukur jarak gerak kereta (PB).",
+    "kbat": "Jika anda ingin mengkaji kesan cahaya ke atas tumbuhan, apakah pemboleh ubah yang perlu dimalarkan?",
+    "aiTutorSummary": "The topic covers the 12 Science Process Skills (SPS) essential for investigations, especially focusing on identifying variables and making hypotheses.",
+    "petaMinda": {
+      "title": "Kemahiran Saintifik",
+      "children": [
+        {
+          "title": "Memerhati & Mengelas"
+        },
+        {
+          "title": "Inferens & Meramal"
+        },
+        {
+          "title": "Pemboleh Ubah (PM, PB, PDM)"
+        },
+        {
+          "title": "Hipotesis & Eksperimen"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Inferens",
+        "definition": "Kesimpulan awal untuk menerangkan sesuatu pemerhatian."
+      },
+      {
+        "term": "Pemboleh ubah dimanipulasi",
+        "definition": "Faktor yang diubah dalam suatu eksperimen."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Inference",
+        "definition": "An initial conclusion to explain an observation."
+      },
+      {
+        "term": "Manipulated variable",
+        "definition": "The factor that is changed in an experiment."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah itu pemerhatian?",
+        "back": "Menggunakan deria untuk mengumpul maklumat."
+      },
+      {
+        "front": "Apakah pemboleh ubah bergerak balas?",
+        "back": "Hasil atau keputusan pemerhatian dalam eksperimen."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What is an observation?",
+        "back": "Using senses to gather information."
+      },
+      {
+        "front": "What is a responding variable?",
+        "back": "The result or observation in an experiment."
+      }
+    ],
+    "svg": "svg_y4_skills"
+  },
+  {
+    "year": 4,
+    "theme": "Sains Hayat",
+    "unit": "Unit 2",
+    "topic": "Proses Hidup Manusia",
+    "subtopic": "Pernafasan & Perkumuhan",
+    "standardKandungan": "2.1 Pernafasan, 2.2 Perkumuhan dan Penyahtinjaan, 2.3 Gerak Balas",
+    "standardPembelajaran": "2.1.1 Mengenal pasti organ pernafasan, 2.2.1 Maksud perkumuhan",
+    "objective": "Murid dapat memerihalkan organ pernafasan, perkumuhan, penyahtinjaan dan gerak balas manusia.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "peparu",
+      "pernafasan",
+      "perkumuhan",
+      "penyahtinjaan",
+      "rangsangan"
+    ],
+    "notaBM": "### 1. Organ Pernafasan Manusia\n\nManusia bernafas untuk hidup. Udara masuk dan keluar melalui organ pernafasan.\n**Laluan Udara:**\n**Hidung/Mulut $\\rightarrow$ Trakea $\\rightarrow$ Peparu**\n\n* **Menarik Nafas**: Oksigen masuk, dada naik dan mengembang.\n* **Menghembus Nafas**: Karbon dioksida keluar, dada turun dan mengempis.\n\n### 2. Perkumuhan dan Penyahtinjaan\n\n| Proses | Maksud | Organ Terlibat | Bahan Disingkirkan |\n|---|---|---|---|\n| **Perkumuhan** | Penyingkiran bahan buangan dari badan. | Ginjal, Kulit, Peparu | Air kencing (Ginjal), Peluh (Kulit), CO2 & Wap air (Peparu) |\n| **Penyahtinjaan** | Penyingkiran sisa makanan (tinja). | Usus Besar / Dubur | Tinja (Najis) |\n\nKepentingan: Mengelakkan penyakit dan keracunan dalam badan.\n\n### 3. Gerak Balas terhadap Rangsangan\n\nManusia bertindak balas terhadap keadaan sekeliling (rangsangan) untuk menyelamatkan diri dari bahaya.\n* **Rangsangan**: Cahaya terang, bunyi kuat, bau busuk, suhu panas.\n* **Gerak Balas**: Menutup mata, menutup telinga, menarik tangan.\n\n### 💡 Tips Mengingat (Mnemonik Organ Perkumuhan)\n**\"Gigi Ku Putih\"** (Ginjal, Kulit, Peparu)\n\n### 🇲🇾 Contoh di Malaysia\nCuaca di Malaysia panas dan lembap. Oleh itu, **kulit** kita kerap berkumuh mengeluarkan peluh untuk menyejukkan badan.\n\n### ⚠️ Amaran Keselamatan\n* Jauhkan tangan dari objek panas (seperti cerek) supaya gerak balas refleks mengelakkan kelecuran.\n* Jangan tahan kencing atau air besar, boleh menyebabkan sembelit atau batu karang.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Melabel organ pernafasan dan menyatakan laluannya.\n2. Membezakan antara perkumuhan dan penyahtinjaan.\n3. Memberi contoh gerak balas terhadap rangsangan.\n\n### 📝 Semak Kefahaman\n1. Susun laluan udara semasa menarik nafas.\n2. Apakah organ perkumuhan yang mengeluarkan air kencing?\n3. Mengapakah manusia perlu bernafas?",
+    "noteEN": "### 1. Human Breathing Organs\n\nHumans breathe to live. Air moves in and out through breathing organs.\n**Airway Path:**\n**Nose/Mouth $\\rightarrow$ Trachea $\\rightarrow$ Lungs**\n\n* **Inhaling**: Oxygen enters, chest moves up and expands.\n* **Exhaling**: Carbon dioxide exits, chest moves down and contracts.\n\n### 2. Excretion and Defecation\n\n| Process | Meaning | Organs Involved | Waste Products |\n|---|---|---|---|\n| **Excretion** | Removal of waste products from the body. | Kidneys, Skin, Lungs | Urine (Kidneys), Sweat (Skin), CO2 & Water vapor (Lungs) |\n| **Defecation** | Removal of undigested food (feces). | Large Intestine / Anus | Feces (Stool) |\n\nImportance: Prevents diseases and poisoning in the body.\n\n### 3. Response to Stimuli\n\nHumans respond to surroundings (stimuli) to protect themselves from danger.\n* **Stimuli**: Bright light, loud noise, bad smell, hot temperature.\n* **Response**: Closing eyes, covering ears, pulling hand away.\n\n### 💡 Memory Tips (Excretory Organs Mnemonic)\n**\"K S L\"** (Kidneys, Skin, Lungs)\n\n### 🇲🇾 Example in Malaysia\nThe weather in Malaysia is hot and humid. Therefore, our **skin** frequently excretes sweat to cool the body.\n\n### ⚠️ Safety Warning\n* Keep hands away from hot objects (like kettles) so reflex responses prevent burns.\n* Do not hold urine or feces, it can cause constipation or kidney stones.\n\n### 🎯 What Students Need to Master\n1. Label breathing organs and state the pathway.\n2. Differentiate between excretion and defecation.\n3. Give examples of responses to stimuli.\n\n### 📝 Check Your Understanding\n1. Arrange the airway path during inhalation.\n2. Which excretory organ produces urine?\n3. Why do humans need to breathe?",
+    "ringkasan": "Manusia bergantung pada sistem pernafasan, perkumuhan, penyahtinjaan, dan deria untuk terus hidup sihat.",
+    "faktaPenting": [
+      "Udara sedutan mengandungi lebih oksigen.",
+      "Udara hembusan mengandungi lebih karbon dioksida.",
+      "Ginjal menapis darah dan menghasilkan air kencing.",
+      "Gerak balas refleks melindungi badan daripada bahaya."
+    ],
+    "tipsMengingat": "H-T-P: Hidung -> Trakea -> Peparu (Laluan Udara).",
+    "kesalahanLazim": "Mengkategorikan penyahtinjaan (berak) sebagai perkumuhan. Penyahtinjaan BUKAN perkumuhan.",
+    "contohKehidupan": "Menggigil apabila sejuk (Gerak balas terhadap suhu).",
+    "aplikasiDunia": "Penciptaan mesin dialisis (buah pinggang buatan) untuk pesakit yang gagal fungsi ginjal.",
+    "aktivitiRumah": "Letakkan tangan di dada dan tarik nafas dalam-dalam untuk rasa dada mengembang.",
+    "stemCorner": "Model paru-paru: Gunakan botol plastik, straw dan belon untuk mensimulasikan pernafasan.",
+    "kbat": "Mengapakah kadar pernafasan meningkat selepas kita berlari pantas?",
+    "aiTutorSummary": "This topic covers human life processes: breathing (lungs, trachea, nose), excretion (skin, lungs, kidneys), defecation, and responding to stimuli for survival.",
+    "petaMinda": {
+      "title": "Proses Hidup Manusia",
+      "children": [
+        {
+          "title": "Pernafasan (O2 masuk, CO2 keluar)"
+        },
+        {
+          "title": "Perkumuhan (Ginjal, Kulit, Peparu)"
+        },
+        {
+          "title": "Penyahtinjaan (Tinja/Najis)"
+        },
+        {
+          "title": "Gerak Balas Rangsangan"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Trakea",
+        "definition": "Saluran udara utama ke peparu."
+      },
+      {
+        "term": "Perkumuhan",
+        "definition": "Proses penyingkiran bahan buangan dari dalam badan."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Trachea",
+        "definition": "The main windpipe to the lungs."
+      },
+      {
+        "term": "Excretion",
+        "definition": "The process of removing waste products from the body."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah fungsi ginjal?",
+        "back": "Menyingkirkan air kencing."
+      },
+      {
+        "front": "Apakah gas yang dihembus keluar?",
+        "back": "Karbon dioksida dan wap air."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What is the function of kidneys?",
+        "back": "To excrete urine."
+      },
+      {
+        "front": "What gas is exhaled?",
+        "back": "Carbon dioxide and water vapor."
+      }
+    ],
+    "svg": "svg_y4_human_breath"
+  },
+  {
+    "year": 4,
+    "theme": "Sains Hayat",
+    "unit": "Unit 3",
+    "topic": "Proses Hidup Haiwan",
+    "subtopic": "Organ Pernafasan & Vertebrata",
+    "standardKandungan": "3.1 Organ Pernafasan Haiwan, 3.2 Haiwan Vertebrata",
+    "standardPembelajaran": "3.1.1 Kenal pasti organ pernafasan haiwan, 3.2.1 Mengelas haiwan vertebrata/invertebrata",
+    "objective": "Murid dapat menyenaraikan organ pernafasan haiwan dan mengelas haiwan vertebrata.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "peparu",
+      "insang",
+      "spirakel",
+      "kulit lembap",
+      "vertebrata"
+    ],
+    "notaBM": "### 1. Organ Pernafasan Haiwan\n\nHaiwan bernafas menggunakan pelbagai organ bergantung pada jenis dan habitatnya.\n\n### Jadual Perbandingan Organ Pernafasan Haiwan\n\n| Organ Pernafasan | Haiwan Contoh | Keterangan |\n|---|---|---|\n| **Peparu** | Kucing, Lembu, Buaya, Paus, Burung | Haiwan darat dan beberapa haiwan air (mamalia/reptilia) |\n| **Insang** | Ikan, Berudu, Ketam | Haiwan yang hidup di dalam air |\n| **Kulit Lembap** | Cacing, Lintah, Katak | Haiwan yang mempunyai kulit berlendir dan nipis |\n| **Spirakel** | Belalang, Rama-rama, Lipas | Serangga mempunyai liang pernafasan di bahagian abdomen |\n\n*Nota: **Katak** mempunyai **dua organ pernafasan** iaitu peparu (di darat) dan kulit lembap (di air).* \n\n### 2. Haiwan Vertebrata dan Invertebrata\n\n* **Vertebrata**: Haiwan yang **mempunyai tulang belakang**. (Contoh: Ayam, Kucing, Ikan, Ular, Katak)\n* **Invertebrata**: Haiwan yang **tidak mempunyai tulang belakang**. (Contoh: Cacing, Siput, Lipas, Sotong)\n\n### Kumpulan Vertebrata\n1. **Mamalia** (Berbulu halus, melahirkan anak, peparu)\n2. **Burung** (Berbulu pelepah, bertelur, peparu)\n3. **Reptilia** (Bersisik keras, bertelur, peparu)\n4. **Amfibia** (Kulit lembap, dua alam, peparu & kulit lembap)\n5. **Ikan** (Bersisik lendir, bertelur, insang)\n\n### 💡 Tips Mengingat (Mnemonik Vertebrata)\n**\"M-B-R-A-I\"** (Mamalia, Burung, Reptilia, Amfibia, Ikan)\n\n### 🇲🇾 Contoh di Malaysia\n**Orang Utan** di Sabah dan Sarawak adalah haiwan **Vertebrata (Mamalia)** yang bernafas menggunakan **peparu**.\n\n### ⚠️ Amaran Keselamatan\n* Jangan menutup *spirakel* serangga secara sengaja, ia akan menyebabkan serangga mati kelemasan.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Menyatakan 4 jenis organ pernafasan haiwan.\n2. Mengenal pasti ciri utama setiap kumpulan haiwan vertebrata.\n\n### 📝 Semak Kefahaman\n1. Apakah organ pernafasan bagi cacing tanah?\n2. Nyatakan dua organ pernafasan katak.\n3. Apakah perbezaan vertebrata dan invertebrata?",
+    "noteEN": "### 1. Animal Breathing Organs\n\nAnimals breathe using various organs depending on their types and habitats.\n\n### Animal Breathing Organs Comparison Table\n\n| Breathing Organ | Example Animals | Description |\n|---|---|---|\n| **Lungs** | Cat, Cow, Crocodile, Whale, Bird | Land animals and some water animals (mammals/reptiles) |\n| **Gills** | Fish, Tadpole, Crab | Animals living in water |\n| **Moist Skin** | Earthworm, Leech, Frog | Animals with thin, slimy skin |\n| **Spiracles** | Grasshopper, Butterfly, Cockroach | Insects have breathing pores on their abdomen |\n\n*Note: **Frogs** have **two breathing organs**, which are lungs (on land) and moist skin (in water).* \n\n### 2. Vertebrate and Invertebrate Animals\n\n* **Vertebrates**: Animals **with a backbone**. (Example: Chicken, Cat, Fish, Snake, Frog)\n* **Invertebrates**: Animals **without a backbone**. (Example: Worm, Snail, Cockroach, Squid)\n\n### Vertebrate Groups\n1. **Mammals** (Fine hair, give birth, lungs)\n2. **Birds** (Feathers, lay eggs, lungs)\n3. **Reptiles** (Hard scales, lay eggs, lungs)\n4. **Amphibians** (Moist skin, dual habitats, lungs & moist skin)\n5. **Fish** (Slimy scales, lay eggs, gills)\n\n### 💡 Memory Tips (Vertebrate Groups)\n**\"M-B-R-A-F\"** (Mammals, Birds, Reptiles, Amphibians, Fish)\n\n### 🇲🇾 Example in Malaysia\nThe **Orang Utan** in Sabah and Sarawak is a **Vertebrate (Mammal)** that breathes using **lungs**.\n\n### ⚠️ Safety Warning\n* Do not intentionally block an insect's spiracles; it will cause the insect to suffocate.\n\n### 🎯 What Students Need to Master\n1. State the 4 types of animal breathing organs.\n2. Identify the main characteristics of each vertebrate group.\n\n### 📝 Check Your Understanding\n1. What is the breathing organ of an earthworm?\n2. State the two breathing organs of a frog.\n3. What is the difference between vertebrates and invertebrates?",
+    "ringkasan": "Haiwan mempunyai organ pernafasan khusus (peparu, insang, kulit lembap, spirakel) dan dibahagikan kepada bertulang belakang atau tiada tulang belakang.",
+    "faktaPenting": [
+      "Serangga bernafas menggunakan liang halus (spirakel) pada perut (abdomen).",
+      "Paus dan lumba-lumba adalah mamalia air yang bernafas menggunakan peparu.",
+      "Katak boleh bernafas di darat dan di dalam air."
+    ],
+    "tipsMengingat": "Ingat 'P I K S' untuk organ pernafasan: Peparu, Insang, Kulit lembap, Spirakel.",
+    "kesalahanLazim": "Menganggap Paus dan Lumba-lumba bernafas menggunakan insang seperti ikan biasa.",
+    "contohKehidupan": "Melihat lumba-lumba naik ke permukaan air untuk bernafas udara melalui lubang tiup (peparu).",
+    "aplikasiDunia": "Kajian tulang belakang haiwan membantu memahami evolusi hidupan di Bumi.",
+    "aktivitiRumah": "Pegang perut anda dan rasa tulang belakang anda. Anda ialah mamalia (vertebrata)!",
+    "stemCorner": "Bina tulang belakang buatan menggunakan tiub kertas dan tali untuk melihat bagaimana ia membengkok.",
+    "kbat": "Jika seekor belalang direndam kepalanya ke dalam air, adakah ia akan lemas? Berikan alasan.",
+    "aiTutorSummary": "Animals breathe through lungs, gills, moist skin, or spiracles. They are also classified into vertebrates (with backbones) and invertebrates (without backbones).",
+    "petaMinda": {
+      "title": "Haiwan Tahun 4",
+      "children": [
+        {
+          "title": "Organ Pernafasan (Peparu, Insang, Spirakel, Kulit)"
+        },
+        {
+          "title": "Vertebrata (Ada tulang belakang)"
+        },
+        {
+          "title": "Invertebrata (Tiada tulang belakang)"
+        },
+        {
+          "title": "Amfibia (2 organ pernafasan)"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Spirakel",
+        "definition": "Liang pernafasan pada serangga."
+      },
+      {
+        "term": "Vertebrata",
+        "definition": "Haiwan yang mempunyai tulang belakang."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Spiracles",
+        "definition": "Breathing pores on insects."
+      },
+      {
+        "term": "Vertebrate",
+        "definition": "Animals that have a backbone."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah organ pernafasan lintah?",
+        "back": "Kulit lembap."
+      },
+      {
+        "front": "Sotong vertebrata atau invertebrata?",
+        "back": "Invertebrata (tiada tulang belakang)."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What is the breathing organ of a leech?",
+        "back": "Moist skin."
+      },
+      {
+        "front": "Is a squid vertebrate or invertebrate?",
+        "back": "Invertebrate (no backbone)."
+      }
+    ],
+    "svg": "svg_animals"
+  },
+  {
+    "year": 4,
+    "theme": "Sains Hayat",
+    "unit": "Unit 4",
+    "topic": "Proses Hidup Tumbuhan",
+    "subtopic": "Gerak Balas & Fotosintesis",
+    "standardKandungan": "4.1 Gerak Balas Tumbuhan, 4.2 Fotosintesis",
+    "standardPembelajaran": "4.1.1 Gerak balas akar, pucuk, daun, 4.2.1 Maksud fotosintesis",
+    "objective": "Murid memahami gerak balas tumbuhan terhadap rangsangan dan keperluan serta hasil fotosintesis.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "rangsangan",
+      "cahaya",
+      "air",
+      "graviti",
+      "fotosintesis",
+      "klorofil"
+    ],
+    "notaBM": "### 1. Gerak Balas Tumbuhan terhadap Rangsangan\n\nTumbuhan bergerak balas untuk mendapatkan keperluan asasnya.\n\n### Jadual Rangsangan dan Gerak Balas Tumbuhan\n\n| Bahagian Tumbuhan | Rangsangan yang Dituju | Tujuan |\n|---|---|---|\n| **Akar** | Air dan Graviti (ke bawah) | Mendapat air & sokongan teguh |\n| **Pucuk / Batang** | Cahaya Matahari (ke atas) | Mendapat cahaya untuk fotosintesis |\n| **Daun (Sesetengah)** | Sentuhan (cth: Semalu) | Melindungi diri dari musuh/haiwan |\n\n### 2. Fotosintesis\n\n**Fotosintesis** ialah proses tumbuhan membuat makanannya sendiri.\n\n**Keperluan (Bahan masuk):**\n1. **Cahaya matahari**: Sumber tenaga.\n2. **Klorofil**: Bahan hijau pada daun yang menyerap cahaya matahari.\n3. **Air**: Diserap dari akar.\n4. **Karbon dioksida**: Masuk melalui liang halus daun.\n\n**Hasil Fotosintesis (Bahan keluar):**\n1. **Kanji** (Gula / makanan yang disimpan).\n2. **Oksigen** (Dibebaskan ke udara untuk haiwan bernafas).\n\n### 💡 Tips Mengingat (Mnemonik Fotosintesis)\n**C-K-A-K** (Cahaya, Klorofil, Air, Karbon Dioksida) $\\rightarrow$ Hasilkan **K-O** (Kanji, Oksigen).\n\n### 🇲🇾 Contoh di Malaysia\nPokok Semalu liar di padang sekolah di Malaysia bertindak balas terhadap **sentuhan** dengan menguncupkan daunnya apabila dipijak.\n\n### ⚠️ Amaran Keselamatan\n* Semasa melakukan ujian kanji menggunakan iodin dan air panas, minta bantuan guru kerana cecair panas dan bahan kimia boleh merengsa.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Padankan bahagian akar/pucuk dengan arah gerak balas (cahaya/air/graviti).\n2. Senaraikan 4 keperluan fotosintesis dan 2 hasilnya.\n\n### 📝 Semak Kefahaman\n1. Apakah bahan hijau yang ada pada daun?\n2. Ke manakah arah pertumbuhan pucuk tumbuhan?\n3. Apakah dua gas yang terlibat dalam fotosintesis?",
+    "noteEN": "### 1. Plant Responses to Stimuli\n\nPlants respond to get their basic needs.\n\n### Plant Stimuli and Responses Table\n\n| Plant Part | Stimulus Responded To | Purpose |\n|---|---|---|\n| **Roots** | Water and Gravity (downwards) | To get water & firm support |\n| **Shoots / Stems**| Sunlight (upwards) | To get light for photosynthesis |\n| **Leaves (Some)** | Touch (e.g., Mimosa) | To protect from enemies/animals |\n\n### 2. Photosynthesis\n\n**Photosynthesis** is the process where plants make their own food.\n\n**Requirements (Inputs):**\n1. **Sunlight**: Energy source.\n2. **Chlorophyll**: Green substance on leaves that absorbs sunlight.\n3. **Water**: Absorbed from roots.\n4. **Carbon dioxide**: Enters through tiny pores in leaves.\n\n**Products of Photosynthesis (Outputs):**\n1. **Starch** (Sugar / stored food).\n2. **Oxygen** (Released into the air for animals to breathe).\n\n### 💡 Memory Tips (Photosynthesis Mnemonic)\nInputs: **S-C-W-C** (Sunlight, Chlorophyll, Water, Carbon dioxide).\nOutputs: **S-O** (Starch, Oxygen).\n\n### 🇲🇾 Example in Malaysia\nWild Mimosa (Semalu) plants in Malaysian school fields respond to **touch** by folding their leaves when stepped on.\n\n### ⚠️ Safety Warning\n* When conducting starch tests using iodine and hot water, seek teacher's help as hot liquids and chemicals can cause irritation.\n\n### 🎯 What Students Need to Master\n1. Match the root/shoot with the direction of response (light/water/gravity).\n2. List the 4 requirements of photosynthesis and its 2 products.\n\n### 📝 Check Your Understanding\n1. What is the green substance on leaves?\n2. In which direction do plant shoots grow?\n3. What are the two gases involved in photosynthesis?",
+    "ringkasan": "Tumbuhan bergerak balas terhadap air, graviti, cahaya, dan sentuhan. Fotosintesis menjana kanji dan oksigen.",
+    "faktaPenting": [
+      "Akar sentiasa bergerak ke arah tarikan graviti bumi.",
+      "Klorofil berwarna hijau dan menyerap cahaya matahari.",
+      "Oksigen dari pokok sangat penting untuk pernafasan manusia dan haiwan."
+    ],
+    "tipsMengingat": "Pucuk suka Cahaya. Akar suka Air & Graviti.",
+    "kesalahanLazim": "Murid menganggap tumbuhan mengambil Oksigen untuk buat makanan. Salah, tumbuhan perlukan Karbon Dioksida.",
+    "contohKehidupan": "Pokok bunga pasu yang diletakkan di tingkap akan bengkok (condong) tumbuh ke arah tingkap (cahaya).",
+    "aplikasiDunia": "Kesan rumah hijau berlaku apabila kurang pokok, menyebabkan lebih banyak karbon dioksida terperangkap di udara.",
+    "aktivitiRumah": "Letak pokok taugeh dalam kotak kasut berlubang untuk lihat ia tumbuh condong mencari cahaya.",
+    "stemCorner": "Eksperimen membina 'Taman Botol' (Terrarium) untuk memerhati kitaran oksigen dan air secara tertutup.",
+    "kbat": "Jika sebatang pokok ditelangkupkan dengan pasu yang tiada lubang, ramalkan pertumbuhannya.",
+    "aiTutorSummary": "Plants respond to light, water, gravity, and touch. Photosynthesis requires sunlight, water, carbon dioxide, and chlorophyll to produce starch and oxygen.",
+    "petaMinda": {
+      "title": "Tumbuhan Tahun 4",
+      "children": [
+        {
+          "title": "Gerak Balas Pucuk (Cahaya)"
+        },
+        {
+          "title": "Gerak Balas Akar (Air, Graviti)"
+        },
+        {
+          "title": "Gerak Balas Daun (Sentuhan)"
+        },
+        {
+          "title": "Fotosintesis (Kanji, Oksigen)"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Klorofil",
+        "definition": "Bahan berwarna hijau pada tumbuhan yang menyerap cahaya."
+      },
+      {
+        "term": "Fotosintesis",
+        "definition": "Proses tumbuhan membuat makanan sendiri."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Chlorophyll",
+        "definition": "Green pigment in plants that absorbs light."
+      },
+      {
+        "term": "Photosynthesis",
+        "definition": "The process by which plants make their own food."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah hasil fotosintesis?",
+        "back": "Kanji dan Oksigen."
+      },
+      {
+        "front": "Akar bergerak balas terhadap apa?",
+        "back": "Air dan tarikan graviti."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What are the products of photosynthesis?",
+        "back": "Starch and Oxygen."
+      },
+      {
+        "front": "What do roots respond to?",
+        "back": "Water and gravity."
+      }
+    ],
+    "svg": "svg_plant_growth"
+  },
+  {
+    "year": 4,
+    "theme": "Sains Fizikal",
+    "unit": "Unit 5",
+    "topic": "Sifat Cahaya",
+    "subtopic": "Pergerakan, Pantulan & Pembiasan Cahaya",
+    "standardKandungan": "5.1 Cahaya Bergerak Lurus, 5.2 Pantulan Cahaya, 5.3 Pembiasan Cahaya",
+    "standardPembelajaran": "5.1.1 Menyatakan cahaya bergerak lurus, 5.2.1 Pantulan cahaya",
+    "objective": "Murid memahami tiga sifat utama cahaya: lurus, pantulan, dan pembiasan.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "lurus",
+      "bayang-bayang",
+      "pantulan",
+      "pembiasan",
+      "cermin"
+    ],
+    "notaBM": "### 1. Cahaya Bergerak Lurus\n\nCahaya bergerak dalam satu **garisan yang lurus**. \n* Contoh: Cahaya dari lampu suluh, cahaya laser, sinar matahari celah pokok.\n* **Pembentukan Bayang-bayang**: Terjadi apabila cahaya yang bergerak lurus **dihalang** oleh objek legap (tidak tembus cahaya).\n\n### 2. Pantulan Cahaya\n\nCahaya akan **melantun balik** (dipantulkan) apabila terkena permukaan yang **licin, rata dan berkilat**.\n* Contoh: Cermin muka, permukaan air yang tenang, lantai mozek kilat.\n* **Alat Aplikasi Pantulan**: Periskop (kapal selam), Cermin sisi kereta (cermin cembung), Cermin pergigian.\n\n### 3. Pembiasan Cahaya\n\nCahaya akan **membengkok (terbias)** apabila bergerak dari medium yang kurang tumpat (udara) ke medium yang lebih tumpat (air/kaca).\n\n### Jadual Sifat Cahaya\n\n| Sifat Cahaya | Kesan/Fenomena yang berlaku |\n|---|---|\n| **Bergerak Lurus** | Membentuk bayang-bayang. |\n| **Boleh Dipantulkan** | Imej terbentuk pada cermin. Membantu melihat objek di belakang. |\n| **Boleh Dibiaskan** | Pensel nampak bengkok dalam air, kolam kelihatan cetek, tulisan nampak besar di bawah kanta pembesar. |\n\n### 💡 Tips Mengingat (Mnemonik Sifat Cahaya)\n**\"Lu-Pan-Bia\"** (Lurus, Pantulan, Pembiasan)\n\n### 🇲🇾 Contoh di Malaysia\nDi kedai gunting rambut di Malaysia, tukang gunting menggunakan cermin di depan dan belakang (**Pantulan**) untuk tunjuk gaya potongan rambut anda.\n\n### ⚠️ Amaran Keselamatan\n* Jangan halakan cahaya terang seperti sinar *laser* terus ke dalam mata, ia boleh merosakkan retina mata secara kekal.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Mengaitkan pembentukan bayang-bayang dengan cahaya bergerak lurus.\n2. Memberi contoh alat menggunakan pantulan dan kesan pembiasan dalam air.\n\n### 📝 Semak Kefahaman\n1. Mengapakah pensel kelihatan bengkok di dalam gelas berisi air?\n2. Senaraikan dua alat yang menggunakan sifat pantulan cahaya.\n3. Apakah syarat permukaan untuk memantulkan cahaya dengan baik?",
+    "noteEN": "### 1. Light Travels in a Straight Line\n\nLight travels in a **straight line**.\n* Example: Flashlight beam, laser beam, sunlight through trees.\n* **Shadow Formation**: Occurs when light traveling in a straight line is **blocked** by an opaque object (does not let light through).\n\n### 2. Reflection of Light\n\nLight will **bounce back** (reflect) when it hits a **smooth, flat, and shiny** surface.\n* Example: Face mirror, calm water surface, shiny mosaic floor.\n* **Tools Applying Reflection**: Periscope (submarines), Car side mirrors (convex), Dental mirrors.\n\n### 3. Refraction of Light\n\nLight will **bend (refract)** when it travels from a less dense medium (air) to a denser medium (water/glass).\n\n### Properties of Light Table\n\n| Property of Light | Effects/Phenomena |\n|---|---|\n| **Travels Straight** | Forms shadows. |\n| **Can be Reflected**| Image formed on mirror. Helps to see objects behind. |\n| **Can be Refracted**| Pencil looks bent in water, pool looks shallow, text looks big under a magnifying glass. |\n\n### 💡 Memory Tips (Properties of Light)\n**\"S-R-R\"** (Straight, Reflection, Refraction)\n\n### 🇲🇾 Example in Malaysia\nIn Malaysian barber shops, barbers use mirrors in front and behind (**Reflection**) to show you your haircut style.\n\n### ⚠️ Safety Warning\n* Do not point bright lights like *lasers* directly into eyes, it can cause permanent retina damage.\n\n### 🎯 What Students Need to Master\n1. Relate shadow formation to light traveling in a straight line.\n2. Give examples of tools using reflection and effects of refraction in water.\n\n### 📝 Check Your Understanding\n1. Why does a pencil look bent in a glass of water?\n2. List two tools that use the reflection of light.\n3. What are the surface conditions for good reflection of light?",
+    "ringkasan": "Cahaya mempunyai 3 sifat: bergerak lurus (bayang-bayang), boleh dipantulkan (cermin), dan boleh dibiaskan (pensel nampak bengkok).",
+    "faktaPenting": [
+      "Periskop menggunakan dua cermin satah untuk memantulkan cahaya.",
+      "Pembiasan menyebabkan objek dalam air nampak lebih besar dan dekat.",
+      "Saiz bayang-bayang berubah jika jarak objek dari sumber cahaya berubah."
+    ],
+    "tipsMengingat": "Cahaya pantul pada permukaan berkilat (cermin). Cahaya bias melalui 2 bahan berbeza (udara & air).",
+    "kesalahanLazim": "Menyebut pelangi terbentuk akibat 'pantulan' cahaya. Salah, pelangi terbentuk akibat 'pembiasan' cahaya melalui titisan hujan.",
+    "contohKehidupan": "Melihat duit syiling dalam besen air kelihatan besar dan terapung (Pembiasan).",
+    "aplikasiDunia": "Kanta cermin mata menggunakan prinsip pembiasan cahaya untuk membetulkan rabun.",
+    "aktivitiRumah": "Tebuk 3 kadbod, susun sejajar. Lihat cahaya lilin menembusi 3 lubang lurus tersebut.",
+    "stemCorner": "Bina periskop ringkas dari kotak susu dan dua keping cermin satah kecil bersudut 45 darjah.",
+    "kbat": "Bagaimanakah saiz bayang-bayang objek boleh dibesarkan pada skrin?",
+    "aiTutorSummary": "Light travels in a straight line (creating shadows), reflects off shiny surfaces (mirrors, periscopes), and refracts/bends in water or glass (magnifying lenses).",
+    "petaMinda": {
+      "title": "Sifat Cahaya",
+      "children": [
+        {
+          "title": "Lurus (Bayang-bayang)"
+        },
+        {
+          "title": "Pantulan (Cermin, Periskop)"
+        },
+        {
+          "title": "Pembiasan (Bengkok, Kolam cetek)"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Legap",
+        "definition": "Objek yang tidak membenarkan cahaya menembusinya."
+      },
+      {
+        "term": "Pembiasan",
+        "definition": "Pembengkokan cahaya apabila merentasi dua medium berbeza ketumpatan."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Opaque",
+        "definition": "An object that does not allow light to pass through."
+      },
+      {
+        "term": "Refraction",
+        "definition": "Bending of light as it passes between materials of different densities."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Sifat cahaya yang menghasilkan pelangi?",
+        "back": "Pembiasan cahaya."
+      },
+      {
+        "front": "Alat kapal selam melihat permukaan?",
+        "back": "Periskop (Pantulan)."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Light property that makes a rainbow?",
+        "back": "Refraction of light."
+      },
+      {
+        "front": "Submarine tool to see the surface?",
+        "back": "Periscope (Reflection)."
+      }
+    ],
+    "svg": "svg_y4_light"
+  },
+  {
+    "year": 4,
+    "theme": "Sains Fizikal",
+    "unit": "Unit 6",
+    "topic": "Bunyi",
+    "subtopic": "Penghasilan & Pantulan Bunyi",
+    "standardKandungan": "6.1 Bunyi, 6.2 Pantulan Bunyi",
+    "standardPembelajaran": "6.1.1 Menyatakan bunyi dihasilkan oleh getaran",
+    "objective": "Murid menerangkan cara bunyi dihasilkan dan fenomena pantulan bunyi.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "getaran",
+      "pantulan bunyi",
+      "gema",
+      "sonar",
+      "ultrabunyi"
+    ],
+    "notaBM": "### 1. Penghasilan Bunyi\n\nBunyi dihasilkan oleh **GETARAN** sesuatu objek. \nCara getaran dihasilkan:\n1. **Tiupan** (Trompet, Seruling)\n2. **Ketukan** (Gendang, Drum)\n3. **Petikan** (Gitar, Ukulele)\n4. **Gesekan** (Biola)\n5. **Tepukan** (Tangan)\n\n### 2. Bunyi Boleh Bergerak\n\nBunyi bergerak ke semua arah. Sebab itu kita boleh mendengar loceng rehat sekolah di mana-mana jua.\n\n### 3. Pantulan Bunyi\n\nBunyi juga boleh melantun (dipantulkan) apabila terkena permukaan yang keras.\n\n### Jadual Aplikasi Pantulan Bunyi\n\n| Fenomena / Aplikasi | Keterangan |\n|---|---|\n| **Gema** | Bunyi pantulan yang didengar semula di kawasan lapang bertembok (gua, dewan kosong). |\n| **Sonar** | Digunakan oleh kapal selam/bot nelayan untuk mengesan kedalaman laut atau kumpulan ikan. |\n| **Ultrabunyi (Ultrasound)** | Digunakan di hospital untuk melihat bayi di dalam kandungan perut ibu. |\n\n### 💡 Tips Mengingat (Mnemonik Pantulan Bunyi)\n**\"G-S-U\"** (Gema, Sonar, Ultrabunyi)\n\n### 🇲🇾 Contoh di Malaysia\nNelayan di Terengganu menggunakan teknologi **Sonar** pada bot mereka untuk mencari lokasi kawanan ikan yang banyak di laut.\n\n### ⚠️ Amaran Keselamatan\n* Mendengar bunyi muzik terlalu kuat (memakai fon telinga) boleh merosakkan gegendang telinga secara kekal.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Menyatakan bunyi terhasil daripada getaran.\n2. Memberikan 3 kegunaan pantulan bunyi dalam kehidupan.\n\n### 📝 Semak Kefahaman\n1. Apakah tindakan yang menghasilkan bunyi pada seruling?\n2. Apakah fenomena bunyi memantul di dalam gua yang kosong?\n3. Bagaimanakah kelawar mencari arah di waktu malam?",
+    "noteEN": "### 1. Sound Production\n\nSound is produced by the **VIBRATION** of an object.\nWays vibrations are produced:\n1. **Blowing** (Trumpet, Flute)\n2. **Hitting/Knocking** (Drum, Cymbal)\n3. **Plucking** (Guitar, Ukulele)\n4. **Bowing** (Violin)\n5. **Clapping** (Hands)\n\n### 2. Sound Travels\n\nSound travels in all directions. That is why we can hear the school recess bell everywhere.\n\n### 3. Reflection of Sound\n\nSound can also bounce (be reflected) when it hits a hard surface.\n\n### Applications of Sound Reflection Table\n\n| Phenomenon / Application | Description |\n|---|---|\n| **Echo** | Reflected sound heard again in open walled areas (caves, empty halls). |\n| **Sonar** | Used by submarines/fishing boats to detect sea depth or schools of fish. |\n| **Ultrasound** | Used in hospitals to see babies inside a mother's womb. |\n\n### 💡 Memory Tips (Reflection of Sound)\n**\"E-S-U\"** (Echo, Sonar, Ultrasound)\n\n### 🇲🇾 Example in Malaysia\nFishermen in Terengganu use **Sonar** technology on their boats to locate large schools of fish in the sea.\n\n### ⚠️ Safety Warning\n* Listening to very loud music (using earphones) can cause permanent damage to your eardrums.\n\n### 🎯 What Students Need to Master\n1. State that sound is produced by vibrations.\n2. Give 3 uses of sound reflection in daily life.\n\n### 📝 Check Your Understanding\n1. What action produces sound in a flute?\n2. What is the phenomenon of sound reflecting in an empty cave?\n3. How do bats find their way at night?",
+    "ringkasan": "Bunyi dihasilkan melalui getaran, bergerak ke semua arah, dan boleh dipantulkan sebagai gema, sonar, atau ultrabunyi.",
+    "faktaPenting": [
+      "Tanpa getaran, tiada bunyi akan terhasil.",
+      "Bunyi tidak boleh bergerak di angkasa lepas (ruang vakum) kerana tiada udara untuk bergetar.",
+      "Kelawar dan dolfin menggunakan bunyi pantulan (ekolokasi) untuk mencari mangsa."
+    ],
+    "tipsMengingat": "Alat muzik bertali (petikan/gesekan), alat ditiup berlubang, alat diketuk ada membran kulit.",
+    "kesalahanLazim": "Berfikir bahawa bunyi hanya bergerak ke satu arah, hakikatnya ia merebak ke semua arah.",
+    "contohKehidupan": "Berteriak di celah bukit dan mendengar suara kita memantul semula (Gema).",
+    "aplikasiDunia": "Teknologi ultrabunyi sangat selamat untuk memantau kesihatan janin berbanding sinar-X.",
+    "aktivitiRumah": "Pegang tekak (halkum) sambil bercakap, anda akan rasa getaran peti suara.",
+    "stemCorner": "Buat 'telefon' dari dua cawan kertas dan benang tegang untuk tunjukkan bunyi bergerak melalui benang getar.",
+    "kbat": "Mengapakah pawagam memasang span karpet tebal pada dinding bilik tayangan?",
+    "aiTutorSummary": "Sound is created by vibrations (plucking, blowing, hitting, bowing). It travels in all directions and reflects off hard surfaces causing echoes, used in Sonar and Ultrasound.",
+    "petaMinda": {
+      "title": "Bunyi",
+      "children": [
+        {
+          "title": "Getaran (Punca bunyi)"
+        },
+        {
+          "title": "Bergerak (Semua arah)"
+        },
+        {
+          "title": "Pantulan (Gema, Sonar, Ultrabunyi)"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Getaran",
+        "definition": "Pergerakan berulang-alik dengan cepat yang menghasilkan bunyi."
+      },
+      {
+        "term": "Sonar",
+        "definition": "Teknologi pantulan bunyi untuk mengesan objek di bawah air."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Vibration",
+        "definition": "Rapid back and forth movement that produces sound."
+      },
+      {
+        "term": "Sonar",
+        "definition": "Sound reflection technology to detect underwater objects."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah cara membunyikan biola?",
+        "back": "Gesekan."
+      },
+      {
+        "front": "Aplikasi pantulan bunyi di hospital?",
+        "back": "Ultrabunyi."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "How to play a violin?",
+        "back": "Bowing."
+      },
+      {
+        "front": "Sound reflection application in hospitals?",
+        "back": "Ultrasound."
+      }
+    ],
+    "svg": "svg_y4_sound"
+  },
+  {
+    "year": 4,
+    "theme": "Sains Fizikal",
+    "unit": "Unit 7",
+    "topic": "Tenaga",
+    "subtopic": "Sumber & Bentuk Tenaga",
+    "standardKandungan": "7.1 Sumber dan Bentuk Tenaga, 7.2 Tenaga Boleh & Tidak Boleh Baharu",
+    "standardPembelajaran": "7.1.1 Sumber tenaga, 7.1.2 Bentuk tenaga",
+    "objective": "Murid mengenal pasti sumber dan pelbagai bentuk tenaga serta perubahan tenaga.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "sumber tenaga",
+      "matahari",
+      "kimia",
+      "kinetik",
+      "boleh baharu"
+    ],
+    "notaBM": "### 1. Sumber Tenaga\n\nSegala benda hidup memerlukan tenaga. Dari manakah tenaga diperolehi?\n1. **Matahari** (Sumber tenaga utama)\n2. Air\n3. Angin\n4. Makanan\n5. Bahan Api Fosil (Petroleum, arang batu, gas asli)\n6. Bateri\n7. Biojisim (Sisa tumbuhan/haiwan)\n\n### 2. Bentuk Tenaga\n\n| Bentuk Tenaga | Contoh / Keterangan |\n|---|---|\n| **Tenaga Cahaya** | Menerangi keadaan (Lampu, Matahari) |\n| **Tenaga Haba** | Memanaskan keadaan (Api, Seterika) |\n| **Tenaga Kinetik** | Objek yang **bergerak** (Kereta bergerak, kipas berpusing) |\n| **Tenaga Keupayaan** | Objek berada **tinggi**, **diregang**, atau **dimampat** (Spring, air terjun) |\n| **Tenaga Kimia** | Disimpan dalam bahan kimia (Makanan, Bateri, Bahan api fosil) |\n| **Tenaga Elektrik** | Digunakan oleh alat elektrik |\n| **Tenaga Bunyi** | Sesuatu yang bergetar |\n\n### 3. Perubahan Tenaga\n\nTenaga tidak boleh dicipta atau dimusnahkan, tapi boleh **berubah bentuk**.\n* **Radio**: Tenaga Elektrik $\\rightarrow$ Tenaga Bunyi\n* **Lampu Suluh**: Tenaga Kimia (Bateri) $\\rightarrow$ Tenaga Elektrik $\\rightarrow$ Tenaga Cahaya + Tenaga Haba\n\n### 4. Tenaga Boleh Baharu & Tidak Boleh Baharu\n* **Boleh Baharu**: Boleh dijana sentiasa, tidak akan habis. (Matahari, Air, Angin, Biojisim).\n* **Tidak Boleh Baharu**: Akan habis digunakan, ambil masa berjuta tahun untuk terbentuk. (Bahan api fosil, bahan nuklear).\n\n### 💡 Tips Mengingat (Bentuk Tenaga)\n**\"K-K-H-E-C-B-K\"** (Keupayaan, Kinetik, Haba, Elektrik, Cahaya, Bunyi, Kimia)\n\n### 🇲🇾 Contoh di Malaysia\nEmpangan Bakun di Sarawak menggunakan tenaga **Air** (Sumber boleh baharu) untuk menjana **Tenaga Elektrik** secara besar-besaran (Hidroelektrik).\n\n### ⚠️ Amaran Keselamatan\n* Pastikan suis elektrik ditutup dengan tangan yang kering untuk mengelakkan kejutan *Tenaga Elektrik*.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Membezakan tenaga kinetik (gerak) dan keupayaan (ketinggian/regangan).\n2. Membina rantai perubahan tenaga bagi alat elektrik harian.\n\n### 📝 Semak Kefahaman\n1. Apakah sumber tenaga utama di Bumi?\n2. Apakah perubahan tenaga pada seterika?\n3. Senaraikan dua sumber tenaga boleh baharu.",
+    "noteEN": "### 1. Sources of Energy\n\nAll living things need energy. Where does energy come from?\n1. **Sun** (Main source of energy)\n2. Water\n3. Wind\n4. Food\n5. Fossil Fuels (Petroleum, coal, natural gas)\n6. Batteries\n7. Biomass (Plant/animal waste)\n\n### 2. Forms of Energy\n\n| Form of Energy | Example / Description |\n|---|---|\n| **Light Energy** | Brightens surroundings (Lamp, Sun) |\n| **Heat Energy** | Warms surroundings (Fire, Iron) |\n| **Kinetic Energy** | **Moving** objects (Moving car, spinning fan) |\n| **Potential Energy**| Objects placed **high**, **stretched**, or **compressed** (Spring, waterfall) |\n| **Chemical Energy** | Stored in chemicals (Food, Batteries, Fossil fuels) |\n| **Electrical Energy**| Used by electrical appliances |\n| **Sound Energy** | Something that vibrates |\n\n### 3. Transformation of Energy\n\nEnergy cannot be created or destroyed, but can **change form**.\n* **Radio**: Electrical Energy $\\rightarrow$ Sound Energy\n* **Flashlight**: Chemical Energy (Battery) $\\rightarrow$ Electrical Energy $\\rightarrow$ Light Energy + Heat Energy\n\n### 4. Renewable & Non-Renewable Energy\n* **Renewable**: Can be constantly generated, will not run out. (Sun, Water, Wind, Biomass).\n* **Non-Renewable**: Will run out, takes millions of years to form. (Fossil fuels, nuclear materials).\n\n### 💡 Memory Tips (Transformation)\nFood/Batteries/Fuel ALWAYS start with **Chemical Energy**.\n\n### 🇲🇾 Example in Malaysia\nBakun Dam in Sarawak uses **Water** energy (Renewable source) to generate **Electrical Energy** on a large scale (Hydroelectric).\n\n### ⚠️ Safety Warning\n* Ensure electrical switches are turned off with dry hands to avoid *Electrical Energy* shock.\n\n### 🎯 What Students Need to Master\n1. Differentiate kinetic (moving) and potential (height/stretch) energy.\n2. Construct energy transformation chains for daily electrical tools.\n\n### 📝 Check Your Understanding\n1. What is the main source of energy on Earth?\n2. What is the energy transformation in an iron?\n3. List two renewable energy sources.",
+    "ringkasan": "Tenaga datang dari pelbagai sumber, ada 7 bentuk utama, boleh berubah bentuk, dan ada yang boleh/tidak boleh baharu.",
+    "faktaPenting": [
+      "Matahari adalah sumber asas tenaga kerana memberi tenaga cahaya dan haba untuk fotosintesis.",
+      "Biojisim seperti tinja haiwan atau kayu api adalah tenaga kimia boleh baharu.",
+      "Tenaga yang disimpan pada tali getah diregang ialah tenaga keupayaan elastik."
+    ],
+    "tipsMengingat": "Semua bahan yang kita makan, bakar, atau guna bateri ada Tenaga Kimia di dalamnya.",
+    "kesalahanLazim": "Menganggap kipas siling bermula dengan tenaga kinetik. Salah, ia bermula dari Tenaga Elektrik, baru berubah ke Kinetik.",
+    "contohKehidupan": "Makan nasi (Tenaga Kimia) membolehkan kita berlari (Tenaga Kinetik) dan berpeluh (Tenaga Haba).",
+    "aplikasiDunia": "Kereta elektrik dicipta untuk menggantikan petroleum (tidak boleh baharu) dengan bateri boleh cas semula.",
+    "aktivitiRumah": "Tarik gelang getah dan lepaskan ke atas kertas. Anda mengubah Tenaga Keupayaan kepada Kinetik.",
+    "stemCorner": "Bina kincir angin mini untuk menukar tenaga kinetik angin kepada pusingan mekanikal (roda).",
+    "kbat": "Apakah yang akan terjadi kepada manusia jika bahan api fosil di Bumi habis sepenuhnya?",
+    "aiTutorSummary": "Energy comes from sources like the Sun, water, and food. It exists as Kinetic, Potential, Chemical, Light, Heat, Sound, and Electrical energy. It changes form but cannot be destroyed. Sources are Renewable or Non-renewable.",
+    "petaMinda": {
+      "title": "Tenaga",
+      "children": [
+        {
+          "title": "Sumber Utama (Matahari)"
+        },
+        {
+          "title": "7 Bentuk Tenaga"
+        },
+        {
+          "title": "Perubahan (Cth: Bateri -> Elektrik)"
+        },
+        {
+          "title": "Boleh Baharu & Tidak Boleh"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Biojisim",
+        "definition": "Bahan organik reput/sisa haiwan yang boleh dijana jadi tenaga."
+      },
+      {
+        "term": "Tenaga Kinetik",
+        "definition": "Tenaga yang dimiliki oleh objek yang bergerak."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Biomass",
+        "definition": "Decayed organic matter/animal waste used for energy."
+      },
+      {
+        "term": "Kinetic Energy",
+        "definition": "Energy possessed by a moving object."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Tenaga alat pemanas air?",
+        "back": "Tenaga Elektrik -> Tenaga Haba."
+      },
+      {
+        "front": "Arang batu boleh baharu?",
+        "back": "Tidak boleh baharu."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Water heater energy?",
+        "back": "Electrical -> Heat Energy."
+      },
+      {
+        "front": "Is coal renewable?",
+        "back": "Non-renewable."
+      }
+    ],
+    "svg": "svg_circuit"
+  },
+  {
+    "year": 4,
+    "theme": "Sains Bahan",
+    "unit": "Unit 8",
+    "topic": "Sifat Bahan",
+    "subtopic": "Sumber Asas & Sifat Bahan",
+    "standardKandungan": "8.1 Sumber asas bahan, 8.2 Sifat bahan",
+    "standardPembelajaran": "8.1.1 4 sumber asas, 8.2.1 Sifat bahan",
+    "objective": "Murid mengenal pasti 4 sumber asas bahan (Tumbuhan, Haiwan, Batuan, Petroleum) dan sifatnya.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "sumber asas",
+      "tumbuhan",
+      "haiwan",
+      "batuan",
+      "petroleum",
+      "terapung",
+      "konduktor"
+    ],
+    "notaBM": "### 1. Sumber Asas Bahan\n\nSemua objek di sekeliling kita diperbuat daripada **4 sumber asas**:\n\n| Sumber Asas | Bahan yang Dihasilkan | Contoh Objek |\n|---|---|---|\n| **Tumbuhan** | Kayu, Kapas, Getah | Meja, Baju, Tayar, Kertas |\n| **Haiwan** | Kulit, Bulu kambing, Sutera | Beg kulit, Baju panas, Tali leher |\n| **Batuan** | Logam, Tanih (Tanah liat/Pasir) | Cincin, Paku, Pasu, Kaca |\n| **Petroleum** | Plastik, Kain sintetik (Nilon) | Baldi, Baju hujan, Khemah |\n\n### 2. Sifat Bahan\n\nBahan dipilih untuk membuat barang berdasarkan sifat-sifatnya:\n1. **Menyerap / Kedap Air**: Span (Menyerap), Plastik (Kedap air).\n2. **Terapung / Tenggelam**: Kayu (Terapung), Logam (Tenggelam).\n3. **Kekenyalan (Elastik)**: Getah (Kenyal), Kayu (Tidak kenyal).\n4. **Konduktor / Penebat Elektrik**: Logam membenarkan elektrik mengalir (Konduktor), Getah/Plastik tidak (Penebat).\n5. **Konduktor / Penebat Haba**: Logam cepat panas (Konduktor), Kayu tidak (Penebat haba).\n6. **Lut sinar, Lut cahaya, Legap**: Kaca jernih (Lut sinar), Kertas surih (Lut cahaya), Kayu (Legap).\n\n### 💡 Tips Mengingat (4 Sumber Asas)\n**\"T-H-B-P\"** (Tumbuhan, Haiwan, Batuan, Petroleum)\n\n### 🇲🇾 Contoh di Malaysia\nPakaian Tradisional Batik Malaysia biasanya diperbuat daripada kain **Kapas (Tumbuhan)** atau **Sutera (Haiwan)**.\n\n### ⚠️ Amaran Keselamatan\n* Apabila memegang kuali yang panas, gunakan pemegang bertebat (plastik/kayu) kerana kuali besi adalah konduktor haba yang baik.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Kelaskan objek mengikut sumber asas yang betul.\n2. Hubungkait sifat bahan dengan kegunaan objek (cth: Cermin kaca mesti lut sinar).\n\n### 📝 Semak Kefahaman\n1. Apakah sumber asas untuk tayar basikal?\n2. Nyatakan sifat bahan bagi baju hujan.\n3. Apakah contoh bahan dari petroleum?",
+    "noteEN": "### 1. Basic Sources of Materials\n\nAll objects around us are made from **4 basic sources**:\n\n| Basic Source | Materials Produced | Example Objects |\n|---|---|---|\n| **Plants** | Wood, Cotton, Rubber | Table, Shirt, Tyre, Paper |\n| **Animals** | Leather, Wool, Silk | Leather bag, Sweater, Necktie |\n| **Rocks** | Metals, Soil (Clay/Sand) | Ring, Nail, Vase, Glass |\n| **Petroleum** | Plastics, Synthetic cloth (Nylon)| Bucket, Raincoat, Tent |\n\n### 2. Properties of Materials\n\nMaterials are chosen to make items based on their properties:\n1. **Absorb / Waterproof**: Sponge (Absorb), Plastic (Waterproof).\n2. **Float / Sink**: Wood (Float), Metal (Sink).\n3. **Elasticity**: Rubber (Elastic), Wood (Inelastic).\n4. **Conductor / Insulator of Electricity**: Metal allows electricity to flow (Conductor), Rubber/Plastic does not (Insulator).\n5. **Conductor / Insulator of Heat**: Metal gets hot fast (Conductor), Wood does not (Heat insulator).\n6. **Transparent, Translucent, Opaque**: Clear glass (Transparent), Tracing paper (Translucent), Wood (Opaque).\n\n### 💡 Memory Tips (4 Sources)\n**\"P-A-R-P\"** (Plants, Animals, Rocks, Petroleum)\n\n### 🇲🇾 Example in Malaysia\nMalaysian Traditional Batik clothes are usually made from **Cotton (Plants)** or **Silk (Animals)** fabrics.\n\n### ⚠️ Safety Warning\n* When holding a hot pan, use insulated handles (plastic/wood) because the iron pan is a good heat conductor.\n\n### 🎯 What Students Need to Master\n1. Classify objects by their correct basic sources.\n2. Relate material properties with object uses (e.g., Glass mirror must be transparent).\n\n### 📝 Check Your Understanding\n1. What is the basic source for a bicycle tyre?\n2. State the material property of a raincoat.\n3. What is an example of material from petroleum?",
+    "ringkasan": "Benda dibuat dari tumbuhan, haiwan, batuan, atau petroleum. Sifatnya (kedap air, kenyal, konduktor) menentukan fungsinya.",
+    "faktaPenting": [
+      "Kaca diperbuat daripada pasir (Batuan).",
+      "Plastik bukan dari tumbuhan, ia adalah hasil sampingan galian Petroleum.",
+      "Getah asli dari pokok getah bersifat kenyal dan kedap air."
+    ],
+    "tipsMengingat": "Ingat 'Penebat = Penghalang' (Haba/Elektrik susah lalu). 'Konduktor = Konvoi' (Haba/Elektrik mudah jalan).",
+    "kesalahanLazim": "Menganggap kertas dan tisu dari petroleum/kilang kimia. Kertas 100% dari pulpa kayu (Tumbuhan).",
+    "contohKehidupan": "Pegang cawan kopi panas, kita letak pelapik kotak (penebat haba) supaya tangan tidak melecur.",
+    "aplikasiDunia": "Penciptaan sut angkasawan menggunakan bahan penebat haba tahap tinggi untuk bertahan suhu ekstrem angkasa.",
+    "aktivitiRumah": "Uji magnet pada barang sekitar rumah untuk kenal pasti bahan logam (Batuan).",
+    "stemCorner": "Bina payung terjun mini dari plastik (petroleum) dan sapu tangan kapas (tumbuhan). Uji mana lebih lambat jatuh.",
+    "kbat": "Mengapakah kabel elektrik dililit dengan pembalut getah atau plastik?",
+    "aiTutorSummary": "Objects originate from 4 sources: Plants, Animals, Rocks, and Petroleum. Materials have properties like elasticity, buoyancy, transparency, and being conductors/insulators.",
+    "petaMinda": {
+      "title": "Bahan",
+      "children": [
+        {
+          "title": "Tumbuhan (Kayu, Kapas, Getah)"
+        },
+        {
+          "title": "Haiwan (Kulit, Bulu, Sutera)"
+        },
+        {
+          "title": "Batuan (Logam, Pasir/Kaca)"
+        },
+        {
+          "title": "Petroleum (Plastik, Nilon)"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Konduktor",
+        "definition": "Bahan yang membenarkan haba atau arus elektrik mengalir."
+      },
+      {
+        "term": "Lut Sinar",
+        "definition": "Bahan yang membenarkan semua cahaya menembusinya."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Conductor",
+        "definition": "A material that allows heat or electricity to flow through."
+      },
+      {
+        "term": "Transparent",
+        "definition": "A material that allows all light to pass through."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Sumber asas bagi tayar kereta?",
+        "back": "Getah (Tumbuhan) & Plastik (Petroleum)."
+      },
+      {
+        "front": "Sifat sudu besi?",
+        "back": "Konduktor haba dan tenggelam di air."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Basic source of car tyre?",
+        "back": "Rubber (Plants) & Plastic (Petroleum)."
+      },
+      {
+        "front": "Property of iron spoon?",
+        "back": "Heat conductor and sinks in water."
+      }
+    ],
+    "svg": "svg_mixtures"
+  },
+  {
+    "year": 4,
+    "theme": "Bumi dan Angkasa",
+    "unit": "Unit 9",
+    "topic": "Bumi",
+    "subtopic": "Graviti & Putaran Bumi",
+    "standardKandungan": "9.1 Tarikan Graviti, 9.2 Putaran dan Peredaran Bumi",
+    "standardPembelajaran": "9.1.1 Kesan daya tarikan graviti, 9.2.1 Putaran paksi",
+    "objective": "Murid memahami kepentingan graviti Bumi dan kesan putaran serta peredaran Bumi.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "graviti",
+      "putaran",
+      "peredaran",
+      "paksi",
+      "orbit",
+      "siang malam"
+    ],
+    "notaBM": "### 1. Tarikan Graviti Bumi\n\n**Daya Graviti** ialah daya tarikan yang menarik semua objek ke arah **pusat Bumi**.\n\n* **Kesan Graviti**: Objek jatuh ke bawah bila dilepaskan, manusia berpijak teguh di tanah, air laut kekal di lautan, bulan mengorbit Bumi.\n* **Tanpa Graviti**: Semua benda akan terapung di udara!\n\n### 2. Putaran dan Peredaran Bumi\n\nBumi bergerak dalam angkasa dengan **dua cara serentak**:\n\n| Pergerakan | Putaran Bumi (Rotation) | Peredaran Bumi (Revolution) |\n|---|---|---|\n| **Cara Gerak** | Berpusing pada **paksinya** sendiri. | Bergerak mengelilingi **Matahari** pada **orbitnya**. |\n| **Arah** | Barat ke Timur | Barat ke Timur |\n| **Tempoh** | 24 Jam (1 Hari) | 365¼ Hari (1 Tahun) |\n| **Kesan/Akibat**| Kejadian Siang dan Malam. Matahari kelihatan terbit dari timur dan terbenam di barat. Perubahan panjang/arah bayang-bayang. | Kejadian 4 musim (di negara tertentu). |\n\n### 💡 Tips Mengingat (Kesan Putaran Bumi)\n**\"S-M-B\"** (Siang & Malam, Matahari Terbit Timur, Bayang-bayang berubah).\n\n### 🇲🇾 Contoh di Malaysia\nSebab Bumi berputar dari Barat ke Timur, negeri Sabah (Timur) akan menyambut waktu siang (Matahari terbit) **lebih awal** berbanding Semenanjung Malaysia (Barat).\n\n### ⚠️ Amaran Keselamatan\n* Graviti menyebabkan objek jatuh kelajuan tinggi. Jangan lempar barang berat dari tempat tinggi kerana ia berbahaya kepada orang di bawah.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Bezakan Tempoh masa Putaran (24 jam) vs Peredaran (1 Tahun).\n2. Terangkan punca kejadian siang dan malam.\n\n### 📝 Semak Kefahaman\n1. Apakah daya yang menarik epal gugur ke tanah?\n2. Berapa lamakah masa untuk Bumi melengkapkan satu pusingan pada paksinya?\n3. Apakah kesan peredaran Bumi mengelilingi Matahari?",
+    "noteEN": "### 1. Earth's Gravitational Pull\n\n**Gravity** is the pulling force that attracts all objects towards the **center of the Earth**.\n\n* **Effects of Gravity**: Objects fall down when released, humans stand firmly on the ground, ocean water stays in the sea, the moon orbits Earth.\n* **Without Gravity**: Everything would float in the air!\n\n### 2. Earth's Rotation and Revolution\n\nEarth moves in space in **two ways simultaneously**:\n\n| Movement | Earth's Rotation | Earth's Revolution |\n|---|---|---|\n| **How it moves** | Spins on its own **axis**. | Moves around the **Sun** on its **orbit**. |\n| **Direction** | West to East | West to East |\n| **Duration** | 24 Hours (1 Day) | 365¼ Days (1 Year) |\n| **Effects** | Occurrence of Day and Night. Sun appears to rise in the east and set in the west. Changes in length/direction of shadows. | Occurrence of 4 seasons (in certain countries). |\n\n### 💡 Memory Tips (Rotation vs Revolution)\n**Rotation** (short word) = Short time (1 day). \n**Revolution** (long word) = Long time (1 year).\n\n### 🇲🇾 Example in Malaysia\nBecause Earth rotates from West to East, Sabah (East) will experience morning (Sunrise) **earlier** compared to Peninsular Malaysia (West).\n\n### ⚠️ Safety Warning\n* Gravity causes objects to fall at high speeds. Do not throw heavy items from high places as it is dangerous to people below.\n\n### 🎯 What Students Need to Master\n1. Differentiate the duration of Rotation (24 hours) vs Revolution (1 Year).\n2. Explain the cause of day and night.\n\n### 📝 Check Your Understanding\n1. What force pulls a falling apple to the ground?\n2. How long does it take for Earth to complete one spin on its axis?\n3. What is the effect of Earth revolving around the Sun?",
+    "ringkasan": "Graviti memastikan kita kekal di lantai. Putaran Bumi 24 jam menghasilkan Siang & Malam. Peredaran Bumi 365 hari menghasilkan tahun.",
+    "faktaPenting": [
+      "Bumi senget (condong) pada paksinya.",
+      "Bayang-bayang paling pendek pada waktu tengah hari kerana Matahari berada tegak di atas kepala.",
+      "Bulan juga ada graviti, tetapi lebih lemah (1/6) dari Bumi."
+    ],
+    "tipsMengingat": "Matahari Terbit = Timur. Matahari Terbenam = Barat. (MTT, MTB)",
+    "kesalahanLazim": "Murid sering tertukar antara Putaran (Rotation) dan Peredaran (Revolution). Ingat jadual di atas!",
+    "contohKehidupan": "Main bola jaring, bola jatuh ke dalam jaring kerana ditarik oleh graviti.",
+    "aplikasiDunia": "Satelit komunikasi diletakkan pada orbit Bumi kerana dipegang oleh graviti Bumi.",
+    "aktivitiRumah": "Gunakan bola (Bumi) dan lampu suluh (Matahari). Pusing bola untuk nampak kawasan cerah (Siang) dan gelap (Malam).",
+    "stemCorner": "Uji kelajuan objek jatuh: Jatuhkan bola ping pong dan pemadam dari tingkat 1 secara serentak. (Kedua-duanya sampai serentak!).",
+    "kbat": "Sekiranya Bumi berputar dengan lebih perlahan, apakah kesan kepada waktu siang di negara kita?",
+    "aiTutorSummary": "Gravity pulls everything to Earth's center. Earth rotates on its axis (24 hours = day/night) and revolves around the Sun on its orbit (365 days = 1 year).",
+    "petaMinda": {
+      "title": "Bumi Kita",
+      "children": [
+        {
+          "title": "Graviti (Tarik ke Pusat)"
+        },
+        {
+          "title": "Putaran Paksi (24 jam, Siang Malam)"
+        },
+        {
+          "title": "Peredaran Orbit (365 Hari, Tahun)"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Orbit",
+        "definition": "Laluan bayangan planet mengelilingi Matahari."
+      },
+      {
+        "term": "Paksi",
+        "definition": "Garis lurus bayangan yang merentasi kutub Utara dan Selatan."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Orbit",
+        "definition": "The imaginary path of a planet around the Sun."
+      },
+      {
+        "term": "Axis",
+        "definition": "An imaginary straight line passing through North and South poles."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Arah putaran Bumi?",
+        "back": "Barat ke Timur."
+      },
+      {
+        "front": "Sebab kejadian Siang dan Malam?",
+        "back": "Putaran Bumi pada paksinya."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Direction of Earth's rotation?",
+        "back": "West to East."
+      },
+      {
+        "front": "Cause of Day and Night?",
+        "back": "Earth's rotation on its axis."
+      }
+    ],
+    "svg": "svg_earth"
+  },
+  {
+    "year": 4,
+    "theme": "Teknologi dan Kehidupan Lestari",
+    "unit": "Unit 10",
+    "topic": "Mesin",
+    "subtopic": "Tuas & Mesin Ringkas",
+    "standardKandungan": "10.1 Tuas, 10.2 Mesin Ringkas",
+    "standardPembelajaran": "10.1.1 3 Bahagian Tuas, 10.2.1 Jenis Mesin Ringkas",
+    "objective": "Murid mengenal pasti bahagian tuas dan jenis mesin ringkas untuk memudahkan kerja.",
+    "tahapPenguasaan": 6,
+    "keywords": [
+      "tuas",
+      "fulkrum",
+      "daya",
+      "beban",
+      "mesin ringkas",
+      "mesin kompleks"
+    ],
+    "notaBM": "### 1. Apa Itu Tuas?\n\n**Tuas** ialah sejenis mesin ringkas yang digunakan untuk mengangkat, mengumpil atau memotong objek.\nSebatang tuas terdiri daripada **3 bahagian utama**:\n1. **Daya**: Tolakan atau tarikan yang dikenakan (Tangan kita).\n2. **Fulkrum**: Titik sokongan yang tetap (Sendi/Engsel).\n3. **Beban**: Objek yang hendak dialihkan/diangkat.\n\n**Hubungan Jarak dengan Daya:**\nSemakin **dekat** jarak BEBAN dengan FULKRUM, semakin **sedikit (mudah)** DAYA yang diperlukan.\n\n### 2. Mesin Ringkas Lain\n\nSelain Tuas, terdapat 6 lagi jenis Mesin Ringkas:\n\n| Mesin Ringkas | Keterangan & Fungsi | Contoh Alat |\n|---|---|---|\n| **Takal** | Roda beralur yang bertali untuk mengangkat beban tinggi. | Kren, Tiang bendera |\n| **Gear** | Roda bergigi untuk menukar arah atau kelajuan. | Basikal, Jam tangan |\n| **Satah Condong** | Permukaan condong untuk mudahkan naik/turun beban. | Tangga, Jalan bukit |\n| **Skru** | Mempunyai bebenang untuk menyatukan dua kepingan. | Skru botol air, Mentol |\n| **Baji** | Bermula tebal, hujungnya tajam untuk membelah objek. | Pisau, Kapak, Paku |\n| **Roda & Gandar** | Roda besar dipasang pada gandar kecil untuk mudahkan gerak. | Tombol pintu, Stereng kereta |\n\n### 3. Mesin Kompleks\n* Alat yang menggabungkan **dua atau lebih mesin ringkas** (Contoh: Basikal = Gear + Roda & Gandar + Tuas).\n\n### 💡 Tips Mengingat (Bahagian Tuas)\n**\"D-F-B\"** (Daya, Fulkrum, Beban)\n\n### 🇲🇾 Contoh di Malaysia\nKereta tolak (wheelbarrow) yang selalu digunakan kontraktor pembinaan Malaysia adalah contoh **Tuas**. Roda di depan ialah *Fulkrum*, pasir di tengah ialah *Beban*, dan tangan pemegang ialah *Daya*.\n\n### ⚠️ Amaran Keselamatan\n* Alatan **Baji** seperti pisau dan kapak sangat tajam. Murid tidak dibenarkan menggunakannya tanpa pantauan orang dewasa.\n\n### 🎯 Apa yang Murid Perlu Kuasai\n1. Melabel Daya, Fulkrum dan Beban pada penyapu, gunting, dan joran.\n2. Kenal pasti gabungan mesin ringkas dalam sebuah mesin kompleks.\n\n### 📝 Semak Kefahaman\n1. Apakah bahagian yang menjadi titik sokongan pada tuas?\n2. Apakah mesin ringkas pada tangga batu di rumah?\n3. Senaraikan dua mesin ringkas pada pemotong kuku.",
+    "noteEN": "### 1. What is a Lever?\n\nA **Lever** is a simple machine used to lift, pry, or cut objects.\nA lever consists of **3 main parts**:\n1. **Force/Effort**: The push or pull applied (Our hands).\n2. **Fulcrum**: The fixed pivot point (Joint/Hinge).\n3. **Load**: The object to be moved/lifted.\n\n**Distance and Force Relationship:**\nThe **closer** the LOAD is to the FULCRUM, the **less (easier)** FORCE is required.\n\n### 2. Other Simple Machines\n\nBesides Levers, there are 6 other Simple Machines:\n\n| Simple Machine | Description & Function | Examples |\n|---|---|---|\n| **Pulley** | Grooved wheel with rope to lift high loads. | Crane, Flagpole |\n| **Gear** | Toothed wheel to change direction or speed. | Bicycle, Watch |\n| **Inclined Plane** | Slanted surface to ease moving loads up/down. | Stairs, Hilly road |\n| **Screw** | Has threads to hold two pieces together. | Bottle cap, Light bulb |\n| **Wedge** | Thick at one end, sharp at the other to split objects. | Knife, Axe, Nail |\n| **Wheel & Axle** | Large wheel attached to small axle to ease movement. | Doorknob, Car steering |\n\n### 3. Complex Machines\n* Tools that combine **two or more simple machines** (Example: Bicycle = Gear + Wheel & Axle + Lever).\n\n### 💡 Memory Tips (Lever Parts)\n**\"E-F-L\"** (Effort, Fulcrum, Load)\n\n### 🇲🇾 Example in Malaysia\nA wheelbarrow commonly used by Malaysian construction contractors is an example of a **Lever**. The front wheel is the *Fulcrum*, sand in the middle is the *Load*, and handles are the *Effort*.\n\n### ⚠️ Safety Warning\n* **Wedge** tools like knives and axes are very sharp. Students are not allowed to use them without adult supervision.\n\n### 🎯 What Students Need to Master\n1. Label Effort, Fulcrum, and Load on a broom, scissors, and fishing rod.\n2. Identify the combination of simple machines in a complex machine.\n\n### 📝 Check Your Understanding\n1. What is the support point part of a lever called?\n2. What simple machine is a concrete staircase at home?\n3. List two simple machines found in a nail clipper.",
+    "ringkasan": "Mesin dicipta untuk memudahkan kerja manusia. Terdapat 7 mesin ringkas: Tuas, Takal, Gear, Baji, Skru, Roda & Gandar, dan Satah Condong.",
+    "faktaPenting": [
+      "Fulkrum sentiasa kekal dan tidak bergerak bila tuas digunakan.",
+      "Gunting ialah gabungan dua tuas jenis pertama dan baji.",
+      "Gigi manusia juga bertindak seperti mesin ringkas jenis Baji (untuk memotong makanan)."
+    ],
+    "tipsMengingat": "Semakin DEKAT beban ke fulkrum = SANGAT MUDAH (Daya sikit).",
+    "kesalahanLazim": "Menganggap Tangga ialah Tuas. Salah, Tangga ialah Satah Condong.",
+    "contohKehidupan": "Membuka penutup tin susu pekat manis menggunakan sudu. Sudu itu bertindak sebagai Tuas.",
+    "aplikasiDunia": "Cresta run (gelongsor salji Olimpik) menggunakan konsep satah condong yang melampau untuk pecutan.",
+    "aktivitiRumah": "Gunakan pembaris dan pemadam (fulkrum) untuk jongkang-jongketkan buku teks. Alih kedudukan pemadam.",
+    "stemCorner": "Bina katapel mini menggunakan batang aiskrim, gelang getah, dan penutup botol (Aplikasi tuas dan tenaga keupayaan elastik).",
+    "kbat": "Pintu kayu di bilik darjah mempunyai engsel. Di manakah kedudukan terbaik untuk meletakkan tombol pintu supaya mudah ditolak?",
+    "aiTutorSummary": "Machines make work easier. A Lever has Effort, Fulcrum, and Load. There are 7 simple machines, and complex machines combine several simple machines.",
+    "petaMinda": {
+      "title": "Mesin",
+      "children": [
+        {
+          "title": "Tuas (Daya, Beban, Fulkrum)"
+        },
+        {
+          "title": "Baji & Skru"
+        },
+        {
+          "title": "Satah Condong & Takal"
+        },
+        {
+          "title": "Gear & Roda Gandar"
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Fulkrum",
+        "definition": "Titik sokongan tetap pada tuas."
+      },
+      {
+        "term": "Mesin Kompleks",
+        "definition": "Alat yang terdiri daripada lebih dari satu mesin ringkas."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Fulcrum",
+        "definition": "The fixed pivot point on a lever."
+      },
+      {
+        "term": "Complex Machine",
+        "definition": "A tool made of more than one simple machine."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Mesin ringkas pada tiang bendera?",
+        "back": "Takal."
+      },
+      {
+        "front": "Cara kurangkan daya pada tuas?",
+        "back": "Dekatkan beban dengan fulkrum."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Simple machine on a flagpole?",
+        "back": "Pulley."
+      },
+      {
+        "front": "How to reduce effort on a lever?",
+        "back": "Move the load closer to the fulcrum."
+      }
+    ],
+    "svg": "svg_y6_force_speed"
+  }
+]

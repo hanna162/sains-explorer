@@ -1,0 +1,1088 @@
+[
+  {
+    "year": 2,
+    "theme": "Inkuiri dalam Sains",
+    "unit": "1",
+    "topic": "Kemahiran Saintifik",
+    "subtopic": "Kemahiran Proses Sains",
+    "standardKandungan": "1.1 Kemahiran Proses Sains",
+    "standardPembelajaran": "1.1.1 Memerhati, 1.1.2 Mengelas, 1.1.3 Mengukur, 1.1.4 Berkomunikasi",
+    "objective": "Murid dapat menggunakan kemahiran memerhati, mengelas, mengukur dan berkomunikasi dalam penerokaan sains.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Memerhati",
+      "Mengelas",
+      "Mengukur",
+      "Berkomunikasi",
+      "Ciri-ciri",
+      "Organ Deria"
+    ],
+    "notaBM": "### Kemahiran Proses Sains\n\nDalam Sains, kita menggunakan pelbagai kemahiran untuk memahami alam sekeliling. Terdapat 4 kemahiran utama yang dipelajari pada Tahun 2:\n\n#### 1. Memerhati\nMemerhati bermaksud menggunakan organ deria untuk mengumpul maklumat tentang objek atau fenomena.\n\n| Organ Deria | Fungsi Memerhati | Contoh |\n|---|---|---|\n| Mata | Melihat warna, saiz, bentuk | Daun berwarna hijau |\n| Telinga | Mendengar bunyi | Bunyi burung berkicau |\n| Hidung | Menghidu bau | Bunga berbau wangi |\n| Lidah | Merasa | Gula berasa manis |\n| Kulit | Menyentuh | Ais berasa sejuk |\n\n#### 2. Mengelas\nMengelas bermaksud mengasingkan atau mengumpulkan objek berdasarkan **ciri-ciri yang sama** atau berbeza.\n\n> 💡 **Kotak Info:** Apabila mengelas, cari satu persamaan yang paling jelas antara beberapa objek untuk dijadikan kumpuan.\n\n#### 3. Mengukur dan Menggunakan Nombor\nKemahiran ini membolehkan kita membuat ukuran yang tepat menggunakan alat yang sesuai.\n\n> ⚠️ **Kotak Fakta:** Unit sentimeter (cm) digunakan untuk mengukur objek yang pendek, manakala meter (m) untuk objek yang panjang.\n\n#### 4. Berkomunikasi\nBerkomunikasi ialah cara kita berkongsi maklumat atau hasil pemerhatian dengan orang lain.\n\n> 📝 **Kotak Tips:** Sentiasa gunakan jadual atau lukisan yang kemas untuk berkomunikasi supaya rakan mudah faham penyiasatan kamu.",
+    "noteEN": "### Science Process Skills\n\nIn Science, we use various skills to understand the world around us. There are 4 main skills learned in Year 2:\n\n#### 1. Observing\nObserving means using sensory organs to gather information about objects or phenomena.\n\n| Sensory Organ | Observation Function | Example |\n|---|---|---|\n| Eyes | Seeing color, size, shape | Leaves are green |\n| Ears | Hearing sound | Birds chirping |\n| Nose | Smelling odor | Flowers smell fragrant |\n| Tongue | Tasting | Sugar is sweet |\n| Skin | Touching | Ice is cold |\n\n#### 2. Classifying\nClassifying means separating or grouping objects based on **similar** or different characteristics.\n\n> 💡 **Info Box:** When classifying, look for the most obvious similarity between several objects to form a group.\n\n#### 3. Measuring and Using Numbers\nThis skill allows us to make accurate measurements using appropriate tools.\n\n> ⚠️ **Fact Box:** Centimeter (cm) unit is used to measure short objects, while meter (m) is for long objects.\n\n#### 4. Communicating\nCommunicating is how we share information or observation results with others.\n\n> 📝 **Tips Box:** Always use a neat table or drawing to communicate so your friends can easily understand your investigation.",
+    "ringkasan": "Kemahiran saintifik membantu kita berfikir seperti seorang saintis melalui proses memerhati, mengelas, mengukur dan berkomunikasi.",
+    "faktaPenting": [
+      "Terdapat 5 organ deria yang digunakan untuk memerhati.",
+      "Mengelas membantu menyusun maklumat agar lebih teratur.",
+      "Alat pengukur mesti digunakan dengan betul untuk mendapat bacaan yang tepat."
+    ],
+    "tipsMengingat": "Ingat 4K: Kumpul (Memerhati), Kelaskan (Mengelas), Kira (Mengukur), Kongsi (Berkomunikasi).",
+    "kesalahanLazim": "Menggunakan pita pengukur mainan atau tidak mula mengukur dari angka sifar (0) pada pembaris.",
+    "contohKehidupan": "Mengasingkan baju ikut warna sebelum mencuci (Mengelas) atau mengukur tinggi badan sendiri (Mengukur).",
+    "aplikasiDunia": "Doktor memerhati pesakit untuk tahu penyakitnya, dan ahli kaji cuaca berkomunikasi mengenai cuaca esok di televisyen.",
+    "aktivitiRumah": "Kelaskan mainan atau alat tulis kamu kepada dua kumpulan (contohnya: panjang dan pendek).",
+    "stemCorner": "Bina satu jadual ringkas untuk merekodkan bilangan tingkap dan pintu di setiap bilik rumah kamu.",
+    "kbat": "Bagaimanakah kamu dapat mengelaskan butang-butang yang pelbagai warna dan bentuk kepada kumpulan yang paling sedikit?",
+    "aiTutorSummary": "KPS merangkumi memerhati (guna 5 deria), mengelas (kumpul ikut ciri sama), mengukur (guna nombor/alat) dan berkomunikasi (lisan/jadual/lakaran).",
+    "svg": "svg_science_skill",
+    "petaMinda": {
+      "title": "KPS",
+      "children": [
+        {
+          "title": "Memerhati",
+          "children": [
+            {
+              "title": "5 Deria"
+            }
+          ]
+        },
+        {
+          "title": "Mengelas",
+          "children": [
+            {
+              "title": "Cari persamaan/perbezaan"
+            }
+          ]
+        },
+        {
+          "title": "Mengukur",
+          "children": [
+            {
+              "title": "Guna alat & nombor"
+            }
+          ]
+        },
+        {
+          "title": "Berkomunikasi",
+          "children": [
+            {
+              "title": "Lisan, Tulisan, Lakaran, Jadual"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Memerhati",
+        "definition": "Mengumpul maklumat menggunakan organ deria."
+      },
+      {
+        "term": "Mengelas",
+        "definition": "Mengasingkan objek mengikut ciri sepunya."
+      },
+      {
+        "term": "Berkomunikasi",
+        "definition": "Menyampaikan maklumat dalam bentuk lisan, jadual, atau lakaran."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Observe",
+        "definition": "Gathering information using sensory organs."
+      },
+      {
+        "term": "Classify",
+        "definition": "Sorting objects according to common characteristics."
+      },
+      {
+        "term": "Communicate",
+        "definition": "Conveying information in oral, table, or sketch forms."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah itu kemahiran mengelas?",
+        "back": "Mengasingkan dan mengumpulkan objek berdasarkan ciri-ciri yang sama."
+      },
+      {
+        "front": "Sebutkan 3 cara berkomunikasi.",
+        "back": "Secara lisan, lakaran, dan tulisan."
+      },
+      {
+        "front": "Alat apakah yang sesuai untuk mengukur panjang buku?",
+        "back": "Pembaris."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What is the classifying skill?",
+        "back": "Separating and grouping objects based on similar characteristics."
+      },
+      {
+        "front": "Name 3 ways to communicate.",
+        "back": "Orally, sketching, and writing."
+      },
+      {
+        "front": "What tool is suitable for measuring the length of a book?",
+        "back": "A ruler."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Inkuiri dalam Sains",
+    "unit": "2",
+    "topic": "Peraturan Bilik Sains",
+    "subtopic": "Patuhi Peraturan Bilik Sains",
+    "standardKandungan": "2.1 Peraturan Bilik Sains",
+    "standardPembelajaran": "2.1.1 Mematuhi peraturan bilik sains",
+    "objective": "Murid dapat mengamalkan dan mematuhi peraturan bilik sains untuk keselamatan.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Peraturan",
+      "Bilik Sains",
+      "Keselamatan",
+      "Kemalangan",
+      "Guru"
+    ],
+    "notaBM": "### Mematuhi Peraturan Bilik Sains\n\nBilik Sains adalah tempat yang menyeronokkan tetapi kita perlu sentiasa berhati-hati. Mematuhi peraturan dapat **mengelakkan kemalangan** dan **memastikan pembelajaran berjalan lancar**.\n\n#### Peraturan Asas Bilik Sains\n\n| MESTI BUAT | DILARANG BUAT |\n|---|---|\n| Beratur di luar kelas | Berlari di dalam makmal |\n| Minta kebenaran masuk | Makan atau minum |\n| Buang sisa ke dalam tong sampah | Bawa keluar peralatan sains |\n| Lapor kemalangan kepada guru | Merasa bahan kimia |\n\n> 💡 **Kotak Info:** Kebenaran guru sangat penting sebelum memulakan apa-apa eksperimen untuk mengelakkan kejadian tidak diingini.\n\n> ⚠️ **Kotak Fakta:** Kebanyakan lantai bilik sains dibuat daripada bahan khas supaya tidak licin, tetapi kamu tetap tidak dibenarkan berlari.\n\n> 📝 **Kotak Tips:** Selepas siap eksperimen, pastikan sinki tidak tersumbat dan kerusi dimasukkan di bawah meja dengan kemas.",
+    "noteEN": "### Obeying Science Room Rules\n\nThe Science Room is a fun place but we must always be careful. Obeying the rules can **prevent accidents** and **ensure learning runs smoothly**.\n\n#### Basic Science Room Rules\n\n| MUST DO | MUST NOT DO |\n|---|---|\n| Line up outside the class | Run inside the lab |\n| Ask for permission to enter | Eat or drink |\n| Throw waste in the dustbin | Take science equipment out |\n| Report accidents to the teacher | Taste chemicals |\n\n> 💡 **Info Box:** The teacher's permission is crucial before starting any experiment to avoid untoward incidents.\n\n> ⚠️ **Fact Box:** Most science room floors are made of special materials so they aren't slippery, but you are still not allowed to run.\n\n> 📝 **Tips Box:** After completing an experiment, make sure the sink is not clogged and chairs are tucked under the table neatly.",
+    "ringkasan": "Peraturan Bilik Sains adalah panduan wajib untuk menjamin keselamatan murid dan peralatan semasa menjalankan penyiasatan sains.",
+    "faktaPenting": [
+      "Bilik sains mengandungi barang mudah pecah dan bahan berbahaya.",
+      "Kebenaran guru adalah penting sebelum, semasa, dan selepas aktiviti.",
+      "Makan dan minum dilarang sama sekali bagi mengelakkan keracunan."
+    ],
+    "tipsMengingat": "Ingat M-B-K: Minta Izin, Buat dengan Betul, Kemas Semula.",
+    "kesalahanLazim": "Membawa sisa makanan di dalam poket masuk ke bilik sains.",
+    "contohKehidupan": "Sama seperti mematuhi peraturan jalan raya untuk keselamatan, peraturan bilik sains juga melindungi nyawa kita.",
+    "aplikasiDunia": "Penyelidik di makmal besar memakai kot putih dan sarung tangan serta mematuhi peraturan ketat untuk melindungi diri.",
+    "aktivitiRumah": "Tuliskan 3 peraturan keselamatan apabila menggunakan peralatan di dapur (contoh: pisau, dapur gas) bersama ibu bapa.",
+    "stemCorner": "Hasilkan satu poster mini amaran keselamatan (contoh: 'Awas Lantai Licin') menggunakan warna yang terang.",
+    "kbat": "Apakah yang patut kamu lakukan jika kawan kamu terpecahkan bikar tetapi takut untuk memberitahu guru?",
+    "aiTutorSummary": "Patuhi peraturan bilik sains untuk keselamatan. Boleh buat: Beratur, minta kebenaran, lapor kemalangan, kemas. Jangan buat: Lari, makan/minum, rasa bahan tanpa izin.",
+    "svg": "svg_safety",
+    "petaMinda": {
+      "title": "Peraturan Bilik Sains",
+      "children": [
+        {
+          "title": "Boleh Buat",
+          "children": [
+            {
+              "title": "Beratur"
+            },
+            {
+              "title": "Lapor kemalangan"
+            },
+            {
+              "title": "Kemas peralatan"
+            }
+          ]
+        },
+        {
+          "title": "Jangan Buat",
+          "children": [
+            {
+              "title": "Berlari/Bermain"
+            },
+            {
+              "title": "Makan/Minum"
+            },
+            {
+              "title": "Rasa bahan sains"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Peraturan",
+        "definition": "Arahan yang mesti diikuti."
+      },
+      {
+        "term": "Alat radas",
+        "definition": "Peralatan yang digunakan untuk eksperimen sains."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Rules",
+        "definition": "Instructions that must be followed."
+      },
+      {
+        "term": "Apparatus",
+        "definition": "Equipment used for science experiments."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Kenapa kita tidak boleh berlari di dalam bilik sains?",
+        "back": "Untuk mengelakkan terlanggar kawan atau peralatan yang boleh menyebabkan kemalangan."
+      },
+      {
+        "front": "Apakah tindakan pertama jika bikar pecah?",
+        "back": "Beritahu guru dengan segera, jangan kutip sendiri."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Why can't we run in the science room?",
+        "back": "To avoid bumping into friends or equipment which can cause accidents."
+      },
+      {
+        "front": "What is the first action if a beaker breaks?",
+        "back": "Tell the teacher immediately, do not pick it up yourself."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Sains Hayat",
+    "unit": "3",
+    "topic": "Manusia",
+    "subtopic": "Tumbesaran dan Pewarisan",
+    "standardKandungan": "3.1 Pembiakan dan Tumbesaran, 3.2 Pewarisan",
+    "standardPembelajaran": "3.1.1 - 3.1.3, 3.2.1 - 3.2.3",
+    "objective": "Murid dapat memerihalkan perubahan semasa tumbesaran manusia dan ciri yang diwarisi daripada ibu bapa.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Membesar",
+      "Saiz",
+      "Tinggi",
+      "Berat",
+      "Pewarisan",
+      "Keturunan"
+    ],
+    "notaBM": "### 1. Tumbesaran Manusia\n\nManusia sentiasa membesar dari hari ke hari. Terdapat **tiga perubahan** utama:\n\n| Perubahan | Penerangan |\n|---|---|\n| **Saiz bertambah** | Baju masa bayi sudah ketat untuk dipakai sekarang |\n| **Tinggi bertambah** | Kamu lebih tinggi dari adik atau diri sendiri masa tadika |\n| **Berat bertambah** | Badan menjadi lebih berat bila ditimbang |\n\n> 💡 **Kotak Info:** Peringkat tumbesaran manusia: Bayi ➔ Kanak-kanak ➔ Remaja ➔ Dewasa\n\n### 2. Tumbesaran Berbeza\nSetiap orang membesar pada kadar berbeza. Ada murid yang tinggi, ada yang rendah walaupun sebaya. Ini adalah normal.\n\n### 3. Pewarisan\nProses di mana ciri-ciri diturunkan daripada ibu bapa atau keturunan (datuk/nenek) kepada anak.\n\n> ⚠️ **Kotak Fakta:** Ciri yang diwarisi termasuk warna kulit, warna iris mata, dan jenis rambut (lurus, kerinting).\n\n> 📝 **Kotak Tips:** Jika rambut kamu lurus tetapi ibu bapa berambut kerinting, kamu mungkin mewarisi ciri tersebut daripada datuk atau nenek kamu!",
+    "noteEN": "### 1. Human Growth\n\nHumans continuously grow from day to day. There are **three main changes**:\n\n| Change | Explanation |\n|---|---|\n| **Increase in size** | Baby clothes are too tight to wear now |\n| **Increase in height** | You are taller than your younger sibling or yourself in kindergarten |\n| **Increase in weight** | Body becomes heavier when weighed |\n\n> 💡 **Info Box:** Stages of human growth: Baby ➔ Child ➔ Teenager ➔ Adult\n\n### 2. Different Growth Rates\nEveryone grows at a different rate. Some students are tall, some are short even though they are the same age. This is normal.\n\n### 3. Inheritance\nThe process where characteristics are passed down from parents or ancestors (grandparents) to offspring.\n\n> ⚠️ **Fact Box:** Inherited traits include skin color, iris color, and hair type (straight, curly).\n\n> 📝 **Tips Box:** If your hair is straight but your parents have curly hair, you might have inherited that trait from your grandparents!",
+    "ringkasan": "Manusia membesar dengan mengalami pertambahan saiz, tinggi, dan berat. Mereka juga mewarisi ciri fizikal daripada ibu, bapa atau keturunan.",
+    "faktaPenting": [
+      "Perubahan tumbesaran manusia dapat dilihat melalui saiz, tinggi dan berat.",
+      "Manusia dalam umur yang sama mempunyai kadar tumbesaran yang berbeza.",
+      "Jenis rambut dan warna kulit adalah contoh ciri yang diwarisi."
+    ],
+    "tipsMengingat": "Perubahan tumbesaran: STB (Saiz, Tinggi, Berat). Ciri Pewarisan: K-I-R (Kulit, Iris mata, Rambut).",
+    "kesalahanLazim": "Menganggap semua rakan sekelas mesti mempunyai tinggi dan berat yang sama.",
+    "contohKehidupan": "Melihat gambar bayi kamu dan membandingkan saiz tapak tangan bayi dengan tangan kamu sekarang.",
+    "aplikasiDunia": "Doktor sentiasa mengukur tinggi dan berat bayi di klinik untuk memastikan mereka membesar dengan sihat.",
+    "aktivitiRumah": "Bandingkan warna iris mata dan jenis rambut kamu dengan ibu, bapa, dan adik-beradik kamu.",
+    "stemCorner": "Bina satu carta pertumbuhan menggunakan pita pengukur yang dilekat di dinding untuk merekodkan tinggi kamu setiap bulan.",
+    "kbat": "Siti berambut lurus, tetapi ibu dan bapanya berambut kerinting. Mengapakah keadaan ini boleh berlaku?",
+    "aiTutorSummary": "Tumbesaran manusia menyebabkan perubahan dari segi saiz, tinggi, dan berat. Pewarisan pula ialah penurunan ciri (warna kulit, warna iris, jenis rambut) dari ibu bapa/keturunan.",
+    "svg": "svg_human_growth",
+    "petaMinda": {
+      "title": "Manusia",
+      "children": [
+        {
+          "title": "Tumbesaran",
+          "children": [
+            {
+              "title": "Saiz bertambah"
+            },
+            {
+              "title": "Tinggi bertambah"
+            },
+            {
+              "title": "Berat bertambah"
+            }
+          ]
+        },
+        {
+          "title": "Pewarisan",
+          "children": [
+            {
+              "title": "Warna Kulit"
+            },
+            {
+              "title": "Jenis Rambut"
+            },
+            {
+              "title": "Warna Iris Mata"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Tumbesaran",
+        "definition": "Proses membesar yang dialami oleh benda hidup."
+      },
+      {
+        "term": "Pewarisan",
+        "definition": "Penurunan ciri-ciri fizikal daripada ibu bapa kepada anak."
+      },
+      {
+        "term": "Iris",
+        "definition": "Bahagian mata yang berwarna."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Growth",
+        "definition": "The process of getting bigger experienced by living things."
+      },
+      {
+        "term": "Inheritance",
+        "definition": "The passing down of physical characteristics from parents to offspring."
+      },
+      {
+        "term": "Iris",
+        "definition": "The colored part of the eye."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah 3 perubahan semasa tumbesaran?",
+        "back": "Pertambahan saiz, tinggi, dan berat."
+      },
+      {
+        "front": "Berikan 2 contoh ciri yang diwarisi.",
+        "back": "Warna kulit dan jenis rambut."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What are 3 changes during growth?",
+        "back": "Increase in size, height, and weight."
+      },
+      {
+        "front": "Give 2 examples of inherited traits.",
+        "back": "Skin color and hair type."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Sains Hayat",
+    "unit": "4",
+    "topic": "Haiwan",
+    "subtopic": "Pembiakan Haiwan",
+    "standardKandungan": "4.1 Pembiakan dan Tumbesaran Haiwan",
+    "standardPembelajaran": "4.1.1 - 4.1.7",
+    "objective": "Murid dapat menyatakan cara haiwan membiak, bilangan anak, dan perubahan semasa kitar hidup.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Bertelur",
+      "Melahirkan anak",
+      "Kitar Hidup",
+      "Serupa",
+      "Berbeza"
+    ],
+    "notaBM": "### 1. Cara Haiwan Membiak\n\nHaiwan mesti membiak untuk memastikan spesies mereka tidak pupus.\n\n| Cara Membiak | Kuantiti Anak/Telur | Contoh Haiwan |\n|---|---|---|\n| **Bertelur** | Bertelur banyak | Katak, Nyamuk, Penyu |\n| | Bertelur sedikit | Burung, Penguin, Ayam |\n| **Melahirkan Anak** | Beranak banyak | Kucing, Arnab, Tikus |\n| | Beranak sedikit | Gajah, Lembu, Ikan paus |\n\n> 💡 **Kotak Info:** Haiwan yang memakan daging biasanya beranak sedikit untuk memastikan kelangsungan hidup anak mereka yang dijaga rapi.\n\n### 2. Rupa Anak Haiwan\n*   **Serupa dengan induk:** Anak kucing, anak lembu.\n*   **Tidak serupa dengan induk:** Berudu (anak katak), Beluncas (anak rama-rama).\n\n> ⚠️ **Kotak Fakta:** Berudu bernafas melalui insang di dalam air, tetapi bertukar menjadi peparu setelah dewasa (menjadi katak).\n\n### 3. Kitar Hidup Haiwan\n*   **Katak:** Telur ➔ Berudu ➔ Anak Katak ➔ Katak Dewasa\n*   **Rama-rama:** Telur ➔ Beluncas ➔ Kepompong ➔ Rama-rama\n\n> 📝 **Kotak Tips:** Kitar hidup bermaksud peringkat tumbesaran yang dilalui oleh haiwan dari awal lahir/menetas sehingga dewasa.",
+    "noteEN": "### 1. How Animals Reproduce\n\nAnimals must reproduce to ensure their species do not go extinct.\n\n| Reproduction Method | Quantity of Young/Eggs | Animal Examples |\n|---|---|---|\n| **Laying Eggs** | Lay many eggs | Frog, Mosquito, Turtle |\n| | Lay few eggs | Bird, Penguin, Chicken |\n| **Giving Birth** | Give birth to many | Cat, Rabbit, Mouse |\n| | Give birth to few | Elephant, Cow, Whale |\n\n> 💡 **Info Box:** Meat-eating animals usually give birth to a few young to ensure the survival of their well-cared-for offspring.\n\n### 2. Appearance of Young Animals\n*   **Similar to parent:** Kitten, calf.\n*   **Not similar to parent:** Tadpole (young frog), Caterpillar (young butterfly).\n\n> ⚠️ **Fact Box:** Tadpoles breathe through gills in the water, but change to lungs after reaching adulthood (becoming frogs).\n\n### 3. Animal Life Cycles\n*   **Frog:** Eggs ➔ Tadpole ➔ Froglet ➔ Adult Frog\n*   **Butterfly:** Eggs ➔ Caterpillar ➔ Chrysalis (Pupa) ➔ Butterfly\n\n> 📝 **Tips Box:** A life cycle refers to the growth stages an animal goes through from birth/hatching until adulthood.",
+    "ringkasan": "Haiwan membiak dengan cara bertelur atau melahirkan anak. Kitar hidup ialah peringkat tumbesaran. Anak haiwan ada yang serupa ibunya dan ada yang berbeza.",
+    "faktaPenting": [
+      "Serangga dan burung biasanya membiak dengan cara bertelur.",
+      "Mamalia seperti kucing dan gajah membiak dengan melahirkan anak.",
+      "Kitar hidup menunjukkan peringkat-peringkat tumbesaran dan perubahan rupa bentuk haiwan."
+    ],
+    "tipsMengingat": "Rama-rama: TBKR (Telur, Beluncas, Kepompong, Rama-rama). Katak: T-B-A-K (Telur, Berudu, Anak katak, Katak dewasa).",
+    "kesalahanLazim": "Menganggap ikan paus dan ikan lumba-lumba bertelur kerana mereka tinggal di dalam air (mereka melahirkan anak).",
+    "contohKehidupan": "Melihat ibu kucing menjaga anak-anaknya yang banyak (beranak banyak dan serupa).",
+    "aplikasiDunia": "Petani mengkaji kitar hidup serangga perosak untuk tahu bila masa terbaik untuk melindungi tanaman mereka.",
+    "aktivitiRumah": "Bina satu diorama kitar hidup rama-rama menggunakan tanah liat, ranting kayu, dan kotak kasut terpakai.",
+    "stemCorner": "Perhati seekor berudu di dalam kolam dan rekod berapa lama masa diambil untuk kakinya tumbuh.",
+    "kbat": "Katak bertelur dengan sangat banyak di dalam air, tetapi telur burung sangat sedikit. Mengapa?",
+    "aiTutorSummary": "Haiwan membiak dengan bertelur (sedikit/banyak) atau melahirkan anak (sedikit/banyak). Rupa anak ada yang serupa ibunya (anak kucing) dan tidak serupa (berudu/beluncas).",
+    "svg": "svg_animal_cycle",
+    "petaMinda": {
+      "title": "Pembiakan Haiwan",
+      "children": [
+        {
+          "title": "Cara Membiak",
+          "children": [
+            {
+              "title": "Bertelur (Ayam, Katak)"
+            },
+            {
+              "title": "Melahirkan Anak (Kucing, Gajah)"
+            }
+          ]
+        },
+        {
+          "title": "Rupa Anak",
+          "children": [
+            {
+              "title": "Serupa (Kucing, Lembu)"
+            },
+            {
+              "title": "Tidak Serupa (Berudu, Beluncas)"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Membiak",
+        "definition": "Menghasilkan anak atau zuriat."
+      },
+      {
+        "term": "Kitar hidup",
+        "definition": "Peringkat-peringkat kehidupan dari lahir hingga mati."
+      },
+      {
+        "term": "Kepompong",
+        "definition": "Peringkat berehat dan berubah bentuk pada rama-rama."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Reproduce",
+        "definition": "Producing offspring or young."
+      },
+      {
+        "term": "Life cycle",
+        "definition": "The stages of life from birth to death."
+      },
+      {
+        "term": "Pupa/Chrysalis",
+        "definition": "The resting and transformation stage of a butterfly."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Berikan satu contoh haiwan yang beranak sedikit.",
+        "back": "Gajah (atau lembu, zirafah)."
+      },
+      {
+        "front": "Susun kitar hidup rama-rama.",
+        "back": "Telur ➔ Beluncas ➔ Kepompong ➔ Rama-rama."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Give one example of an animal that gives birth to few young.",
+        "back": "Elephant (or cow, giraffe)."
+      },
+      {
+        "front": "Arrange the life cycle of a butterfly.",
+        "back": "Eggs ➔ Caterpillar ➔ Chrysalis (Pupa) ➔ Butterfly."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Sains Hayat",
+    "unit": "5",
+    "topic": "Tumbuhan",
+    "subtopic": "Tumbesaran Tumbuhan",
+    "standardKandungan": "5.1 Tumbesaran Tumbuhan",
+    "standardPembelajaran": "5.1.1 - 5.1.6",
+    "objective": "Murid dapat mengetahui keperluan asas biji benih bercambah dan keperluan tumbesaran tumbuhan.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Biji Benih",
+      "Bercambah",
+      "Air",
+      "Udara",
+      "Cahaya Matahari",
+      "Suhu",
+      "Nutrien"
+    ],
+    "notaBM": "### 1. Keperluan Asas Biji Benih Bercambah\n\nUntuk membolehkan biji benih 'bangun' dan mula bercambah, ia memerlukan 3 perkara:\n1.  **Air**\n2.  **Udara**\n3.  **Suhu yang Sesuai**\n\n> ⚠️ **Kotak Fakta:** Biji benih **TIDAK** memerlukan cahaya matahari untuk bercambah. Ia boleh bercambah di tempat gelap!\n\n### 2. Tumbesaran Tumbuhan\nSemasa tumbuhan membesar, berlakunya penambahan pada:\n*   Bilangan daun bertambah.\n*   Saiz daun menjadi lebih besar.\n*   Tinggi pokok bertambah.\n*   Lilitan batang membesar.\n\n### 3. Keperluan Asas Tumbesaran Tumbuhan\n\n| Keperluan | Fungsi untuk Pokok |\n|---|---|\n| Air | Mengelakkan pokok layu dan mati |\n| Udara | Untuk bernafas |\n| Cahaya Matahari | Untuk membuat makanan sendiri (fotosintesis) |\n| Nutrien / Baja | Memberi zat agar pokok subur |\n\n> 💡 **Kotak Info:** Setelah berdaun, tumbuhan mula membuat makannya sendiri. Tanpa cahaya, daun menjadi kuning dan tumbuhan akan mati.\n\n> 📝 **Kotak Tips:** Menyiram air pada pokok sangat penting di waktu pagi berbanding di tengah hari terik.",
+    "noteEN": "### 1. Basic Needs for Seed Germination\n\nFor a seed to 'wake up' and start germinating, it needs 3 things:\n1.  **Water**\n2.  **Air**\n3.  **Suitable Temperature**\n\n> ⚠️ **Fact Box:** Seeds **DO NOT** need sunlight to germinate. They can germinate in dark places!\n\n### 2. Plant Growth\nAs a plant grows, there is an increase in:\n*   Number of leaves increases.\n*   Size of leaves gets bigger.\n*   Height of plant increases.\n*   Circumference of stem grows.\n\n### 3. Basic Needs for Plant Growth\n\n| Need | Function for Plant |\n|---|---|\n| Water | Prevents the plant from wilting and dying |\n| Air | For breathing |\n| Sunlight | To make its own food (photosynthesis) |\n| Nutrients / Fertilizer | Gives nourishment so the plant is fertile |\n\n> 💡 **Info Box:** Once it has leaves, the plant starts making its own food. Without light, leaves turn yellow and the plant will die.\n\n> 📝 **Tips Box:** Watering plants is more important in the morning compared to the hot afternoon.",
+    "ringkasan": "Biji benih perlukan air, udara dan suhu yang sesuai untuk bercambah. Setelah berdaun, ia perlukan air, udara, nutrien dan cahaya matahari untuk membesar.",
+    "faktaPenting": [
+      "Biji benih boleh bercambah dalam kapas lembap di dalam kotak gelap.",
+      "Tumbuhan yang tidak mendapat cahaya matahari akan menjadi kuning dan layu.",
+      "Tumbuhan menghasilkan makanannya sendiri menggunakan cahaya matahari."
+    ],
+    "tipsMengingat": "Bercambah: A-U-S (Air, Udara, Suhu sesuai). Membesar: A-U-C-N (Air, Udara, Cahaya, Nutrien).",
+    "kesalahanLazim": "Menganggap biji benih mesti disiram dan dijemur tengah panas mentari supaya cepat bercambah (benih boleh mati kepanasan).",
+    "contohKehidupan": "Melihat taugeh (biji kacang hijau bercambah) yang ditanam oleh ibu untuk dibuat sayur.",
+    "aplikasiDunia": "Pekebun menggunakan rumah hijau kawalan suhu dan sistem pengairan automatik untuk menanam sayuran.",
+    "aktivitiRumah": "Tanam 5 biji kacang hijau di dalam bekas berisi kapas lembap dan perhatikan percambahannya setiap hari.",
+    "stemCorner": "Gunakan pembaris untuk mengukur ketinggian anak benih kacang hijau kamu setiap dua hari dan buat satu graf palang.",
+    "kbat": "Mengapakah pokok yang ditanam di dalam almari gelap yang bertutup rapat akhirnya akan mati walaupun disiram air setiap hari?",
+    "aiTutorSummary": "Biji benih perlu air, udara, suhu untuk bercambah (cahaya tidak wajib). Pokok pula perlu air, udara, nutrien dan cahaya matahari untuk membesar dengan sihat.",
+    "svg": "svg_plant_growth",
+    "petaMinda": {
+      "title": "Tumbuhan",
+      "children": [
+        {
+          "title": "Bercambah",
+          "children": [
+            {
+              "title": "Air, Udara, Suhu sesuai"
+            }
+          ]
+        },
+        {
+          "title": "Membesar",
+          "children": [
+            {
+              "title": "Air, Udara, Nutrien, Cahaya"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Bercambah",
+        "definition": "Proses biji benih mula mengeluarkan akar dan pucuk."
+      },
+      {
+        "term": "Nutrien",
+        "definition": "Bahan penyubur (baja) yang diperlukan oleh tumbuhan."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Germinate",
+        "definition": "The process of a seed starting to sprout roots and shoots."
+      },
+      {
+        "term": "Nutrients",
+        "definition": "Nourishing substances (fertilizer) needed by plants."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Apakah 3 keperluan asas untuk biji benih bercambah?",
+        "back": "Air, udara, dan suhu yang sesuai."
+      },
+      {
+        "front": "Adakah biji benih perlukan cahaya untuk bercambah?",
+        "back": "Tidak, cahaya hanya diperlukan selepas pokok berdaun."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What are the 3 basic needs for seed germination?",
+        "back": "Water, air, and suitable temperature."
+      },
+      {
+        "front": "Do seeds need sunlight to germinate?",
+        "back": "No, sunlight is only needed after the plant has leaves."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Sains Fizikal",
+    "unit": "6",
+    "topic": "Terang dan Gelap",
+    "subtopic": "Sumber Cahaya dan Bayang-bayang",
+    "standardKandungan": "6.1 Terang dan Gelap",
+    "standardPembelajaran": "6.1.1 - 6.1.6",
+    "objective": "Murid dapat menyatakan sumber cahaya dan bagaimana bayang-bayang terbentuk.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Cahaya",
+      "Matahari",
+      "Lampu",
+      "Api",
+      "Bayang-bayang",
+      "Dihalang"
+    ],
+    "notaBM": "### 1. Sumber Cahaya\n\nKita memerlukan cahaya untuk melihat objek di sekeliling kita.\n\n| Sumber Cahaya | Penerangan |\n|---|---|\n| **Matahari** | Sumber semula jadi terbesar pada waktu siang |\n| **Lampu** | Guna elektrik, berguna di waktu malam |\n| **Api** | Lilin, obor, pelita, atau unggun api |\n\n> 💡 **Kotak Info:** Dalam keadaan terang kita mudah melihat, dalam keadaan gelap kita sukar melihat dan perlukan sumber cahaya.\n\n### 2. Pembentukan Bayang-bayang\nCahaya bergerak lurus. **Bayang-bayang terbentuk apabila cahaya dihalang oleh objek.**\n\n> ⚠️ **Kotak Fakta:** Bayang-bayang akan terbentuk di arah yang bertentangan dengan sumber cahaya. Jika cahaya suluh dari depan, bayang-bayang ada di belakang objek.\n\n### 3. Kejelasan Bayang-bayang\n\n*   **Objek legap:** Kotak kadbod menghalang cahaya sepenuhnya, bayang-bayang **sangat jelas**.\n*   **Objek separa lut sinar:** Kertas surih menghalang separuh cahaya, bayang-bayang **kurang jelas**.\n*   **Objek lut sinar:** Plastik jernih membenarkan cahaya lalu sepenuhnya, **tiada bayang-bayang**.\n\n> 📝 **Kotak Tips:** Dekatkan sumber cahaya dengan objek untuk menjadikan saiz bayang-bayang lebih besar!",
+    "noteEN": "### 1. Sources of Light\n\nWe need light to see objects around us.\n\n| Light Source | Description |\n|---|---|\n| **Sun** | Biggest natural source during the day |\n| **Lamps** | Uses electricity, useful at night |\n| **Fire** | Candles, torches, oil lamps, or campfires |\n\n> 💡 **Info Box:** In bright conditions we can see easily, in dark conditions it's hard to see and we need light sources.\n\n### 2. Shadow Formation\nLight travels in a straight line. **Shadows form when light is blocked by an object.**\n\n> ⚠️ **Fact Box:** Shadows will form in the opposite direction of the light source. If light shines from the front, the shadow is behind the object.\n\n### 3. Clarity of Shadows\n\n*   **Opaque objects:** Cardboard boxes block light completely, shadows are **very clear**.\n*   **Translucent objects:** Tracing paper blocks half the light, shadows are **less clear**.\n*   **Transparent objects:** Clear plastic allows light through fully, **no shadow**.\n\n> 📝 **Tips Box:** Bring the light source closer to the object to make the shadow size bigger!",
+    "ringkasan": "Matahari, lampu dan api adalah sumber cahaya. Bayang-bayang terjadi kerana cahaya dihalang oleh objek.",
+    "faktaPenting": [
+      "Matahari adalah sumber cahaya semula jadi yang paling utama.",
+      "Bayang-bayang sentiasa berada pada arah bertentangan dengan sumber cahaya.",
+      "Bentuk bayang-bayang adalah sama bentuk dengan objek yang menghalang cahaya."
+    ],
+    "tipsMengingat": "Bayang-bayang = Cahaya + Dihalang. Legap = Gelap (Jelas).",
+    "kesalahanLazim": "Menganggap Bulan ialah sumber cahaya (Bulan hanya memantulkan cahaya matahari).",
+    "contohKehidupan": "Berjalan di bawah panas terik matahari dan melihat bayang-bayang kita sendiri di atas jalan.",
+    "aplikasiDunia": "Pementasan Wayang Kulit menggunakan prinsip cahaya yang dihalang oleh patung kulit untuk mencipta bayang-bayang persembahan.",
+    "aktivitiRumah": "Gunakan lampu suluh dan tangan kamu untuk membuat bayang-bayang bentuk haiwan pada dinding rumah di waktu malam.",
+    "stemCorner": "Siasat: Adakah saiz bayang-bayang berubah jika lampu suluh didekatkan atau dijauhkan daripada objek? Catat pemerhatian kamu.",
+    "kbat": "Jika kamu berada di dalam bilik yang gelap gelita tanpa sebarang punca cahaya, bolehkah kamu melihat objek di sekeliling? Mengapa?",
+    "aiTutorSummary": "Matahari, lampu, api adalah sumber cahaya. Bayang-bayang terhasil bila cahaya dihalang. Objek legap (jelas), separa lut sinar (kabur), lut sinar (tiada bayang-bayang).",
+    "svg": "svg_shadow_formation",
+    "petaMinda": {
+      "title": "Terang & Gelap",
+      "children": [
+        {
+          "title": "Sumber Cahaya",
+          "children": [
+            {
+              "title": "Matahari"
+            },
+            {
+              "title": "Lampu"
+            },
+            {
+              "title": "Api"
+            }
+          ]
+        },
+        {
+          "title": "Bayang-bayang",
+          "children": [
+            {
+              "title": "Cahaya dihalang objek"
+            },
+            {
+              "title": "Legap: Sangat Jelas"
+            },
+            {
+              "title": "Lut Sinar: Tiada bayang"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Legap",
+        "definition": "Bahan yang tidak membenarkan cahaya menembusinya langsung."
+      },
+      {
+        "term": "Lut sinar",
+        "definition": "Bahan yang membenarkan cahaya menembusinya sepenuhnya."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Opaque",
+        "definition": "Material that does not allow any light to pass through at all."
+      },
+      {
+        "term": "Transparent",
+        "definition": "Material that allows light to pass through completely."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Sebutkan 3 sumber cahaya.",
+        "back": "Matahari, lampu, dan api."
+      },
+      {
+        "front": "Bagaimanakah bayang-bayang terbentuk?",
+        "back": "Apabila cahaya dihalang oleh objek."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Name 3 sources of light.",
+        "back": "Sun, lamps, and fire."
+      },
+      {
+        "front": "How is a shadow formed?",
+        "back": "When light is blocked by an object."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Sains Fizikal",
+    "unit": "7",
+    "topic": "Litar Elektrik",
+    "subtopic": "Litar Elektrik",
+    "standardKandungan": "7.1 Litar Elektrik",
+    "standardPembelajaran": "7.1.1 - 7.1.7",
+    "objective": "Murid dapat mengenali komponen litar elektrik, membina litar lengkap dan menguji bahan konduktor serta penebat.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Litar Elektrik",
+      "Sel Kering",
+      "Mentol",
+      "Suis",
+      "Konduktor",
+      "Penebat"
+    ],
+    "notaBM": "### 1. Komponen Elektrik\n\nUntuk menyalakan lampu, kita perlukan litar yang lengkap dengan komponen berikut:\n\n| Komponen | Fungsi |\n|---|---|\n| **Sel Kering** | Membekalkan tenaga elektrik |\n| **Mentol** | Mengeluarkan cahaya jika ada elektrik mengalir |\n| **Suis** | Menyambung atau memutuskan arus elektrik |\n| **Wayar** | Laluan untuk elektrik mengalir |\n\n> 💡 **Kotak Info:** Jika satu sahaja wayar terputus, atau sel kering dipasang terbalik (+ dan -), mentol **TIDAK** akan menyala.\n\n### 2. Konduktor dan Penebat\nKita boleh gantikan suis dengan objek di rumah untuk menguji aliran elektrik.\n\n*   **Konduktor elektrik:** Bahan yang *membenarkan* elektrik mengalir melaluinya. Mentol **akan menyala**. (Contoh: Duit syiling, klip kertas besi, sudu keluli).\n*   **Penebat elektrik:** Bahan yang *menghalang* elektrik mengalir melaluinya. Mentol **tidak akan menyala**. (Contoh: Pemadam, pembaris plastik, kayu ais krim).\n\n> ⚠️ **Kotak Fakta:** Hampir semua bahan logam (besi, emas, kuprum) adalah konduktor elektrik yang sangat baik.\n\n> 📝 **Kotak Tips:** Untuk keselamatan, wayar elektrik yang ada di dalam rumah dibalut dengan plastik (penebat) untuk mengelakkan renjatan.",
+    "noteEN": "### 1. Electrical Components\n\nTo light a bulb, we need a complete circuit with the following components:\n\n| Component | Function |\n|---|---|\n| **Dry Cell** | Supplies electrical energy |\n| **Bulb** | Produces light if electricity flows |\n| **Switch** | Connects or breaks the electrical current |\n| **Wire** | Pathway for electricity to flow |\n\n> 💡 **Info Box:** If just one wire is broken, or the dry cell is installed backwards (+ and -), the bulb **WILL NOT** light up.\n\n### 2. Conductors and Insulators\nWe can replace the switch with household objects to test electrical flow.\n\n*   **Electrical Conductor:** Materials that *allow* electricity to flow through. Bulb **will light up**. (Example: Coins, iron paper clips, steel spoons).\n*   **Electrical Insulator:** Materials that *block* electricity from flowing. Bulb **will not light up**. (Example: Eraser, plastic ruler, ice cream stick).\n\n> ⚠️ **Fact Box:** Almost all metal materials (iron, gold, copper) are excellent electrical conductors.\n\n> 📝 **Tips Box:** For safety, electrical wires in homes are wrapped in plastic (insulator) to prevent electric shocks.",
+    "ringkasan": "Litar elektrik perlukan sel kering, mentol, suis dan wayar. Mentol menyala jika litar lengkap. Konduktor alirkan elektrik, penebat sekat elektrik.",
+    "faktaPenting": [
+      "Suis bertindak seperti jambatan buka-tutup untuk arus elektrik.",
+      "Semua bahan logam adalah konduktor elektrik yang baik.",
+      "Plastik, getah dan kayu yang kering adalah penebat elektrik."
+    ],
+    "tipsMengingat": "Komponen: S-M-S-W (Sel Kering, Mentol, Suis, Wayar). Konduktor = Kawan elektrik. Penebat = Penghadang elektrik.",
+    "kesalahanLazim": "Menyambung kedua-dua wayar pada hujung yang sama pada sel kering (+ dan +). Mesti sambung (+) dan (-).",
+    "contohKehidupan": "Bahagian dalam wayar pengecas telefon dibuat daripada kuprum (konduktor), dibalut getah (penebat) supaya selamat disentuh.",
+    "aplikasiDunia": "Juruteknik elektrik memakai sarung tangan getah tebal sebagai penebat semasa membaiki wayar bervoltan tinggi.",
+    "aktivitiRumah": "Siasat pemegang seterika. Adakah ia dibuat daripada konduktor atau penebat? (Penebat untuk elak panas/elektrik).",
+    "stemCorner": "Bina litar elektrik menggunakan bateri, wayar, mentol kecil dan uji barang (seperti kunci, sudu plastik) sebagai konduktor/penebat.",
+    "kbat": "Mengapakah burung yang hinggap pada wayar elektrik di tiang elektrik tidak terkena renjatan?",
+    "aiTutorSummary": "Litar perlukan sel kering, mentol, suis, dan wayar. Litar yang lengkap menyalakan mentol. Konduktor benarkan arus (logam), penebat menghalang arus (getah/plastik).",
+    "svg": "svg_circuit",
+    "petaMinda": {
+      "title": "Elektrik",
+      "children": [
+        {
+          "title": "Komponen",
+          "children": [
+            {
+              "title": "Sel Kering, Mentol, Suis, Wayar"
+            }
+          ]
+        },
+        {
+          "title": "Bahan",
+          "children": [
+            {
+              "title": "Konduktor (Besi)"
+            },
+            {
+              "title": "Penebat (Plastik/Kayu)"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Konduktor",
+        "definition": "Bahan yang membenarkan arus elektrik mengalir."
+      },
+      {
+        "term": "Penebat",
+        "definition": "Bahan yang menghalang arus elektrik mengalir."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Conductor",
+        "definition": "Material that allows electrical current to flow."
+      },
+      {
+        "term": "Insulator",
+        "definition": "Material that blocks electrical current from flowing."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Berikan 4 komponen penting dalam litar elektrik.",
+        "back": "Sel kering, mentol, suis, dan wayar."
+      },
+      {
+        "front": "Adakah pemadam getah konduktor atau penebat?",
+        "back": "Penebat elektrik."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Name 4 important components in an electrical circuit.",
+        "back": "Dry cell, bulb, switch, and wire."
+      },
+      {
+        "front": "Is a rubber eraser a conductor or insulator?",
+        "back": "An electrical insulator."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Sains Bahan",
+    "unit": "8",
+    "topic": "Campuran",
+    "subtopic": "Asingkan Campuran & Keterlarutan",
+    "standardKandungan": "8.1 Campuran",
+    "standardPembelajaran": "8.1.1 - 8.1.5",
+    "objective": "Murid dapat memerihalkan kaedah mengasingkan campuran dan kelarutan bahan dalam air.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Campuran",
+      "Mengasingkan",
+      "Menyisih",
+      "Mengayak",
+      "Magnet",
+      "Menuras",
+      "Larut"
+    ],
+    "notaBM": "### 1. Kaedah Mengasingkan Campuran\n\nKita boleh asingkan bahan yang telah dicampur melalui beberapa cara yang sesuai dengan sifat bahan:\n\n| Kaedah Asing | Digunakan Untuk | Contoh |\n|---|---|---|\n| **Menyisih** | Bahan pepejal besar | Asing duit dan batu dengan tangan |\n| **Mengayak** | Pepejal berlainan saiz halus | Asing tepung dan kismis |\n| **Magnet** | Bahan magnetik | Asing paku besi dari pasir |\n| **Mengapung**| Timbul di air | Asing habuk kayu dari batu |\n| **Menuras** | Pepejal dari cecair | Asing serbuk teh dari air |\n\n> 💡 **Kotak Info:** Menuras (tapis) digunakan untuk asingkan benda pejal (tidak larut) yang berada di dalam cecair.\n\n### 2. Bahan Larut dan Tidak Larut\nBila kita aduk (kacau) dalam air:\n*   **Bahan Larut:** Hilang dan bersatu dengan air (Gula, garam, pewarna makanan).\n*   **Bahan Tidak Larut:** Boleh dilihat, tak bersatu dengan air (Pasir, serbuk kopi pekat).\n\n> ⚠️ **Kotak Fakta:** Gula boleh melarut dengan sangat cepat jika dilarutkan menggunakan **air panas**, **dikacau laju**, atau gula bersaiz **lebih kecil**.\n\n> 📝 **Kotak Tips:** Keterlarutan sangat bergantung kepada suhu air, saiz bahan dan adukan.",
+    "noteEN": "### 1. Methods of Separating Mixtures\n\nWe can separate mixed substances using methods suited to their properties:\n\n| Method | Used For | Example |\n|---|---|---|\n| **Sorting** | Large solid materials | Separate coins and rocks by hand |\n| **Sieving** | Fine solids of different sizes | Separate flour and raisins |\n| **Magnet** | Magnetic materials | Separate iron nails from sand |\n| **Floating** | Floats on water | Separate sawdust from pebbles |\n| **Filtering** | Solids from liquids | Separate tea powder from water |\n\n> 💡 **Info Box:** Filtering is used to separate solid objects (insoluble) that are inside a liquid.\n\n### 2. Soluble and Insoluble Materials\nWhen we stir in water:\n*   **Soluble:** Disappears and combines with water (Sugar, salt, food coloring).\n*   **Insoluble:** Can be seen, doesn't combine with water (Sand, thick coffee powder).\n\n> ⚠️ **Fact Box:** Sugar dissolves very quickly if dissolved using **hot water**, **stirred fast**, or if the sugar size is **smaller**.\n\n> 📝 **Tips Box:** Solubility highly depends on water temperature, material size, and stirring.",
+    "ringkasan": "Campuran boleh diasingkan melalui menyisih, mengayak, magnet, mengapung dan menuras. Bahan larut (hilang) dalam air. Bahan tak larut kekal.",
+    "faktaPenting": [
+      "Mengayak sesuai untuk bahan halus berlainan saiz (contoh: pasir dan kerikil).",
+      "Hanya bahan yang bersifat magnetik (besi/keluli) ditarik oleh magnet.",
+      "Gula tidak hilang di dalam air, ia hanya melarut menjadi zarah halus."
+    ],
+    "tipsMengingat": "5 Cara Asing: Sisih, Ayak, Magnet, Apung, Turas.",
+    "kesalahanLazim": "Menganggap mengayak dan menuras adalah benda yang sama (Mengayak = pepejal+pepejal, Menuras = cecair+pepejal).",
+    "contohKehidupan": "Membancuh teh susu menggunakan air panas dan mengacaunya supaya gula cepat larut.",
+    "aplikasiDunia": "Loji rawatan air kotor menggunakan penurasan berskala besar untuk mengasingkan kotoran dari air.",
+    "aktivitiRumah": "Bancuh dua gelas air, satu panas dan satu sejuk. Masukkan garam, perhatikan gelas mana garam hilang (larut) dulu.",
+    "stemCorner": "Campurkan klip kertas, kacang hijau dan serbuk koko. Reka satu strategi berperingkat untuk mengasingkan ketiga-tiga bahan ini.",
+    "kbat": "Bagaimanakah kamu boleh mendapatkan semula garam yang telah dilarutkan ke dalam segelas air?",
+    "aiTutorSummary": "Asing campuran dengan menyisih, mengayak, mengapung, magnet atau menuras. Bahan larut bersatu dengan air, bahan tak larut tidak. Melarut jadi lebih pantas bila air panas/dikacau.",
+    "svg": "svg_mixtures",
+    "petaMinda": {
+      "title": "Campuran",
+      "children": [
+        {
+          "title": "Cara Asing",
+          "children": [
+            {
+              "title": "Menyisih"
+            },
+            {
+              "title": "Mengayak"
+            },
+            {
+              "title": "Magnet"
+            },
+            {
+              "title": "Mengapung"
+            },
+            {
+              "title": "Menuras"
+            }
+          ]
+        },
+        {
+          "title": "Keterlarutan",
+          "children": [
+            {
+              "title": "Larut (Gula)"
+            },
+            {
+              "title": "Tidak Larut (Pasir)"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Menuras",
+        "definition": "Mengasingkan pepejal dari cecair menggunakan penapis."
+      },
+      {
+        "term": "Larut",
+        "definition": "Hancur dan bersatu ke dalam air."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Filter",
+        "definition": "Separating solids from liquids using a strainer."
+      },
+      {
+        "term": "Soluble",
+        "definition": "Dissolves and combines into water."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Kaedah apakah sesuai untuk asingkan klip kertas dari pasir?",
+        "back": "Menggunakan magnet."
+      },
+      {
+        "front": "Nyatakan 3 cara melarutkan gula dengan cepat.",
+        "back": "Guna air panas, kacau, dan guna gula bersaiz halus."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "What method is suitable to separate paper clips from sand?",
+        "back": "Using a magnet."
+      },
+      {
+        "front": "State 3 ways to dissolve sugar quickly.",
+        "back": "Use hot water, stir, and use fine-sized sugar."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Bumi dan Angkasa",
+    "unit": "9",
+    "topic": "Bumi",
+    "subtopic": "Air dan Udara",
+    "standardKandungan": "9.1 Air, 9.2 Udara",
+    "standardPembelajaran": "9.1.1 - 9.1.3, 9.2.1 - 9.2.6",
+    "objective": "Murid dapat menyatakan sumber air semula jadi, memahami kitaran air, dan menyatakan kesan udara bergerak.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Sumber Air",
+      "Kitaran Air",
+      "Wap Air",
+      "Awan",
+      "Udara",
+      "Angin"
+    ],
+    "notaBM": "### 1. Sumber Air Semula Jadi\n\nTerdapat beberapa punca dari mana air semula jadi ini datang:\n*   **Hujan:** Titisan air dari awan.\n*   **Sungai / Tasik / Laut:** Kawasan takungan air di permukaan bumi.\n*   **Mata air:** Air di bawah tanah yang keluar ke permukaan.\n\n### 2. Kitaran Air Semula Jadi\nProses ini menyebabkan air di bumi tidak pernah habis:\n1.  Haba **Matahari** memanaskan air laut menjadi **Wap Air**.\n2.  Wap air menyejuk di langit dan membentuk **Awan**.\n3.  Awan yang berat menjadi hujan dan turun semula ke **Sungai/Laut**.\n\n> 💡 **Kotak Info:** Kitaran Air Semula Jadi sangat penting untuk menyejukkan bumi dan membekalkan air kepada tumbuhan, haiwan dan manusia.\n\n### 3. Udara dan Angin\nUdara berada di sekeliling kita (termasuk di dalam air dan tanah). Udara yang bergerak dipanggil **Angin**.\n\n| Kesan Angin | Penerangan |\n|---|---|\n| **Kesan Baik** | Tiup layar bot, pusing kincir angin, tiup layang-layang |\n| **Kesan Buruk (Ribut)** | Tumbangkan pokok, rosakkan rumah, hasilkan ombak bahaya |\n\n> ⚠️ **Kotak Fakta:** Tumbuhan dan haiwan perlukan oksigen (di dalam udara) untuk bernafas. Angin ribut boleh berlaku bila kelajuan angin terlalu kuat.\n\n> 📝 **Kotak Tips:** Kincir angin raksasa digunakan untuk menghasilkan tenaga elektrik yang hijau dan bersih.",
+    "noteEN": "### 1. Natural Water Sources\n\nThere are several sources where natural water comes from:\n*   **Rain:** Water droplets from clouds.\n*   **Rivers / Lakes / Seas:** Bodies of water on the earth's surface.\n*   **Springs:** Underground water coming to the surface.\n\n### 2. Natural Water Cycle\nThis process ensures water on earth never runs out:\n1.  **Sun's** heat turns seawater into **Water Vapor**.\n2.  Water vapor cools in the sky forming **Clouds**.\n3.  Heavy clouds become rain falling back to **Rivers/Seas**.\n\n> 💡 **Info Box:** The Natural Water Cycle is crucial to cool the earth and provide water to plants, animals, and humans.\n\n### 3. Air and Wind\nAir is all around us (including inside water and soil). Moving air is called **Wind**.\n\n| Effects of Wind | Description |\n|---|---|\n| **Good Effects** | Blow boat sails, turn windmills, fly kites |\n| **Bad Effects (Storms)** | Uproot trees, damage houses, create dangerous waves |\n\n> ⚠️ **Fact Box:** Plants and animals need oxygen (in the air) to breathe. Storms happen when wind speed is too strong.\n\n> 📝 **Tips Box:** Giant windmills are used to generate green and clean electricity.",
+    "ringkasan": "Hujan, sungai, tasik dan laut adalah sumber air. Kitaran air bermula dari sejatan air ke awan dan kembali sebagai hujan. Angin (udara bergerak) ada kesan baik/buruk.",
+    "faktaPenting": [
+      "Bumi tidak akan kehabisan air kerana berlakunya Kitaran Air Semula Jadi berterusan.",
+      "Awan gelap (mendung) terjadi kerana ia membawa kandungan air yang sangat banyak.",
+      "Angin kencang atau ribut boleh menjadi bencana alam yang dahsyat."
+    ],
+    "tipsMengingat": "Kitaran Air: M-W-A-H (Matahari, Wap Air, Awan, Hujan). Udara bergerak = Angin.",
+    "kesalahanLazim": "Murid menganggap awan diperbuat daripada asap. Awan sebenarnya wap air dan titisan air halus.",
+    "contohKehidupan": "Meniup kipas sate untuk menghidupkan bara api (menggunakan udara yang bergerak).",
+    "aplikasiDunia": "Ladang kincir angin (Turbin Angin) menggunakan kuasa udara bergerak untuk elektrik percuma.",
+    "aktivitiRumah": "Tiup sebiji belon. Belon membesar membuktikan udara memenuhi ruang.",
+    "stemCorner": "Bina model bot kertas dan tiup menggunakan straw untuk melihat bagaimana bot berlayar menggunakan angin.",
+    "kbat": "Apa akan berlaku kepada hidupan di sungai sekiranya hujan tidak turun berbulan-bulan?",
+    "aiTutorSummary": "Air dibekalkan oleh hujan, tasik, laut, mata air, dan sungai. Kitaran air mengekalkan jumlah air di bumi. Angin adalah udara yang bergerak.",
+    "svg": "svg_water_cycle",
+    "petaMinda": {
+      "title": "Bumi",
+      "children": [
+        {
+          "title": "Kitaran Air",
+          "children": [
+            {
+              "title": "Hujan -> Wap -> Awan"
+            }
+          ]
+        },
+        {
+          "title": "Udara",
+          "children": [
+            {
+              "title": "Angin (Udara bergerak)"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Wap air",
+        "definition": "Air yang telah berubah menjadi gas tidak kelihatan kerana haba."
+      },
+      {
+        "term": "Angin",
+        "definition": "Udara yang bergerak dari satu tempat ke tempat lain."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Water vapor",
+        "definition": "Water that has turned into invisible gas due to heat."
+      },
+      {
+        "term": "Wind",
+        "definition": "Air that is moving from one place to another."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Sebutkan urutan ringkas Kitaran Air Semula Jadi.",
+        "back": "Air dipanaskan ➔ Wap Air ➔ Awan ➔ Hujan."
+      },
+      {
+        "front": "Apakah nama yang diberikan kepada udara yang bergerak?",
+        "back": "Angin."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "State the simple sequence of the Natural Water Cycle.",
+        "back": "Water is heated ➔ Water Vapor ➔ Clouds ➔ Rain."
+      },
+      {
+        "front": "What is the name given to moving air?",
+        "back": "Wind."
+      }
+    ]
+  },
+  {
+    "year": 2,
+    "theme": "Teknologi dan Kehidupan Lestari",
+    "unit": "10",
+    "topic": "Set Binaan",
+    "subtopic": "Set Binaan",
+    "standardKandungan": "10.1 Set Binaan",
+    "standardPembelajaran": "10.1.1 - 10.1.6",
+    "objective": "Murid dapat mengenal pasti komponen set binaan, membaca manual, dan memasang model binaan.",
+    "tahapPenguasaan": "TP1 - TP6",
+    "keywords": [
+      "Set Binaan",
+      "Manual",
+      "Komponen",
+      "Membongkar",
+      "Menyimpan"
+    ],
+    "notaBM": "### 1. Mengenali Set Binaan\n\nSet binaan (seperti Lego) mengandungi **komponen** pelbagai saiz, bentuk, dan warna.\n\n> 💡 **Kotak Info:** Manual Bergambar ialah buku rujukan langkah demi langkah yang mengajar kita cara memasang set binaan.\n\n### 2. Langkah-langkah Membina Model\n\n| Langkah | Penerangan |\n|---|---|\n| **1. Kenal pasti komponen** | Sediakan semua bentuk/warna yang diperlukan |\n| **2. Membaca manual** | Ikut muka surat satu demi satu (jangan langkau) |\n| **3. Memasang** | Cantumkan komponen menjadi model yang betul |\n| **4. Membongkar** | Selepas main, buka semula komponen perlahan-lahan |\n| **5. Menyimpan** | Kemas dan simpan semula dalam kotak asal |\n\n> ⚠️ **Kotak Fakta:** Menyimpan komponen dengan teratur dapat memastikan ia tidak hilang atau terpijak (komponen tajam berbahaya).\n\n> 📝 **Kotak Tips:** Kamu juga boleh mereka cipta bentuk baharu tanpa manual menggunakan kreativiti dan imaginasi sendiri!",
+    "noteEN": "### 1. Understanding Building Sets\n\nBuilding sets (like Lego) contain **components** of various sizes, shapes, and colors.\n\n> 💡 **Info Box:** An Illustrated Manual is a step-by-step reference book teaching us how to assemble the set.\n\n### 2. Steps to Build a Model\n\n| Step | Description |\n|---|---|\n| **1. Identify components** | Prepare all required shapes/colors |\n| **2. Read manual** | Follow page by page (do not skip) |\n| **3. Assemble** | Join components to form the correct model |\n| **4. Disassemble** | After playing, take components apart carefully |\n| **5. Store** | Tidy up and store back into the original box |\n\n> ⚠️ **Fact Box:** Storing components neatly ensures they don't get lost or stepped on (sharp components are dangerous).\n\n> 📝 **Tips Box:** You can also invent new shapes without a manual using your creativity and imagination!",
+    "ringkasan": "Set binaan dipasang mengikut panduan manual bergambar. Komponen wajib dibongkar dan disimpan dengan selamat di dalam kotaknya selepas digunakan.",
+    "faktaPenting": [
+      "Manual bergambar penting supaya model dipasang dengan turutan yang betul.",
+      "Mencipta model sendiri tanpa panduan manual mengasah pemikiran kreatif.",
+      "Bahagian gandar dan roda penting untuk model kenderaan bergerak."
+    ],
+    "tipsMengingat": "5 Langkah Binaan: Rujuk (Manual) -> Cari -> Pasang -> Bongkar -> Simpan.",
+    "kesalahanLazim": "Tidak mengikut nombor langkah dalam manual, lalu model senget atau tidak stabil.",
+    "contohKehidupan": "Membeli almari pakaian DIY di pasar raya memerlukan ibu bapa membaca manual.",
+    "aplikasiDunia": "Jurutera binaan menggunakan cetak biru arkitek seperti manual bergambar untuk bina bangunan tinggi.",
+    "aktivitiRumah": "Bina model 'Rumah Masa Depan' menggunakan blok mainan mengikut kreativiti sendiri.",
+    "stemCorner": "Bina satu jambatan ringkas menggunakan blok plastik yang menahan berat botol air kosong.",
+    "kbat": "Apa yang patut kamu lakukan jika satu tayar komponen hilang sebelum mula memasang kereta?",
+    "aiTutorSummary": "Set binaan perlu dipasang mengikut manual bergambar, kemudian komponennya perlu dibongkar dan disimpan rapi ke dalam kotak supaya tak hilang.",
+    "svg": "svg_building_blocks",
+    "petaMinda": {
+      "title": "Set Binaan",
+      "children": [
+        {
+          "title": "Buku Manual",
+          "children": [
+            {
+              "title": "Panduan langkah demi langkah"
+            }
+          ]
+        },
+        {
+          "title": "Langkah",
+          "children": [
+            {
+              "title": "Pilih"
+            },
+            {
+              "title": "Pasang"
+            },
+            {
+              "title": "Bongkar"
+            },
+            {
+              "title": "Simpan"
+            }
+          ]
+        }
+      ]
+    },
+    "glosariBM": [
+      {
+        "term": "Manual",
+        "definition": "Buku panduan langkah demi langkah bergambar."
+      },
+      {
+        "term": "Komponen",
+        "definition": "Bahagian-bahagian kecil (alat ganti) pembentuk model binaan."
+      }
+    ],
+    "glossaryEN": [
+      {
+        "term": "Manual",
+        "definition": "A step-by-step illustrated guidebook."
+      },
+      {
+        "term": "Component",
+        "definition": "Small parts (spare parts) that make up a building model."
+      }
+    ],
+    "flashcardBM": [
+      {
+        "front": "Mengapakah manual bergambar sangat penting?",
+        "back": "Sebagai panduan untuk memasang model mengikut langkah yang betul."
+      },
+      {
+        "front": "Apakah tindakan terakhir selepas selesai bermain set binaan?",
+        "back": "Membongkar model dan menyimpan komponen ke kotak."
+      }
+    ],
+    "flashcardEN": [
+      {
+        "front": "Why is the illustrated manual very important?",
+        "back": "As a guide to assemble the model following the correct steps."
+      },
+      {
+        "front": "What is the final action after finishing playing?",
+        "back": "Disassemble the model and store components in the box."
+      }
+    ]
+  }
+]

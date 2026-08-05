@@ -8,6 +8,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import confetti from 'canvas-confetti';
 import { playSound } from '../utils/audio';
 import { AITutorEngine } from '../utils/aiTutorEngine';
+import SvgRenderer from '../components/SvgRenderer';
 
 export default function QuizEngine() {
   const { year, topic } = useParams();
@@ -176,7 +177,7 @@ export default function QuizEngine() {
             className="h-full bg-indigo-500 rounded-full"
             initial={{ width: 0 }}
             animate={{ width: `${((currentIndex) / items.length) * 100}%` }}
-            transition={{ type: "spring", stiffness: 50, damping: 15 }}
+            transition={{ type: "spring" as const, stiffness: 50, damping: 15 }}
           />
         </div>
         
@@ -209,6 +210,7 @@ export default function QuizEngine() {
             </motion.button>
           </div>
 
+          {currentItem.svgReference && <SvgRenderer svgId={currentItem.svgReference} />}
           <h2 className="text-2xl md:text-3xl font-black text-slate-800 dark:text-white mb-8 leading-tight">
             {question}
           </h2>
@@ -285,12 +287,12 @@ export default function QuizEngine() {
                     <div className="flex justify-between items-center relative z-10">
                       <span className="text-lg">{opt}</span>
                       {isAnswered && idx === currentItem.correctAnswer && (
-                        <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring" }}>
+                        <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring" as const }}>
                           <Check className="w-6 h-6 text-emerald-500 drop-shadow-sm" />
                         </motion.div>
                       )}
                       {isAnswered && idx === selectedAnswer && idx !== currentItem.correctAnswer && (
-                        <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring" }}>
+                        <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring" as const }}>
                           <X className="w-6 h-6 text-rose-500" />
                         </motion.div>
                       )}

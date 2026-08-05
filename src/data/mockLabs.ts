@@ -89,4 +89,14 @@ export const mockLabs = [
     description_en: 'Solve science missions by applying learned concepts.',
     color: 'bg-blue-500'
   }
+,
+  {
+    id: 'lab-11',
+    title_bm: 'Tubuh Manusia',
+    title_en: 'Human Body',
+    icon: 'Activity',
+    description_bm: 'Teroka organ deria dan sistem tubuh manusia.',
+    description_en: 'Explore human sensory organs and body systems.',
+    color: 'bg-rose-500'
+  }
 ];

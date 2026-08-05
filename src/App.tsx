@@ -12,6 +12,7 @@ import { Loader2 } from 'lucide-react';
 // Lazy Loaded Routes
 const Dashboard = lazy(() => import('./pages/Dashboard'));
 const LearningPath = lazy(() => import('./pages/LearningPath'));
+const TopicNotes = lazy(() => import('./pages/TopicNotes'));
 const QuizEngine = lazy(() => import('./pages/QuizEngine'));
 const Profile = lazy(() => import('./pages/Profile'));
 const VirtualLab = lazy(() => import('./pages/VirtualLab'));
@@ -44,7 +45,7 @@ function AnimatedRoutes() {
     initial: { opacity: 0, y: 10, scale: 0.98 },
     animate: { opacity: 1, y: 0, scale: 1 },
     exit: { opacity: 0, y: -10, scale: 0.98 },
-    transition: { type: 'spring', stiffness: 300, damping: 30 }
+    transition: { type: 'spring' as const, stiffness: 300, damping: 30 }
   };
 
   const wrapRoute = (Component: any) => (
@@ -66,6 +67,7 @@ function AnimatedRoutes() {
         {/* Core Routes */}
         <Route path="/dashboard" element={wrapRoute(Dashboard)} />
         <Route path="/learn" element={wrapRoute(LearningPath)} />
+        <Route path="/notes/:year/:topic" element={wrapRoute(TopicNotes)} />
         <Route path="/quiz/:year/:topic/:id?" element={wrapRoute(QuizEngine)} />
         <Route path="/profile" element={wrapRoute(Profile)} />
         <Route path="/virtual-lab" element={wrapRoute(VirtualLab)} />
